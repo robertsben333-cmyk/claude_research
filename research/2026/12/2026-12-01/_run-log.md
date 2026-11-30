@@ -16,3 +16,8 @@
 ## Stage EU — panel STARTED
 - Logged at 2026-11-30 14:51 UTC
 - 11/11 hunted. 3 phantoms (CER webinar, EAH results out 11-30 07:00, VCP court hearing). 8 rankable, 0 above floor 2.8. 8 packs, four judges.
+
+## Stage EU — IBKR handoff
+- Logged at 2026-11-30 14:56 UTC
+- ibkr-handoff.json written: BUY OTB (92.9), GNC (87.1), VCT (85.1), CDA (72.0); rule panel_pct >= 70 with all four judges; offline plan 33.9/27.9/25.8/12.2% of 10k EUR equity. No broker call from this session.
+- Ranking: 8 rankable, 0 above floor 2.8; panel selects OTB, GNC, VCT (consensus); 3 phantoms CER/EAH/VCP.
