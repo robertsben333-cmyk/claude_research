@@ -98,3 +98,7 @@
 ## Edge hunt (panel v3b) — panel STARTED
 - Logged at 2026-11-30 18:38 UTC
 - 10 packs, four panel-judge-v3b judges
+
+## Edge hunt (panel v3b) — panel
+- Logged at 2026-11-30 18:44 UTC
+- All four v3b judges ran on pinned models, 10/10 coverage each. Scored twice: --dry-run on E-P scale -> edge-scores-panel-epscale.json; own history -> edge-scores-panel.json (40 sizes appended to panel-history-v3b.json). Selected (panel_pct>=80): CTRN long 90, CANG short 88, CPRT short 86, NIO short 85, PXS long 81. vs E-P (selected AMBR, NIO): overlap NIO; rho panel_pct_signed +0.818 on 10 names. No orders.
