@@ -78,3 +78,7 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-11-30 18:26 UTC
 - 10 packs, four judges
+
+## Edge hunt (panel) — panel
+- Logged at 2026-11-30 18:31 UTC
+- 4/4 judges on pinned models, no fallback, 10/10 coverage. Selected (panel_pct>=80, 4 present): NIO short 83, AMBR short 81. Next: CPRT 78 short, RBRK 76 short, PXS 76 long, CANG 74 short (70-79 band; top-up applies only on a 0- or 1-name day, so not today). Stage E files absent (Routine stopped).
