@@ -1,0 +1,2840 @@
+[
+ {
+  "id": "us/2026-11-30/AMBR",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "AMBR",
+   "event_date": "2026-12-01",
+   "session": "bmo",
+   "as_of_utc": "2026-11-30T18:08:35+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-11-30",
+    "spot": 0.6831,
+    "run_up_5d_pct": -18.09,
+    "run_up_20d_pct": -61.41,
+    "pct_from_52w_high": -75.52,
+    "pct_from_52w_low": 6.07,
+    "realised_vol_20d_annualised_pct": 188.3,
+    "avg_volume_20d": 93860
+   },
+   "cik": "0001697818",
+   "history": {
+    "moves": [],
+    "n": 0,
+    "basis": "foreign private issuer: its 6-K exhibits are on www.sec.gov and SEC_USER_AGENT is not set to a User-Agent with a contact address, and www.sec.gov refuses requests without one (403), so its earnings dates were not looked for",
+    "median_abs_move_pct": null,
+    "max_abs_move_pct": null,
+    "up_count": 0,
+    "session_conflicts": 0
+   },
+   "event_plausibility": {
+    "verdict": "unknown",
+    "reason": "fewer than 3 prior prints to infer a cadence from"
+   },
+   "options": {
+    "status": "unusable_chain",
+    "expiry": "2026-12-18",
+    "days_to_expiry": 18,
+    "atm_strike": 2.5,
+    "atm_iv_pct": null,
+    "straddle_implied_move_pct": null,
+    "event_implied_move_pct": null,
+    "event_implied_move_basis": "straddle taken as-is (no vol anchor to net off)",
+    "skew_25d_vol_points": null,
+    "skew_note": "IV(25d put) - IV(25d call). Positive = the market is paying more for downside protection than for upside.",
+    "put_call_open_interest_ratio": 0.1,
+    "total_open_interest": 98,
+    "atm_spread_frac_of_mid": null,
+    "warnings": [
+     "ATM legs not two-sided; no live bid/ask to price a straddle from"
+    ]
+   },
+   "deadband_pct": 11.86,
+   "deadband_basis": "one day at 20d realised vol (no earnings history on EDGAR)",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": null,
+   "expected_move_basis": "median historical reaction (no usable option chain)",
+   "baseline_quality": {
+    "options_usable": false,
+    "history_events": 0,
+    "history_usable": 0,
+    "event_plausibility": "unknown",
+    "priced_direction_available": false,
+    "tier": "thin",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "Unsourced. Guidance was withdrawn on 2026-09-03 (https://www.sec.gov/Archives/edgar/data/0001697818/000110465926104924/tm2624756d1_ex99-1.htm). One covering analyst, Clear Street (Buy, PT cut $11 to $9 on 2026-04-29, https://kr.benzinga.com/quote/AMBR/analyst-ratings), and no retrievable Q3 2026 consensus. print_vs_bar_pct is therefore read against the Q2 2026 revenue run-rate of $13.9m (Digital Assets Platform $6.56m + Agentic $7.36m), and every reported-quarter size is capped small.",
+   "positioning_check": "Short interest about 1.9% of shares outstanding (Tickeron, 2026-11-25, https://tickeron.com/blogs/why-is-amber-international-holding-limited-ambr-stock-down-9-64-today-47193/). FINRA-based aggregators show roughly 216k-280k shares short with 4.8-18 days to cover on very thin volume (stockmarketwatch settlement 2026-08-14 at 216k shares and 18.3 DTC; curvedtrading 2026-06-30 at 279.7k and 6.58 DTC, borrow fee ~17.9%; https://stockmarketwatch.com/stock/AMBR/short-interest , https://curvedtrading.com/stocks/ambr/). So the short is not crowded in % terms, and days to cover look high only because volume is tiny. There is no usable option chain: ATM legs are not two-sided, skew is null, put/call OI is 0.1 on 98 contracts, so the market makes no directional statement through options. Tape: -61.4% over 20 days, -18.1% over 5 days, 6% off the 52-week low, below $1 since 2026-11-20, 20-day average volume about 94k ADS.",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "AMBR.json",
+    "text": "Amounts due from related parties rose from US$32.3m (31 Dec 2025) to US$60.1m (30 Jun 2026), against cash of US$34.2m and a market cap of roughly US$64m (about 94m ADS x $0.68). The 14 Nov whistleblower letter alleging misuse of client funds at parent Amber Group cites a matching ~US$57.8m of unsecured related-party loans. The Q3 balance sheet (30 Sep) is the first update of this line since the letter. If H1's trend continued, the receivable is larger than the whole equity cushion the market is now pricing. The market is not holding a revenue number here; it is holding this line.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001697818/000110465926104924/tm2624756d1_ex99-1.htm",
+    "source_date": "2026-09-03",
+    "reaction_history_on_this_line": "There is no prior print on which this line was the story. The letter itself moved the stock: -15.8% on 2026-11-16 and about -62% over seven sessions to 2026-11-25 (Tickeron). Q2 2026, which reported the doubling, was -7.9% on 2026-09-03 (StockTitan).",
+    "why_not_priced": "The direction of the 30 Sep balance is unknown to the market, and the stock's -61% in 20 days prices a bad outcome as likely without knowing it. If the market already knew the balance had grown again, the stock would have kept sliding rather than stabilising at $0.62-0.69 from 25 to 30 Nov. If it knew the balance had been repaid, it would not sit below cash plus the net related-party position. The size is net-negative because the only trend on record (H1) points up, and the range is wide on both sides.",
+    "independence": "Same fact, cited by the letter: https://cryptobriefing.com/amber-group-denies-money-laundering-allegations/ (unsecured related-party loans up to $57.79m as of June 2026). Allegation detail and denial: https://www.chaincatcher.com/en/article/2305224 (2026-11-16). The H1 interim financials (6-K of 2026-09-10, https://www.sec.gov/Archives/edgar/data/1697818/000110465926106504/ambr-20260910xex99d1.htm) show $6.8m of operating cash absorbed by related-party balances in H1 and a fund investment of about $4.2m transferred to a related entity in June. All of these rest on one balance-sheet line and are filed once.",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "AMBR.json",
+    "text": "The US$50m ADS repurchase programme runs 12 months from 1 Dec 2025, so it expires on the print date. About US$44.2m was still unused at 30 Jun 2026. The programme was launched inside the Q3 2025 results release, and that day the stock rose about 61%. A renewal or extension in this release is plausible but not announced. It would land on a market cap of about $64m against $34m of cash.",
+    "lands_on": "capital_return",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001697818/000110465926104924/tm2624756d1_ex99-1.htm",
+    "source_date": "2026-09-03",
+    "reaction_history_on_this_line": "Q3 2025 results plus the $50m buyback on 2025-11-26: the stock rose more than 61% that session (Stocktwits/Asianet, 2025-11-27). This is the only prior capital-return surprise.",
+    "why_not_priced": "Nothing in the wire flags that the authorisation lapses on 1 Dec. If renewal were expected, the stock would not have printed a fresh 52-week low at 0.63 on 25 Nov with $44m of authorisation nominally unused. This is an inference about what the company will do, so it is sized small. The cash constraint ($34m, and an unknown Q3 burn) caps how large any renewal can credibly be.",
+    "independence": "Precedent reaction: https://stocktwits.com/news-articles/markets/equity/why-did-ambr-stock-surge-over-61-today/cL53wGPREWu (2025-11-27). Programme terms: https://finviz.com/news/239361/amber-international-holding-limited-reports-third-quarter-2025-unaudited-financial-results-and-announces-share-repurchase-program . The Q2 call gave no forward repurchase commitment (https://stocknow.ai/en/calls/gd3ejkwz7m2cn7nnqa29ww0y/ambr_q2-2026-earnings-call), which cuts against a renewal and is reflected in the small size.",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "AMBR.json",
+    "text": "Q3 2026 crypto backdrop, a proxy for the Digital Assets Platform (47% of Q2 revenue, of which wealth management was $5.3m). Total crypto market cap rose 39.6% to $2.96T and ETH rose 71% in Q3, but centralised-exchange spot volume fell about 14% QoQ (CoinGecko, CryptoRank). Asset-linked wealth-management fees should be up and execution down. A-MM market making ($3.5m first recognised in Q2) has no disclosed sensitivity.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.analyticsinsight.net/news/crypto-market-grows-396-in-q3-despite-drop-in-spot-trading-volume",
+    "source_date": "2026-10-16",
+    "reaction_history_on_this_line": "Q2 2026 revenue rose 38.8% QoQ with a return to profit, and the stock fell 7.9% on the day (2026-09-03). This name has sold its revenue beats.",
+    "why_not_priced": "Macro-to-company transmission that the company has not confirmed. Revenue is not what the stock is trading on after the letter, so even a clean beat would be second-order. If revenue were the focus, Q2's beat would have been bought.",
+    "independence": "CryptoRank Q3 2026 exchange recap (spot CEX volume $2.49T, -14% QoQ): https://cryptorank.io/insights/reports/crypto-exchange-recap-q32026 . Both sources are industry proxies.",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "AMBR.json",
+    "text": "November 2026 crypto drawdown sets up the call's Q4 commentary: BTC below $59k and down about 23% month to date (worst month since June 2022), with about $5bn of US spot BTC ETF outflows. Any Q4 colour or Investor Day framework will be given into that tape, with guidance already withdrawn.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://tickeron.com/blogs/why-is-amber-international-holding-limited-ambr-stock-down-9-64-today-47193/",
+    "source_date": "2026-11-25",
+    "reaction_history_on_this_line": "Guidance was withdrawn at the Q2 print, which fell 7.9%. There is no history of a guide being given into a down tape.",
+    "why_not_priced": "Largely priced: the stock already fell with crypto in November. It stays filed small because the company has given no Q4 number, so how management describes Q4 activity on the call is new. If it were fully priced, the sector move would be the stock's whole move, but the stock is down far more than crypto.",
+    "independence": "Proxy only. Same Tickeron page as the positioning data; no second primary source for the November figures.",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "AMBR.json",
+    "text": "The AGM on 23 Oct approved a one-off award of 23,469,189 Class B shares to chairman Michael Wu, vested and issued the same day, plus an enlarged incentive plan reserve of 11m Class A shares. This is about 5% of ordinary shares (Wu now 19.1%) and means a large Q4 share-based compensation charge, likely disclosed as a subsequent event or discussed on the call.",
+    "lands_on": "one_off",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1697818/000110465926119366/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "source_date": "2026-10-28",
+    "reaction_history_on_this_line": "AGM results day, 2026-10-23: -0.6%.",
+    "why_not_priced": "The award is public. What is not public is the dollar charge, valued at roughly $1.8-2 per ADS on the grant date, set against Q2's $1.0m operating profit. It is a non-cash item below the operating line with no path to the guide, so it is [sizing note removed].",
+    "independence": "AGM results: https://www.stocktitan.net/news/AMBR/ (2026-10-23 item). Same underlying fact.",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "AMBR.json",
+    "text": "AMBR itself has filed nothing on EDGAR since 28 Oct (latest 6-K 23 Oct) and has made no public statement on the 14 Nov letter. The letter names AMBR's President and director Vicky Wang; only parent Amber Group issued a denial, on 16 Nov, and no regulator probe or withdrawal wave has been reported. The 8:00 ET call is the first point at which AMBR management must answer on the record, and the stock enters it after a 65% fall on thin volume with low short interest.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://data.sec.gov/submissions/CIK0001697818.json",
+    "source_date": "2026-11-30",
+    "reaction_history_on_this_line": "No precedent. The parent's 16 Nov denial did not stop the slide: -15.8% on 16 Nov and below $1 by 20 Nov.",
+    "why_not_priced": "The market has priced the letter with no AMBR-level response. If an AMBR denial with numbers, or an independent review, were already known, the stock would not be 6% off its low. The sign depends on what management says, and announcing an independent review could read either way. It is sized small and positive because the parent denial and the absence of any regulator action give management something concrete to point to, but the range is wide on both sides.",
+    "independence": "No AMBR statement found: https://bitcoinworld.co.in/amber-group-denies-fund-misuse-claims/ (2026-11-17). Vicky Wang named in allegations, per search coverage of https://cryptonews.net/news/security/33762528/ . The 'no regulator, no withdrawals' point is from https://tickeron.com/blogs/why-is-amber-international-holding-limited-ambr-stock-down-9-64-today-47193/ , which also supplies the short-interest data.",
+    "i": 5
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "AMBR.json",
+    "text": "On 4 Nov HashKey Capital and AMBR announced a partnership to explore AI agents for investment research, operations and client services, which both called a 'preliminary milestone'. No revenue is attached.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.stocktitan.net/news/AMBR/",
+    "source_date": "2026-11-04",
+    "reaction_history_on_this_line": "Announcement day, 2026-11-04: -2.9%. The AI rebrand on 2026-09-01: -24.1%. This holder base has sold AI-pivot news.",
+    "why_not_priced": "Essentially priced. It is filed only because the call may attach numbers to it, and the reaction history to AI news is negative.",
+    "independence": "none",
+    "i": 6
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "AMBR.json",
+    "text": "Investor Day has slipped: it was planned for October 2026 at the Q1 print and moved to 'before year-end' at Q2. Neither the 24 Nov results notice nor any later release sets a date. A further slip, or no financial framework for the agentic pivot, is the likely read on the call.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.kucoin.com/news/flash/amber-international-launches-a-mm-ai-agent-platform-reports-q1-2026-financials",
+    "source_date": "2026-05-28",
+    "reaction_history_on_this_line": "None measured.",
+    "why_not_priced": "Wires do not track the slipped date. If a date were set, it would sit in the 24 Nov notice, which mentions only the call.",
+    "independence": "Q2 release says 'before year-end': https://www.sec.gov/Archives/edgar/data/0001697818/000110465926104924/tm2624756d1_ex99-1.htm",
+    "i": 7
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "AMBR.json",
+    "text": "Closed below $1.00 since 2026-11-20. Nasdaq's minimum bid rule needs 30 consecutive business days below $1 before a deficiency notice, which would come around early January 2027 and carry a 180-day cure period.",
+    "resolves_by": "2027-01-05",
+    "source": "https://tickeron.com/blogs/why-is-amber-international-holding-limited-ambr-stock-down-9-64-today-47193/",
+    "i": 8
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "AMBR.json",
+    "text": "AGL distributed about 309.8m Class A shares to its own shareholders in May-June 2026, and Wu disclaims control of the 48.7m shares moved to Amber Zillion. This creates a large undated overhang of holders with no lock-up who could sell.",
+    "resolves_by": "undated",
+    "source": "https://www.sec.gov/Archives/edgar/data/1697818/000110465926119366/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "i": 9
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "AMBR.json",
+    "text": "Termination of the WhaleFin HK acquisition and withdrawal of the HK VATP licence application (6-K 2026-10-14)",
+    "source": "https://www.sec.gov/Archives/edgar/data/1697818/000110465926115742/tm2627583d1_6k.htm",
+    "first_hunter_reason": "duplicate",
+    "i": 10
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "AMBR.json",
+    "text": "Auditor change in July 2026 after an adverse internal-controls opinion, and $51.2m owed to customers, per Tickeron",
+    "source": "https://tickeron.com/blogs/why-is-amber-international-holding-limited-ambr-stock-down-9-64-today-47193/",
+    "first_hunter_reason": "duplicate",
+    "i": 11
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "AMBR.json",
+    "text": "AMBR's own 6-K or press statement on the 14 Nov whistleblower letter (EDGAR submissions to 2026-11-30, StockTitan news list, web search): none found",
+    "i": 12
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "AMBR.json",
+    "text": "Regulator action (SFC, MAS) on Amber Group or AMBR after 14 Nov: none reported",
+    "i": 13
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "AMBR.json",
+    "text": "Q3 2026 consensus revenue or EPS: none retrievable (Seeking Alpha paywalled, Stockopedia only to Q1)",
+    "i": 14
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "AMBR.json",
+    "text": "Usable option chain: none (baseline unusable_chain)",
+    "i": 15
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "AMBR.json",
+    "text": "Company IR site ambr.gcs-web.com: 403",
+    "i": 16
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "AMBR.json",
+    "text": "Q2 2026 call Q&A on related-party loans: gated (stocknow.ai, Benzinga 403)",
+    "i": 17
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "AMBR.json",
+    "text": "Related-party note 19 in the H1 interim financials: truncated by the fetch, counterparties not read",
+    "i": 18
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "AMBR.json",
+    "text": "Q1 2026 (2026-05-28) price reaction: not found",
+    "i": 19
+   }
+  ]
+ },
+ {
+  "id": "us/2026-11-30/CANG",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "CANG",
+   "event_date": "2026-11-30",
+   "session": "amc",
+   "as_of_utc": "2026-11-30T18:08:27+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-11-30",
+    "spot": 1.4506,
+    "run_up_5d_pct": -19.41,
+    "run_up_20d_pct": 20.88,
+    "pct_from_52w_high": -91.15,
+    "pct_from_52w_low": 59.41,
+    "realised_vol_20d_annualised_pct": 211.0,
+    "avg_volume_20d": 1434317
+   },
+   "cik": "0001725123",
+   "history": {
+    "moves": [],
+    "n": 0,
+    "basis": "foreign private issuer: its 6-K exhibits are on www.sec.gov and SEC_USER_AGENT is not set to a User-Agent with a contact address, and www.sec.gov refuses requests without one (403), so its earnings dates were not looked for",
+    "median_abs_move_pct": null,
+    "max_abs_move_pct": null,
+    "up_count": 0,
+    "session_conflicts": 0
+   },
+   "event_plausibility": {
+    "verdict": "unknown",
+    "reason": "fewer than 3 prior prints to infer a cadence from"
+   },
+   "options": {
+    "status": "no_paired_strikes",
+    "expiry": "2026-12-18"
+   },
+   "deadband_pct": 13.29,
+   "deadband_basis": "one day at 20d realised vol (no earnings history on EDGAR)",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": null,
+   "expected_move_basis": "median historical reaction (no usable option chain)",
+   "baseline_quality": {
+    "options_usable": false,
+    "history_events": 0,
+    "history_usable": 0,
+    "event_plausibility": "unknown",
+    "priced_direction_available": false,
+    "tier": "thin",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "Revenue ~$61.0M and EPS -$0.11 (3 analysts) per Chartmill https://www.chartmill.com/stock/quote/CANG/estimates and FXEmpire https://www.fxempire.com/stocks/cang/earnings. Earnings Whispers carries EPS -$0.30 (https://www.earningswhispers.com/epsdetails/CANG), Greenridge -$0.35, Fintel ~$104M revenue / -$0.92, Investing.com $449M (obviously stale). The EPS bar is disputed and every EPS-dependent finding is capped small. The revenue bar has two agreeing aggregators that may share one feed. The company gives no guidance. print_vs_bar_pct is revenue: my estimate is ~$43-49M (600-650 BTC at a ~$70-72k Q3 average plus modest AI) against $61M.",
+   "positioning_check": "Short interest 1,711,460 shares at the 2026-11-13 FINRA settlement, up from ~310K on 2026-09-30, ~4.2% of 41.02M shares outstanding, days to cover 1.33 (https://equibles.com/stocks/cang/shortinterest, read 2026-11-30). Rising but not crowded. No usable option chain (baseline options status no_paired_strikes), so there is no skew. Tape: run-up -19.4% over 5d and +20.9% over 20d, -91% from the 52w high, 20d realised vol 211%, market cap ~$60M (https://stockanalysis.com/stocks/CANG/).",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CANG.json",
+    "text": "Q3 revenue is likely to land around $43-49M against a ~$61M consensus. On the Q2 call management said Q3 operational hashrate 'would not change significantly' and flagged possible July-August power curtailment. Q2 produced 656 BTC for $47.4M of mining revenue. Q3 output of ~600-650 BTC at a ~$70-72k average (BTC ran from ~$59-60k on Jun 30 to ~$83.5k on Sep 30), plus 'modest' first AI revenue, implies a ~20-25% revenue miss. Analysts also missed Q2 revenue by 28% ($50.8M vs $70.6M), so the consensus has a record of staleness.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-11-30",
+    "source": "https://www.earningswhispers.com/transcript/CANG/Q22026",
+    "source_date": "2026-08-31",
+    "reaction_history_on_this_line": "Q2 2026 (released 2026-08-31 amc): revenue $50.8M vs $70.6M est and EPS -$1.99 vs -$0.90; the stock fell >21% the next day (https://theblock.co/news/markets/2026-09-01-cango-shares-plunge-20-after-bitcoin-miner-reports-81-6-million-q2-loss-413259). Q1 2026: EPS -$0.73 vs -$0.19 est, a reported -4.6% (single recap, unconfirmed).",
+    "why_not_priced": "Three analysts and no company guidance. If the market priced a ~$45M quarter, the aggregators would have cut the $61M revenue line after Q2's miss, and they have not. Partial counter: the market can do the BTC-times-hashrate arithmetic itself, and the stock already sits 91% off its high.",
+    "independence": "Q2 output and revenue from the company's own 6-K (https://www.sec.gov/Archives/edgar/data/0001725123/000149315226040816/ex99-1.htm). The Q3 BTC price path comes from separate press (https://cryptobriefing.com/bitcoin-jumps-q3-2026-outperforms-gold-stocks/). The production figure itself is an inference, not disclosed.",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CANG.json",
+    "text": "Q3 should carry a large non-cash fair-value gain and no mining-machine impairment. BTC rose ~40% in the quarter (~$59-60k on Jun 30 to ~$83.4k on Sep 30). On the 1,056 BTC held at Jun 30 (mostly a $61.5M related-party 'receivable for bitcoin collateral' plus $12.9M of crypto on balance sheet) that is roughly +$25M, less a small loss on the BTC-loan hedge (~$8M notional, 1-2 months of output). Q2's $42.9M impairment and $8.5M disposal loss were driven by falling BTC. Net result could be near breakeven or positive, against an EPS bar of -$0.11 to -$0.30 (~-$4.5M to -$12M on 41M shares).",
+    "lands_on": "one_off",
+    "leg": null,
+    "resolves_by": "2026-11-30",
+    "source": "https://finviz.com/news/387121/cango-inc-reports-second-quarter-2026-unaudited-financial-results",
+    "source_date": "2026-08-31",
+    "reaction_history_on_this_line": "Q1 and Q2 2026 losses were driven by the same BTC remeasurement and impairment lines in the other direction ($261.1M and $81.6M net losses); both prints fell (-4.6% reported, -21%). No case found of this name rising on a fair-value-driven profit.",
+    "why_not_priced": "Aggregator EPS ranges from -$0.11 to -$0.92 and none looks marked to the Sep 30 BTC price; if it were priced, the consensus would read near breakeven. It is a remeasurement that BTC's November fall (~$64k on Nov 18) reverses in Q4, so its path to the multiple is weak, which is why it is [sizing note removed]. The EPS bar is disputed, so it is capped small.",
+    "independence": "BTC quarter-end prices from https://pro.edgex.exchange/en-US/news/article/bitcoin-price-ends-q3-up-43-tops-85k and https://cryptobriefing.com/bitcoin-jumps-q3-2026-outperforms-gold-stocks/. Hedge size from the Q2 call (https://www.earningswhispers.com/transcript/CANG/Q22026). Shares the Q2 balance-sheet document with finding 4.",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CANG.json",
+    "text": "The Q3 quarter is NOT pre-released: Cango's last monthly production update covered May 2026 (published 2026-06-10), and data.sec.gov shows no 6-K at all after 2026-09-03. Q3 BTC mined, hashrate, treasury, cash cost, hedge result and first AI revenue are therefore all new on the print. The sweep row's premise that Jul-Sep production was disclosed monthly is wrong.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-11-30",
+    "source": "https://data.sec.gov/submissions/CIK0001725123.json",
+    "source_date": "2026-11-30",
+    "reaction_history_on_this_line": "Not directional. It raises the information content of the print and therefore [sizing note removed]. Q2, also not pre-released after May, moved -21%.",
+    "why_not_priced": "This is not a direction but a scale: with no option chain there is no implied move to say the market expects a large print. 211% realised vol says it does.",
+    "independence": "The stockanalysis news list shows the May 2026 update (Jun 10) as the last operational release (https://stockanalysis.com/stocks/CANG/).",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CANG.json",
+    "text": "Liquidity is thin going into a worse Q4. At Jun 30: cash $10.1M; cash plus crypto ~$23M per the CEO; short-term debt $8.0M; convertible note $10.0M; related-party long-term debt $31.2M. Most BTC sits as a related-party collateral receivable, not free treasury. Q2 cash cost was $73,313/BTC and all-in cost $98,405/BTC. BTC traded ~$64k on Nov 18 (down ~25% from Sep 30), so Q4 mining is cash-negative at the margin, and Q4 commentary or any capital raise at a ~$60M market cap is a downside risk on the call.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.earningswhispers.com/transcript/CANG/Q22026",
+    "source_date": "2026-08-31",
+    "reaction_history_on_this_line": "Q2's print, which showed $10.1M cash and an impairment, fell -21%. No financing event has been filed since Sep 3 (data.sec.gov), so there is no history of how this name reacts to a raise post-consolidation.",
+    "why_not_priced": "Partly priced: the stock is -19% over 5 days and BTC's November slide is public. What is not public is the Sep 30 cash balance and whether hosting costs (which reset with the BTC price) held the cash cost below spot. Per lessons, financing is a question: no raise is filed, the AI build (GPUs arriving in batches) is the stated use of capital, and nothing corroborates demand beyond 'modest' contracted revenue, so this stays a small negative.",
+    "independence": "BTC November price from https://fortune.com/article/price-of-bitcoin-11-18-2026/. The balance sheet shares the Q2 6-K with finding 2. Q4 cash-negativity is macro-to-company inference, not confirmed by the company.",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CANG.json",
+    "text": "First AI (EcoHash) revenue is due in Q3: the Georgia site (up to 3 MW) was converted in early July, the first customer was signed after Jun 30, and commercial GPU compute started Sep 3. Management guided the contribution as 'modest', and no colocation contract had been signed by the Q2 call. Any new AI customers or capacity on the call are the upside narrative for a $60M miner.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://finviz.com/news/388463/cango-incs-ai-subsidiary-ecohash-announces-operational-milestones-completes-dedicated-ai-infrastructure-modification-at-georgia-facility-and-begins-commercial-gpu-compute-services-using-first-batch-of-gpu-servers",
+    "source_date": "2026-09-03",
+    "reaction_history_on_this_line": "The Sep 3 EcoHash launch and NYSE compliance release came two days after the -21% Q2 reaction. No measured reaction is sourced.",
+    "why_not_priced": "Revenue lands inside what was guided ('modest'), so it is sized toward 0. Only an expansion announcement on the call would be new, and none was found in October-November searches.",
+    "independence": "Q2 call commentary (https://www.mitrade.com/insights/news/live-news/article-0-2048947-20260901), from a different source than the Sep 3 release.",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CANG.json",
+    "text": "Positioning into the print: short interest rose ~5.5x from ~310K shares (Sep 30) to 1.71M (Nov 13, 4.2% of shares, 1.33 days to cover). The stock fell 19.4% over the last 5 sessions into the release after +21% over 20 days. Not a crowded short, but some downside is already taken out of the tape.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://equibles.com/stocks/cang/shortinterest",
+    "source_date": "2026-11-30",
+    "reaction_history_on_this_line": "None sourced.",
+    "why_not_priced": "It is the price; a 1.3-day cover is too small to squeeze on its own. Kept small.",
+    "independence": "Run-up figures from the sealed baseline. None otherwise.",
+    "i": 5
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "CANG.json",
+    "text": "Q3 2026 revenue of $102.0M and net loss of $261.1M (search snippet labelled Q3 2026)",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001725123/000110465926069145/tm2616484d1_ex99-1.htm",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 6
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "CANG.json",
+    "text": "Q4 2025 reaction 'stock tumbling' vs 'shares climb 5.91%'",
+    "source": "https://bvwd.ca.gov/first-dry/CANG-Q4-2025-Earnings-Massive-EPS-Miss-Sends-Stock-Tumbling-22-8267",
+    "first_hunter_reason": "no_source",
+    "i": 7
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "CANG.json",
+    "text": "Sweep claim that last cycle's call was intraday 12:30 ET",
+    "source": "https://data.sec.gov/submissions/CIK0001725123.json",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 8
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "CANG.json",
+    "text": "Jones initiation Buy, $4 target, and 3-analyst Strong Buy at a $5.70 target",
+    "source": "https://stockanalysis.com/stocks/CANG/",
+    "first_hunter_reason": "duplicate",
+    "i": 9
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CANG.json",
+    "text": "Q3 2026 results release or 6-K published intraday on 2026-11-30: none found (WebSearch; data.sec.gov last 6-K 2026-09-03)",
+    "i": 10
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CANG.json",
+    "text": "Monthly bitcoin production updates for June-October 2026: none published after the May 2026 update of 2026-06-10",
+    "i": 11
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CANG.json",
+    "text": "EcoHash customer or contract announcements in October-November 2026: none found",
+    "i": 12
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CANG.json",
+    "text": "Financing (ATM, F-3, registered direct, BTC loan expansion) after Sep 3: no filing on EDGAR",
+    "i": 13
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CANG.json",
+    "text": "Bitcoin price for Nov 27-30, 2026: no dated source; the latest found is ~$64k on Nov 18",
+    "i": 14
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CANG.json",
+    "text": "A reliable earnings-reaction history before Q2 2026: Q4 2025 and Q3 2025 reactions only on auto-generated aggregator pages that contradict each other",
+    "i": 15
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CANG.json",
+    "text": "Late-November 2026 miner-sector selloff coverage: no date-confirmed source",
+    "i": 16
+   }
+  ]
+ },
+ {
+  "id": "us/2026-11-30/CPRT",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "CPRT",
+   "event_date": "2026-12-01",
+   "session": "bmo",
+   "as_of_utc": "2026-11-30T18:08:40+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-11-30",
+    "spot": 32.695,
+    "run_up_5d_pct": 5.16,
+    "run_up_20d_pct": 8.51,
+    "pct_from_52w_high": -21.29,
+    "pct_from_52w_low": 24.46,
+    "realised_vol_20d_annualised_pct": 34.9,
+    "avg_volume_20d": 9878470
+   },
+   "cik": "0000900075",
+   "history": {
+    "moves": [
+     {
+      "event_date": "2026-09-10",
+      "session": "amc",
+      "move_pct": -2.6
+     },
+     {
+      "event_date": "2026-05-21",
+      "session": "amc",
+      "move_pct": -1.77
+     },
+     {
+      "event_date": "2026-02-19",
+      "session": "amc",
+      "move_pct": -3.11
+     },
+     {
+      "event_date": "2025-11-20",
+      "session": "amc",
+      "move_pct": -0.71
+     },
+     {
+      "event_date": "2025-09-04",
+      "session": "amc",
+      "move_pct": -2.8
+     },
+     {
+      "event_date": "2025-05-22",
+      "session": "amc",
+      "move_pct": -11.52
+     },
+     {
+      "event_date": "2025-02-20",
+      "session": "amc",
+      "move_pct": -2.8
+     }
+    ],
+    "n": 7,
+    "basis": "8-K item 2.02 acceptance times (exact)",
+    "median_abs_move_pct": 2.8,
+    "max_abs_move_pct": 11.52,
+    "up_count": 0,
+    "session_conflicts": 0
+   },
+   "event_plausibility": {
+    "days_since_last_print": 82,
+    "median_gap_days": 91.0,
+    "ratio": 0.9,
+    "last_print": "2026-09-10",
+    "verdict": "fits_cadence",
+    "reason": "82 days since the last print against a 91-day cadence"
+   },
+   "options": {
+    "status": "ok",
+    "expiry": "2026-12-18",
+    "days_to_expiry": 18,
+    "atm_strike": 32.5,
+    "atm_iv_pct": 51.4,
+    "straddle_implied_move_pct": 8.11,
+    "event_implied_move_pct": 5.12,
+    "event_implied_move_basis": "8.11% straddle over 18 calendar days less 7.88% of ordinary 20d-realised movement, subtracted in variance",
+    "skew_25d_vol_points": 5.94,
+    "skew_note": "IV(25d put) - IV(25d call). Positive = the market is paying more for downside protection than for upside.",
+    "put_call_open_interest_ratio": 0.63,
+    "total_open_interest": 32874,
+    "atm_spread_frac_of_mid": 0.37,
+    "warnings": [
+     "ATM bid-ask spread 37% of mid; implied move is indicative only"
+    ],
+    "priced_direction_lean": "downside paid"
+   },
+   "deadband_pct": 1.5,
+   "deadband_basis": "half the median of 7 prior reactions, floored at 1.5%",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": 5.12,
+   "expected_move_basis": "option straddle net of ordinary vol, front expiry",
+   "baseline_quality": {
+    "options_usable": true,
+    "history_events": 7,
+    "history_usable": 7,
+    "event_plausibility": "fits_cadence",
+    "priced_direction_available": true,
+    "tier": "full",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "Q1 FY27 (quarter ended 2026-10-31) EPS consensus $0.40 (TipRanks / Benzinga, revenue est. ~$1.18-1.2B) and $0.41 (Chartmill, 17 analysts, revenue $1.209B, recorded 2026-11-15), per https://www.chartmill.com/stock/quote/CPRT/estimates and https://www.benzinga.com/quote/CPRT/earnings-forecasts (via search snippets; both pages refused direct fetch). Two sources agree within a cent. It is unclear whether those sources include ~2 weeks of ACV revenue (ACV closed 2026-10-16) or exclude ACV transaction costs. Copart reports GAAP EPS and gives no guidance. Year-ago Q1 FY26 GAAP EPS was $0.41 (operating income $430.7M, interest income $53.5M, 977.1M diluted shares), per https://www.financialcontent.com/article/bizwire-2025-11-20-copart-reports-first-quarter-fiscal-2026-financial-results. print_vs_bar_pct is on EPS.",
+   "positioning_check": "Short interest about 4.06% of free float, 2.8 days to cover, cost to borrow 0.6% (ORTEX, data as of 2026-11-04, https://app.ortex.com/s/Nasdaq/CPRT, via search snippet). Equibles and shortsqueeze.com show about 34.1M shares short and 3.1-3.7 days to cover in late Oct / early Nov (https://equibles.com/stocks/cprt/short-interest, https://shortsqueeze.com/?symbol=CPRT). This is not a crowded short. The baseline shows 25-delta skew of +5.94 vol points (downside paid), put/call OI 0.63, event-implied move 5.12% (ATM spread 37% of mid, so indicative only), and a 20d run-up of +8.51% and 5d of +5.16%. The stock is +24% off its 2026-10-14 close low of $26.27. The last 7 reactions were all negative (median abs 2.8%, max -11.52%).",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CPRT.json",
+    "text": "Copart's own reported numbers put Q1 FY27 GAAP EPS at about $0.37-0.38 before ACV costs, below the $0.40-0.41 consensus. Q4 FY26 operating income was $368.9M (-10.6% YoY); last year operating income rose about 4.4% from Q4 to Q1 (implied Q4 FY25 ~$412.6M to Q1 FY26 $430.7M). That points to Q1 FY27 operating income near $385M against $430.7M a year ago. Interest income should be about $38M against $53.5M, because cash and HTM of $4.5B at 2026-07-31 fell by about $1.9B when ACV closed on 2026-10-16 and FY26 buybacks were $1.63B. At a 17.4% Q1 tax rate and about 932M diluted shares, that gives roughly $0.37-0.38. Consensus needs operating income down only about 0-4% YoY. Q4 FY26 already missed, $0.35 against $0.38.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/0000900075/000119312526387902/cprt-ex99_1.htm",
+    "source_date": "2026-09-10",
+    "reaction_history_on_this_line": "Q4 FY26 EPS miss ($0.35 vs $0.38, announced alongside the ACV deal) moved -2.6% close-to-close; Q2 FY26 (Feb 2026) miss -3.11%; Q1 FY26 beat ($0.41 vs $0.39-0.40) still fell -0.71%. 0 of 7 prior prints rose.",
+    "why_not_priced": "Consensus at $0.40-0.41 is roughly flat YoY ($0.41) after a quarter that printed -15% YoY. If the street had carried the Q4 operating-income run-rate and the lost interest income forward, the bar would be in the high $0.30s, and the Chartmill estimate would not have drifted up from Benzinga's $0.40 to $0.41. The stock rallied 24% off the Oct 14 low, which is not what a market expecting a miss looks like.",
+    "independence": "Q1 FY26 base figures come from a different document, the Q1 FY26 release (https://www.financialcontent.com/article/bizwire-2025-11-20-copart-reports-first-quarter-fiscal-2026-financial-results). The Q4 FY26 miss vs $0.38 is from Zacks/Google Finance per https://www.chartmill.com/news/external/151880/copart-inc-cprt-lags-q4-earnings-estimates. The share count (926.3M at 2026-09-25, so no buybacks in Aug-Sep) is from the 10-K cover via https://data.sec.gov/api/xbrl/companyconcept/CIK0000900075/dei/EntityCommonStockSharesOutstanding.json. The inference is mine; analysts may model ACV transaction costs out.",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CPRT.json",
+    "text": "IAA's parent RB Global, the only other national salvage auction, said on its 2026-11-09 call that it gained net salvage market share in calendar Q3 2026 (Jul-Sep, which overlaps two-thirds of Copart's Aug-Oct quarter). It called industry salvage volumes 'somewhat stable' and cited CCC total-loss frequency as 'roughly flat year-over-year at 22.8%' in Q3. Copart's 2026-09-10 call said total-loss frequency 'will continue to go up', and Copart lost one insurance customer worth about 10 points of domestic insurance assignments (Q4 FY26 domestic insurance units -7.5%, +2.3% excluding that customer). A full quarter of that loss, plus a competitor still taking share in a flat industry, points to another down quarter in US insurance units.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.webull.com/news/15895126421204992",
+    "source_date": "2026-11-09",
+    "reaction_history_on_this_line": "US insurance units: -10.7% in Q2 FY26 was followed by -3.11%; -4.2% in Q3 FY26 by -1.77%; -7.5% in Q4 FY26 by -2.6%. The worst reaction, -11.52% in May 2025, also came on a soft US insurance-volume quarter. The line has never been rewarded.",
+    "why_not_priced": "The competitor's share claim came after Copart last spoke (2026-09-10), and Copart's own narrative is rising total-loss frequency, which the CCC Q3 number cited by RB Global does not support (flat at 22.8%). If the market had absorbed this, the stock would not have run +8.5% in 20 days into the print. Partly priced: the share-loss story to IAA has been public since 2025.",
+    "independence": "Copart's own Q4 FY26 call quantified the single-customer loss (+2.3% ex-customer vs -7.5% reported), from a different document: https://www.tradingkey.com/news/transcripts/262162075-tradingkey. RB Global's release (https://finviz.com/news/418978/rb-global-reports-third-quarter-2026-results) shows automotive GTV +18% on higher volumes. Offset (rest of the company): international insurance units were +11.2% in Q4 FY26 and non-insurance and ASP (+3.7% US) are growing, so the net is smaller than the US unit decline.",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CPRT.json",
+    "text": "ACV Auctions ($10.50/share cash, about $1.9B, funded from cash) closed 2026-10-16, so Q1 FY27 is the first print to consolidate about 2 weeks of ACV and to carry acquisition transaction costs and purchase-accounting amortization. ACV's own Q3 2026 guide was revenue $219-225M a quarter and adjusted EBITDA $21-24M, and Copart guided the deal EPS-neutral in the first full year and accretive from FY28. The release and call will likely give the first ACV contribution and integration and synergy detail.",
+    "lands_on": "one_off",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/0000900075/000119312526388064/d138322dex991.htm",
+    "source_date": "2026-09-10",
+    "reaction_history_on_this_line": "The ACV deal was announced with the Q4 FY26 print (2026-09-10); the stock fell -2.6% the next session and then a further ~15% to $26.27 by 2026-10-14 (Yahoo daily bars). No prior deal-cost print exists for this company.",
+    "why_not_priced": "Consensus sources disagree on revenue ($1.18B vs $1.209B), which suggests some analysts include ACV and some do not. A one-quarter GAAP deal-cost hit is below operating profit in importance and may be excluded by analysts, so it is [sizing note removed]. The upside path is if management quantifies synergies on the first call, which is not in any estimate.",
+    "independence": "Closing confirmation: https://finviz.com/news/403618/copart-completes-acquisition-of-acv (2026-10-16). ACV's guidance: https://www.sec.gov/Archives/edgar/data/0001637873/000163787326000031/q2-26earningspressrelease.htm. The interest-income effect of the cash outlay is counted in finding 1, not here.",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CPRT.json",
+    "text": "Hurricane Isaias made landfall near Destin, Florida on 2026-10-09 as a Category 2 storm, the first US mainland hurricane landfall in two years. Pre-landfall insured-loss projections were in the low-to-mid single-digit billions. Flooded vehicles become salvage assignments, mostly sold in Copart's next quarter (Nov-Jan), with catastrophe costs booked as they are incurred in Q1. Management can cite a CAT tailwind for Q2 units, as it has done after past storms.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.insurancebusinessmag.com/us/news/catastrophe/floridaonly-carriers-bear-the-brunt-as-reinsurance-renewals-hold-593298.aspx",
+    "source_date": "2026-10-13",
+    "reaction_history_on_this_line": "Copart's Q1 FY25 (Oct 2024, Helene/Milton) and Q1 FY26 (lapping that CAT) quarters both carried CAT commentary; the Q1 FY26 print, with -9.5% US insurance units on the CAT lap, fell -0.71%. The line's reaction is small.",
+    "why_not_priced": "No vehicle-loss count for Isaias was found and no analyst preview mentions it. It is a moderate Cat 2 storm, far smaller than Helene's ~138k flooded vehicles, so its unit effect is modest and partly a cost in the reported quarter.",
+    "independence": "Proxy, not confirmed by Copart. An iHeart report on 2026-10-12 (https://www.iheart.com/content/2026-10-12-cleanup-underway-after-three-storms-bash-north-america-over-the-weekend/) describes storm damage the same weekend. A Carfax estimate of ~48k flood-damaged vehicles in 2026 before Isaias: https://www.autoremarketing.com/?p=131598 (year not verified from the URL).",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CPRT.json",
+    "text": "Progressive's October 2026 monthly report (2026-11-18) shows personal auto policies in force up 7% (direct, 16.8M) and 6% (agency, 11.4M) YoY. A growing insured fleet at a major auto carrier supports the underlying assignment trend, consistent with Copart's statement that domestic insurance assignments ex-the-lost-customer were +2.3%.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://globenewswire.com/news-release/2026/11/18/3405621/0/en/progressive-reports-october-2026-results.html",
+    "source_date": "2026-11-18",
+    "reaction_history_on_this_line": "No resolved instance of this proxy moving CPRT; the US insurance units line has never been rewarded (see finding 2).",
+    "why_not_priced": "Barely relevant to price: PIF growth is public and not company-specific to Copart, and whether Progressive is a Copart customer is not established. It is a proxy.",
+    "independence": "Proxy only. It conflicts with RB Global's 'somewhat stable' industry volumes (finding 2), which is the broader and more direct series, so it is sized below it.",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CPRT.json",
+    "text": "The stock rebounded from a $26.27 close on 2026-10-14 to $32.67 on 2026-11-30 (+24%, +8.5% over 20 sessions, +5.2% over 5) with no company news. Trefis notes the +6.0% on 2026-11-02 had no announcement. This rebound runs into a print history of 0 positive reactions in 7, and FY27 EPS estimates were cut from about $1.87 to $1.66 over the same period.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://query1.finance.yahoo.com/v8/finance/chart/CPRT?range=6mo&interval=1d",
+    "source_date": "2026-11-30",
+    "reaction_history_on_this_line": "All 7 prior prints fell (-0.71% to -11.52%, median -2.8%), including Q1 FY26's EPS beat.",
+    "why_not_priced": "The rebound itself is the price, not a hidden fact. The point is that the run-up raised the bar into a print whose fundamentals (findings 1-2) were still deteriorating at the last report. The +5.94 put skew shows the options market already leans this way, so part of it is paid for. Short interest is about 4% of float, so there is no squeeze mechanism against it.",
+    "independence": "Trefis, 2026-11-03 (https://www.trefis.com/stock/cprt/articles/622235/what-just-happened-to-copart-stock/2026-11-03): +17.3% in the month to Nov 2 with no company news, and peers LKQ/RBA up the same day, so part of the rally is sector-wide. FY27 EPS at $1.66 (Chartmill, 2026-11-15) against $1.87 a year earlier (Barchart preview, https://finance.yahoo.com/news/earnings-preview-expect-coparts-report-231826051.html).",
+    "i": 5
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CPRT.json",
+    "text": "Copart's 2026 annual meeting is on 2026-12-01, the same day as the print. Shareholders vote on a 20M-share, 10-year option for CEO Jay Adair, granted 2026-10-14 at four strike tranches ($26.27, which was that day's close and the 52-week low, then $35.03, $43.78 and $52.54), vesting after 5 years, with a $1 salary and no other equity for 10 years. The grant is forfeited if the vote fails. The board recommends FOR, and a similar structure passed before.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/900075/000119312526424052/d177727d8k.htm",
+    "source_date": "2026-10-16",
+    "reaction_history_on_this_line": "No resolved instance in this window; the 2026-10-16 8-K disclosing the grant coincided with the start of the rebound (+5.6% on 10-15, flat 10-16) but with ACV closing at the same time.",
+    "why_not_priced": "It is public and expected to pass, so it is near zero. A surprise failure, or proxy-adviser opposition I could not find, is the only way it matters. Up to 2% dilution sits against strong alignment.",
+    "independence": "Proxy summary at https://quartr.com/events/copart-inc-cprt-proxy-filing_3YlFYr5n (DEF 14A filed 2026-10-22) confirms the 2026-12-01 vote. No ISS or Glass Lewis position found.",
+    "i": 6
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CPRT.json",
+    "text": "Used-vehicle values were flat to up in Copart's quarter. The Manheim index was 205.9 in September 2026 (-0.6% YoY) and 207.4 through mid-October (+2.2% YoY, +0.7% m/m). That supports flat-to-higher salvage ASPs after US insurance ASP grew +3.7% in Q4 FY26.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.coxautoinc.com/insights/manheim-used-vehicle-value-index-mid-october-2026-trends/",
+    "source_date": "2026-10-17",
+    "reaction_history_on_this_line": "ASP gains (+8.4% US in Q1 FY26, +3.7% in Q4 FY26) have not prevented negative reactions.",
+    "why_not_priced": "It is a public macro series, so little is unpriced. Salvage ASP follows scrap and international demand as well as used values. Small.",
+    "independence": "RB Global reported automotive ASP up ~8% in calendar Q3 2026 (https://www.webull.com/news/15895126421204992), the same direction. That transcript is shared with finding 2.",
+    "i": 7
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "CPRT.json",
+    "text": "Simply Wall St claim that a major national carrier shifted business to IAA in 2025",
+    "source": "https://simplywall.st/stocks/us/commercial-services/nasdaq-cprt/copart/news/how-investors-may-respond-to-copart-cprt-losing-insurance-vo/amp",
+    "first_hunter_reason": "duplicate",
+    "i": 8
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "CPRT.json",
+    "text": "Third-party aggregators (Chartmill, TipRanks, Benzinga) listed the report date as Nov 18 or Nov 23",
+    "source": "https://www.chartmill.com/stock/quote/CPRT/estimates",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 9
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "CPRT.json",
+    "text": "Weiss Ratings alert of a fresh 52-week low at $30.59 with analysts trimming models (undated, probably mid-2026)",
+    "source": "https://weissratings.com/en/instant-news-alerts/copart-inc-cprt-down-5-5-time-to-walk-away",
+    "first_hunter_reason": "no_source",
+    "i": 10
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "CPRT.json",
+    "text": "Director David J. Berger (Wilson Sonsini) added to the board, 8-K 2026-08-18",
+    "source": "https://secure.businesswire.com/news/home/20260817276815/en/Copart-Announces-the-Addition-of-David-J.-Berger-to-Its-Board-of-Directors",
+    "first_hunter_reason": "duplicate",
+    "i": 11
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CPRT.json",
+    "text": "Q1 FY27 sell-side preview with a dated consensus: Chartmill and Barchart pages refused fetch or were empty; consensus taken from search snippets only",
+    "i": 12
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CPRT.json",
+    "text": "Identity and timing of the lost insurance customer: not named in the Q2, Q3 or Q4 FY26 calls or press; Simply Wall St 2026-01-09 says an unnamed national carrier shifted to IAA in 2025",
+    "i": 13
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CPRT.json",
+    "text": "Analyst rating changes in November 2026: none found (latest JPMorgan upgrade to Overweight, PT $40, 2026-09-03)",
+    "i": 14
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CPRT.json",
+    "text": "Insider open-market purchases since September 2026: none found (Form 4s on 2026-10-19 and 10-21 are a director and the CEO option grant)",
+    "i": 15
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CPRT.json",
+    "text": "Why the release moved from amc to bmo with an 8am call: no stated reason; it coincides with the 2026-12-01 annual meeting",
+    "i": 16
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CPRT.json",
+    "text": "Hurricane Isaias vehicle-loss counts and any Copart CAT statement: none found",
+    "i": 17
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CPRT.json",
+    "text": "ACV Q3 2026 standalone results: not published (acquired before its report date)",
+    "i": 18
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CPRT.json",
+    "text": "CCC Q3 2026 total-loss data from CCC directly: not found; the 22.8% figure is via RB Global's call",
+    "i": 19
+   }
+  ]
+ },
+ {
+  "id": "us/2026-11-30/CTRN",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "CTRN",
+   "event_date": "2026-12-01",
+   "session": "bmo",
+   "as_of_utc": "2026-11-30T18:08:34+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-11-30",
+    "spot": 42.0204,
+    "run_up_5d_pct": 4.17,
+    "run_up_20d_pct": -12.75,
+    "pct_from_52w_high": -44.84,
+    "pct_from_52w_low": 15.82,
+    "realised_vol_20d_annualised_pct": 102.7,
+    "avg_volume_20d": 238357
+   },
+   "cik": "0001318484",
+   "history": {
+    "moves": [
+     {
+      "event_date": "2026-08-25",
+      "session": "bmo",
+      "move_pct": -6.24,
+      "session_conflict": {
+       "tagged_session": "bmo",
+       "volume_says": "bmo",
+       "event_day_volume": 664100,
+       "next_day_volume": 196300,
+       "median_20d_before": 114250,
+       "move_as_tagged_pct": -6.24,
+       "move_if_bmo_pct": -6.24,
+       "note": "the event date carries the volume spike, so the market reacted on that date and the print was bmo. If tagged amc, the recorded move is the day-after give-back and may carry the wrong sign."
+      }
+     },
+     {
+      "event_date": "2026-08-10",
+      "session": "bmo",
+      "move_pct": 2.04
+     },
+     {
+      "event_date": "2026-06-02",
+      "session": "bmo",
+      "move_pct": 4.13
+     },
+     {
+      "event_date": "2026-05-27",
+      "session": "amc",
+      "move_pct": 8.37
+     },
+     {
+      "event_date": "2026-03-17",
+      "session": "bmo",
+      "move_pct": 16.96,
+      "session_conflict": {
+       "tagged_session": "bmo",
+       "volume_says": "bmo",
+       "event_day_volume": 365600,
+       "next_day_volume": 119000,
+       "median_20d_before": 72000,
+       "move_as_tagged_pct": 16.96,
+       "move_if_bmo_pct": 16.96,
+       "note": "the event date carries the volume spike, so the market reacted on that date and the print was bmo. If tagged amc, the recorded move is the day-after give-back and may carry the wrong sign."
+      }
+     },
+     {
+      "event_date": "2025-12-02",
+      "session": "bmo",
+      "move_pct": -1.36
+     },
+     {
+      "event_date": "2025-08-26",
+      "session": "bmo",
+      "move_pct": -0.24
+     },
+     {
+      "event_date": "2025-06-03",
+      "session": "bmo",
+      "move_pct": 21.7
+     }
+    ],
+    "n": 8,
+    "basis": "8-K item 2.02 acceptance times (exact)",
+    "median_abs_move_pct": 5.19,
+    "max_abs_move_pct": 21.7,
+    "up_count": 5,
+    "session_conflicts": 2
+   },
+   "event_plausibility": {
+    "days_since_last_print": 98,
+    "median_gap_days": 71,
+    "ratio": 1.38,
+    "last_print": "2026-08-25",
+    "verdict": "fits_cadence",
+    "reason": "98 days since the last print against a 71-day cadence"
+   },
+   "options": {
+    "status": "no_options_market"
+   },
+   "deadband_pct": 2.6,
+   "deadband_basis": "half the median of 8 prior reactions, floored at 1.5%",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": 5.19,
+   "expected_move_basis": "median historical reaction (no usable option chain)",
+   "baseline_quality": {
+    "options_usable": false,
+    "history_events": 8,
+    "history_usable": 8,
+    "event_plausibility": "fits_cadence",
+    "priced_direction_available": false,
+    "tier": "partial",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "No sourced Q3 consensus: Zacks, Benzinga, Nasdaq and MarketBeat were blocked or showed no Q3 row. The bar is built from company guidance. FY26 guide (8-K 2026-08-25, https://www.sec.gov/Archives/edgar/data/0001318484/000110465926100524/tm2623924d1_ex99-1.htm): comps +9-11%, sales +10-12%, adj. EBITDA $38-42M, H2 outlook 'maintained'. With H1 sales of $442.5M (Q1 $230.9M + Q2 $211.6M) on an FY25 base of $820.0M, H2 sales are implied at $460-476M (+7.5-11.4%) and H2 comps at roughly 6-10%. H2 adj. EBITDA is implied at $18.6-22.6M against H1's $19.4M. Two-analyst FY revenue consensus is $909.7M (stockanalysis.com, S&P Global, D.A. Davidson + Craig-Hallum, https://stockanalysis.com/stocks/ctrn/forecast/), which implies H2 $467M (+9.3%). At last year's Q3 share of H2 (46%) that gives a Q3 revenue bar of about $215M (+9% on $197.1M), against a Q3 FY25 adj. EBITDA loss of $2.9M. Single-source at the quarter level, so every finding is capped small.",
+   "positioning_check": "Short interest 1,207,627 shares at the 2026-11-13 settlement, 4.40 days to cover (equibles.com from FINRA, https://equibles.com/stocks/ctrn/short-interest?range=6m). Earlier settlements: 1,244,550 (10-30), 1,264,064 (10-15), 1,272,430 (09-30), up from 919,029 on 09-15, so the short was built after the CFO-departure 8-K. That is 14.5% of 8,339,447 shares outstanding, and roughly 17-19% of float once Fund 1's 12.9% and insiders are excluded (estimate). No option chain (baseline: no_options_market), so no skew. Tape: spot $42.02, -12.75% over 20d, +4.17% over 5d, -44.8% from the 52w high (weekly closes ~$72-74 in August), realised vol 103% annualised. Supply: Fund 1/Pleasant Lake sold 750,000 shares (9% of shares out) at $45.76 on 2026-11-05 and still holds 1,073,486 (12.9%). A $100M universal shelf (S-3 filed 2026-08-25, effective 2026-09-21) is undrawn as far as the record shows.",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "On the 2026-08-25 call management said Q3-to-date comps ran ~25% on a two-year stack through back-to-school, the heaviest part of Q3. Against Q3 FY25's +10.8% compare that is roughly +14% for August, while the maintained H2 outlook implies only ~6-10% H2 comps. Sept-Oct could slow to ~6-7% and Q3 would still comp around 9-10%, above the ~9% sales growth the two-analyst FY consensus implies for Q3.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.webull.com/news/15503561923290112",
+    "source_date": "2026-08-25 (call; transcript posted 2026-09-01)",
+    "reaction_history_on_this_line": "Comp beats are not reliably bought here. Q2 FY26 comp +10.5% with a raised guide fell -6.24% on the print, after the +2.04% pre-announcement. Q4 FY25 (comp +8.9%, first FY26 guide) +16.96%. Q3 FY25 (comp +10.8%, raised FY guide) -1.36%. Q1 FY25 +21.7%.",
+    "why_not_priced": "The statement is public, but the stock has fallen from ~$71 (week of 2026-08-31) to $42 since it was made. The tape is pricing a sharp Sept-Oct slowdown that no company or broker document records. If the August run-rate were in the price, the stock would not sit 45% off its high with 14.5% of shares short and two Buy targets at $81-101.",
+    "independence": "Q2 release confirms the H2 outlook was 'maintained' with FY comps raised to 9-11% (https://www.sec.gov/Archives/edgar/data/0001318484/000110465926100524/tm2623924d1_ex99-1.htm); same company, different document. Q3 FY25 compare of +10.8% from https://www.sec.gov/Archives/edgar/data/1318484/000110465925117520/tm2532457d1_ex99-1.htm.",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "Off-price peers that reported after Citi Trends last spoke were strong through Q3. Ross comped +8% for Aug-Oct 2026 on a +7% compare, traffic-driven and above its own guide. Placer.ai's 2026-11-16 note puts Ross same-store visits up 12.3% in Q3 with near-10% gains every month, and T.J. Maxx visits turned positive in September and accelerated in October.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/0000745732/000074573226000047/q326exhibit991.htm",
+    "source_date": "2026-11-19",
+    "reaction_history_on_this_line": "No record of CTRN trading on a peer read. CTRN's own comps have run above Ross's in each of the last four quarters (Q1 FY26 13.9%, Q2 10.5%).",
+    "why_not_priced": "CTRN fell from ~$45 to ~$40 in the week of the Ross print and did not respond to it. Ross's core customer is better off than CTRN's (dd's DISCOUNTS is the closer comparison, and no dd's comp was disclosed), so the market may have discounted the read-through.",
+    "independence": "Placer.ai visit data, a different source from Ross's release: https://www.placer.ai/anchor/articles/off-price-on-course-ross-and-tjx-in-q3-2026 (2026-11-16). This is a proxy; neither source names Citi Trends.",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "Two apparel peers closer to CTRN's customer or weather exposure stalled in Q3 2026. Burlington comped +1%, at the low end of guidance: momentum held through late September, then an unseasonably warm October and higher gas prices hit traffic, and Q4 EPS was cut $0.20 on fuel and freight surcharges. Cato, a lower-income Southeast women's apparel chain, comped -1% with gross margin down 200bp on markdowns and said fuel costs and inflation will keep squeezing its customer into Q4.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001579298/000119312526473122/burl-ex99_1.htm",
+    "source_date": "2026-11-24",
+    "reaction_history_on_this_line": "No record of CTRN trading on a peer read. In FY26 CTRN comped +13.9% and +10.5% while Cato's nine-month comps were -0.6%, so these customer bases have already diverged.",
+    "why_not_priced": "Likely partly priced: CTRN fell ~10% between 11-13 and 11-20 around the Cato print, then rose 4% in the last five sessions. October is outside the window management described on 08-25 and is the slice least visible to anyone.",
+    "independence": "Cato release via FashionUnited (2026-11-19): https://fashionunited.com/news/business/cato-fashions-reports-wider-q3-net-loss-as-inflation-hits-consumer-spending/2026111975864. Independent of the Burlington release. This is a proxy; Placer's off-price category series (finding 2) points the other way.",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "SNAP enrollment fell by more than 5.3M year on year by April 2026, with benefits down over 20% in Georgia, Florida and Louisiana (core CTRN states). On 2026-10-01 states took on 75% of SNAP administrative costs, which may slow enrollment further in Q3's last month.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.supermarketnews.com/food-accessibility/new-snap-requirements-shed-over-5-3m-consumers",
+    "source_date": "2026-08-11",
+    "reaction_history_on_this_line": "No company statement links SNAP to comps. The enrollment drop was already in place during Q1 and Q2 FY26, when comps were +13.9% and +10.5%.",
+    "why_not_priced": "Largely priced and largely already in the base: the same headwind sat under two double-digit comp quarters. Only the October cost shift is new to Q3.",
+    "independence": "OPB on the 2026-10-01 funding change: https://www.opb.org/article/2026/10/01/snaps-funding-model-is-changing-heres-what-that-means/. This is a macro-to-company proxy that the company has not confirmed.",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "Positioning: 1.21M shares short (14.5% of shares out, ~17-19% of float est., 4.4 days to cover at the 2026-11-13 settlement), built from 0.92M after the 09-11 CFO announcement. The stock is down 42% from early September to $42 against two Buy targets of $81-101, with no Q3 pre-release. Fund 1's 750k block at $45.76 on 11-05 cleared much of the near-term supply; its 13D/A calls it 'portfolio rebalancing' and 'continues to express confidence' in management, though 12.9% remains.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://equibles.com/stocks/ctrn/short-interest?range=6m",
+    "source_date": "2026-11-13 settlement",
+    "reaction_history_on_this_line": "Q4 FY25 (+16.96%) and Q1 FY25 (+21.7%) show the upside tail when a print clears a doubting tape. The Q2 FY26 -6.24% came off a stock near its high.",
+    "why_not_priced": "The short is visible, but a squeeze is a mechanism, not a level. It pays only if the comp and guide clear the bar, and it adds convexity to the upside that a median-reaction anchor of 5.2% does not carry.",
+    "independence": "Fund 1 Form 4 for the 11-05 sale: https://www.sec.gov/Archives/edgar/data/1318484/000092189526002986/xslF345X06/form413866006_11092026.xml. 13D/A with the 12.9% residual and purpose text: https://www.sec.gov/Archives/edgar/data/1318484/000092189526002985/xslSCHEDULE_13D_X02/primary_doc.xml.",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "On 11-30, the day before the print, Citi Trends appointed Kamau Witherspoon (ex-CEO of Target's Shipt, ex-Target SVP Operations) as President reporting to CEO Seipel. Announcing a senior external hire 24 hours before results is more consistent with a quarter the board is comfortable presenting than with a miss. The CFO search announced 09-11 is still open, and a successor could be named with the print.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.stocktitan.net/news/CTRN/cititrends-appoints-kamau-witherspoon-as-1gp69ahwl2t0.html",
+    "source_date": "2026-11-30",
+    "reaction_history_on_this_line": "No prior management-change print to compare. The 09-11 CFO-departure announcement coincided with a -15% week (weekly closes $71.16 to $60.62).",
+    "why_not_priced": "It came out on the session before the print, on a stock trading 238k shares a day, and gives no compensation or succession terms. This is inference from timing.",
+    "independence": "CFO 8-K: https://www.sec.gov/Archives/edgar/data/0001318484/000110465926106889/tm2625224d1_8k.htm (2026-09-11). Same company, different event.",
+    "i": 5
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "Chief Merchandising Officer Lisa Powell sold 10,000 of 23,970 shares (42%) on the open market at $70.10 on 2026-09-04. The sale was not under a 10b5-1 plan and came about five weeks into Q3, six days before the CFO told the company she was leaving.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926105983/0001104659-26-105983.txt",
+    "source_date": "2026-09-08",
+    "reaction_history_on_this_line": "No earlier case of an officer sale before a print to compare.",
+    "why_not_priced": "Mostly priced: public since 09-08, and the stock is 40% below the sale price. What remains is a merchant seeing early fall sell-through and choosing to sell.",
+    "independence": "none. The 2026-08-28 Form 144s were not opened and may be the same sale.",
+    "i": 6
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "Unlike Q1 (pre-announced 05-27) and Q2 (08-10), Q3 was not pre-announced. The date-setting release of 11-17 carried no numbers. Both earlier pre-releases were explicitly tied to conference appearances (Craig-Hallum 05-28, D.A. Davidson 08-10), and no Sep-Nov conference appearance was found.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.stocktitan.net/news/CTRN/",
+    "source_date": "2026-11-17",
+    "reaction_history_on_this_line": "Q3 FY25 also had no pre-release; the print moved -1.36%.",
+    "why_not_priced": "This is an inference from an absence. Because the earlier pre-releases were conference-driven, the absence is weak evidence, and the market can see it too.",
+    "independence": "The conference-tied pattern is in the Q1 pre-release headline: https://www.barchart.com/story/news/2160649/cititrends-pre-announces-strong-preliminary-q1-sales-and-ebitda-in-advance-of-conference-participation",
+    "i": 7
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "Freight risk to H2 margin. On 08-25 Citi Trends said higher freight from fuel surcharges would persist and was 'built into' the FY guide. Burlington's 11-24 Q4 EPS cut was attributed specifically to fuel surcharges and freight rising beyond plan.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001579298/000119312526473122/burl-ex99_1.htm",
+    "source_date": "2026-11-24",
+    "reaction_history_on_this_line": "Q4 FY25: gross margin slightly missed internal expectations on freight and markdowns, but the reaction was +16.96% on comps and the guide.",
+    "why_not_priced": "Mostly inside the company's own guide, which already assumed elevated freight. Only the increment since August is new.",
+    "independence": "Same Burlington document as finding 3, so the two share a source; the comp read and the freight read are different lines. CTRN's freight statement is in the Q2 call transcript, https://www.webull.com/news/15503561923290112.",
+    "i": 8
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "Clean inventory entering Q3: inventory was $126.4M at 2026-08-01, up 7.5% against +10.9% sales and +10.5% comps. That supports the 50-70bp FY gross-margin expansion guide versus markdown-driven misses at Cato (-200bp).",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001318484/000110465926100524/tm2623924d1_ex99-1.htm",
+    "source_date": "2026-08-25",
+    "reaction_history_on_this_line": "Q2 FY26 gross margin +60bp and the stock still fell -6.24%; this line has not driven reactions on its own.",
+    "why_not_priced": "Public and small; filed because it decides whether a Sept-Oct slowdown would turn into markdowns. It inherits the bar caveat.",
+    "independence": "Same Q2 release as the outlook in finding 1.",
+    "i": 9
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "Easy Q4 compare that may show up in the holiday outlook given on the call: January winter storms in Q4 FY25 shut nearly half the fleet for several days, and Q4 FY25 gross margin missed plan on freight and late markdowns. Q4 FY26 laps that, which supports a held or raised FY guide.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.fool.com/earnings/call-transcripts/2026/03/17/citi-trends-ctrn-q4-2025-earnings-transcript",
+    "source_date": "2026-03-17",
+    "reaction_history_on_this_line": "Guide raises: +16.96% (Q4 FY25 initial guide), +4.13% (Q1 FY26 raise), -6.24% (Q2 FY26 raise). Mixed.",
+    "why_not_priced": "January sits outside any preview window and outside Q3; the storm hit was disclosed in March and is easy to forget. Its size in comp points is not quantified.",
+    "independence": "Q4 FY25 summary (Yahoo, https://finance.yahoo.com/news/citi-trends-inc-q4-2025-164630592.html); same call.",
+    "i": 10
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "Fund 1/Pleasant Lake still holds 1,073,486 shares (12.9%) after the 11-05 block; further sales are possible after the print, alongside an undrawn $100M universal shelf (effective 2026-09-21). No dated sale is known.",
+    "resolves_by": "undated, after 2026-12-02",
+    "source": "https://www.sec.gov/Archives/edgar/data/1318484/000092189526002985/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "i": 11
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "Fiscal 2027 plan of ~40 new stores, which the shelf and $55.9M cash would fund. It would be detailed with Q4 results in March 2027.",
+    "resolves_by": "2027-03",
+    "source": "https://www.webull.com/news/15503561923290112",
+    "i": 12
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "A story that a $100M shelf registration eclipsed an earnings beat and raised outlook",
+    "source": "https://www.webull.com/news/15464625673552896",
+    "first_hunter_reason": "no_source",
+    "i": 13
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "RTTNews: 'shares fell more than 13% after Q3 results fell short of analysts' view'",
+    "source": "https://www.rttnews.com/3408019/citi-trends-shares-drop-after-q3-results-fell-short-of-analysts-view.aspx",
+    "first_hunter_reason": "no_source",
+    "i": 14
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "Tickeron's 11-06 claim that Q2 FY26 revenue 'missed estimates'",
+    "source": "https://tickeron.com/blogs/why-is-citi-trends-ctrn-stock-down-12-54-today-30732/",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 15
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "General Counsel Lovesh Puri Form 4: 189 shares withheld for tax (code F) at $51.56 on 2026-09-30",
+    "source": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926115594/0001104659-26-115594.txt",
+    "first_hunter_reason": "duplicate",
+    "i": 16
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "CTRN.json",
+    "text": "New holders: Driehaus 13G 5.36% (447,139 shares, event 2026-09-30) and BlackRock 13G/A 7.4% (618,089)",
+    "source": "https://www.sec.gov/Archives/edgar/data/938206/000093820626000060/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "first_hunter_reason": "duplicate",
+    "i": 17
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CTRN.json",
+    "text": "A Q3 FY26 quarterly consensus (EPS/revenue): Zacks bot-blocked, Benzinga/MarketBeat 403, Nasdaq 503, Yahoo quoteSummary 401; stockanalysis has FY only",
+    "i": 18
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CTRN.json",
+    "text": "Analyst rating or price-target changes Sep-Nov 2026: none found (latest D.A. Davidson $81 on 2026-08-25, Craig-Hallum $73 on 2026-06-03)",
+    "i": 19
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CTRN.json",
+    "text": "Citi Trends conference appearances Sep-Nov 2026: none found",
+    "i": 20
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CTRN.json",
+    "text": "Placer.ai chain-level Citi Trends 2026 visit data: chain page 404",
+    "i": 21
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CTRN.json",
+    "text": "Tariff/IEEPA refund exposure in the 10-Q filed 2026-09-09: nothing in the visible text",
+    "i": 22
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CTRN.json",
+    "text": "Share repurchases: none in H1 FY26, $40.0M authorization remaining (10-Q)",
+    "i": 23
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CTRN.json",
+    "text": "An 8-K item 2.02 or 7.01 preliminary-results filing since 08-25: none; only 8-Ks on 09-11 (CFO) and 11-30 (President)",
+    "i": 24
+   }
+  ]
+ },
+ {
+  "id": "us/2026-11-30/MOB",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "MOB",
+   "event_date": "2026-11-30",
+   "session": "amc",
+   "as_of_utc": "2026-11-30T18:08:30+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-11-30",
+    "spot": 1.52,
+    "run_up_5d_pct": 23.58,
+    "run_up_20d_pct": -53.52,
+    "pct_from_52w_high": -83.59,
+    "pct_from_52w_low": 23.58,
+    "realised_vol_20d_annualised_pct": 149.3,
+    "avg_volume_20d": 302621
+   },
+   "cik": "0001898643",
+   "history": {
+    "moves": [],
+    "n": 0,
+    "basis": "foreign private issuer: its 6-K exhibits are on www.sec.gov and SEC_USER_AGENT is not set to a User-Agent with a contact address, and www.sec.gov refuses requests without one (403), so its earnings dates were not looked for",
+    "median_abs_move_pct": null,
+    "max_abs_move_pct": null,
+    "up_count": 0,
+    "session_conflicts": 0
+   },
+   "event_plausibility": {
+    "verdict": "unknown",
+    "reason": "fewer than 3 prior prints to infer a cadence from"
+   },
+   "options": {
+    "status": "empty_chain",
+    "expiry": "2026-12-18"
+   },
+   "deadband_pct": 9.41,
+   "deadband_basis": "one day at 20d realised vol (no earnings history on EDGAR)",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": null,
+   "expected_move_basis": "median historical reaction (no usable option chain)",
+   "baseline_quality": {
+    "options_usable": false,
+    "history_events": 0,
+    "history_usable": 0,
+    "event_plausibility": "unknown",
+    "priced_direction_available": false,
+    "tier": "thin",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "Disputed/unsourced. Stockanalysis (S&P Global, 1 analyst in the table) FY2026E revenue $5.93M (https://stockanalysis.com/stocks/mob/forecast/, checked 2026-11-20). Against H1 actual $1.73M that implies about $2.1M a quarter in H2. Benzinga/Seeking Alpha show FY26 $10-11M (stale, April 2026), and Chartmill shows a $3.29M quarterly figure under a mislabelled date. The company gives no quarterly guidance; its only target is a cash-flow-positive run rate of >$12M annual revenue (about $3M/quarter), with no date (Q2 call summaries). Every size is capped small because the bar cannot be sourced to two agreeing estimates.",
+   "positioning_check": "Short interest 261,346 shares = 2.19% of float, 2.30 days to cover (stockanalysis.com statistics page, read 2026-11-30, settlement date not shown: https://stockanalysis.com/stocks/mob/statistics/). Not crowded, so no squeeze mechanism against a negative. No usable option chain (baseline: empty_chain), so no skew. Tape: spot $1.52, -53.5% over 20d, +23.6% over 5d (bounce off the low into the print), +7.8% intraday today, 20d realised vol 149%, about 300k shares/day (about $0.45m turnover). Market cap $19.8M on 13.01M shares; insiders 8%, institutions 22.5%.",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "MOB.json",
+    "text": "Q3 2026 revenue is likely $0.7-1.2M, flat to down from Q2's $1.2M and roughly flat against Q3 2025's $987k. Confirmed backlog was only $1.0M at June 30, 2026 (company H1 release). No new OPF-L program orders arrived in Q3: cumulative program orders since Q4 2025 were about $3.84M before the Nov 17 $863k follow-on, which matches the $1.5M prior + about $0.2M initial orders + the April $2.2M. The other Q3 orders (Aug 5 Israeli loitering-munition initial order, Sept 14 Asia GCS follow-on) carried undisclosed, i.e. small, values. That sits far below the single sourced estimate's implied H2 run rate of about $2.1M a quarter (FY26E $5.93M).",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://finviz.com/news/382007/mobilicom-reports-financial-and-operational-results-for-the-six-months-ended-june-30-2026",
+    "source_date": "2026-08-13",
+    "reaction_history_on_this_line": "Baseline history is empty (SEC lookup unavailable). Stocktitan release-day end-of-day changes: May 27, 2026 Q1 release (revenue $548k, down from $844k YoY, backlog up to $1.8M) +21.53%; Aug 13, 2026 H1 release (Q2 $1.2M, backlog down to $1.0M) +6.09%. Whether those are pre- or post-release closes is unclear. So this name has risen on revenue declines when backlog or orders were framed well: the revenue line has not been punished.",
+    "why_not_priced": "The only published estimate (FY26E $5.93M) still implies about $2.1M a quarter in H2. If the market had worked the backlog arithmetic, that estimate would have been cut, or aggregators would show a Q3 figure near $1M. Partly priced, though: the stock is -84% from its 52-week high and -53% in 20 days, so the tape already expects little.",
+    "independence": "The Nov 17 order release gives the cumulative $4.7M program figure that makes the Q3 order gap visible (https://www.panabee.com/news/mobilicom-secures-863-000-follow-on-order-as-u-s-program-orders-reach-4-7-million, 2026-11-17). The April release says the $2.2M order ships through year-end (https://finviz.com/news/346064/mobilicom-secures-22-million-in-new-purchase-orders-for-us-dow-program-of-record-with-tier-1-drone-manufacturer). Both are company documents, so this is one company source family, not independent confirmation of the Q3 revenue figure itself.",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "MOB.json",
+    "text": "Q4 order rebuild is the line the call can lean on. Since the quarter ended: an $863k OPF-L follow-on (Nov 17, program total ~$4.7M, monthly deliveries continuing), the first US contract manufacturer engaged in Phoenix with initial domestic products targeted by end-2026 (Nov 12), and nine Tier-1 design wins in the pipeline. The company targets a >$12M annual, cash-flow-positive run rate. Backlog at Sept 30 is likely below $1M, but Q4 orders give management a better forward number than the reported quarter.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://finviz.com/news/421588/mobilicom-establishes-first-us-manufacturing-operations-to-address-growing-domestic-defense-demand",
+    "source_date": "2026-11-12",
+    "reaction_history_on_this_line": "Order announcements have not been bought: Nov 17 ($863k follow-on) closed -21.23% and Aug 5 (design win) 0.00%, while Jul 30 (design win) +8.29% (stocktitan). The two results releases closed +21.5% and +6.1% on the release day, when backlog/order framing was positive.",
+    "why_not_priced": "The orders are public, and the stock fell 21% on the Nov 17 release, so the order itself is in the price. What is not public is the Sept 30 backlog and any Q4 revenue or backlog figure the call gives. A priced positive would look like the stock holding above its pre-Nov levels (~$3); it is at $1.52.",
+    "independence": "Teledyne FLIR (the likely OPF-L prime: a >$5B-revenue US drone maker on a $249M program) won a $42.5M Delivery Order 3 for 600+ Rogue 1 systems with deliveries from summer 2026 (https://www.businesswire.com/news/home/20251205322469/en/Teledyne-FLIR-Defense-Awarded-%2442.5-Million-Drone-Contract-for-U.S.-Marine-Corps-Organic-Precision-Fires-Light-Program, 2025-12-05). That supports continued monthly pull, but it is inference: Mobilicom has not named its customer.",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "MOB.json",
+    "text": "A $200M universal shelf (F-3 filed 2026-10-01, declared effective 2026-10-13) sits over a $19.8M market cap. Shares outstanding rose only from 12,867,653 (June 30) to 13,013,107 (Sept 30) per the F-3, so the company did not tap equity in Q3. Estimated cash at Sept 30 is about $13M ($15.2M at June 30 + ~$0.7M tax refund, less $0.6-0.86M/month burn), roughly 15-20 months of runway. The F-3 mentions no current sales agreement or ATM under the new shelf. Microcaps often raise right after a print, but management said in August it does not need capital, and baby-shelf limits (public float ~$18M) cap any takedown at about $6M in 12 months.",
+    "lands_on": "financing",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1898643/000121390026105792/ea0306990-f3_mobilicom.htm",
+    "source_date": "2026-10-01",
+    "reaction_history_on_this_line": "No offering under this shelf yet. The stock fell about 53% in 20 days after the shelf went effective, with no stated cause.",
+    "why_not_priced": "Partly priced: the slide after the shelf went effective may already reflect overhang. A takedown announced the night of or the morning after the print would land inside the window. Answer to 'what the money buys': the Phoenix onshoring and the working capital for monthly deliveries, but backlog is shrinking, not ramping. So this is not financing that funds visible demand, and there is no going-concern flag either. Net, a small negative.",
+    "independence": "The EDGAR submissions index shows the EFFECT notice on 2026-10-13 and no 424B prospectus supplement filed since (https://data.sec.gov/submissions/CIK0001898643.json). Same filer, so not independent.",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "MOB.json",
+    "text": "Operating expenses tripled: H1 2026 opex was $9.31M against $3.33M in H1 2025, with an operating loss of $8.42M, adj. EBITDA of -$2.91M and operating cash burn of $859k/month ($591k adjusted for $1.61M of RSU/option tax payments). Q4 adds Phoenix contract-manufacturing setup costs. So the Q3 loss will be large against about $1M of revenue at a 52% gross margin.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://finviz.com/news/382007/mobilicom-reports-financial-and-operational-results-for-the-six-months-ended-june-30-2026",
+    "source_date": "2026-08-13",
+    "reaction_history_on_this_line": "The H1 release carrying this opex jump closed +6.09% on the release day (stocktitan), so the loss line has not been punished.",
+    "why_not_priced": "Mostly priced. The cost base has been public since August. Only the Q3 cash figure is new, and a cash number above about $13M would show burn was lower than the run rate.",
+    "independence": "Shares the H1 release with the first finding, but rests on a different line (costs, not revenue).",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "MOB.json",
+    "text": "The stock bounced +23.6% in 5 sessions to the print (+7.8% intraday today, from a low of about $1.23) after falling 53.5% over 20 days. Short interest is only 2.2% of float, so the bounce is not a squeeze; it is buying into the call on about $0.45M/day of turnover, which raises sell-the-news risk if the quarter shows the order gap.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://stockanalysis.com/stocks/mob/statistics/",
+    "source_date": "2026-11-30",
+    "reaction_history_on_this_line": "No usable history for run-up versus reaction on this name.",
+    "why_not_priced": "It is the price itself, so it is priced by definition. It is filed so the panel sees the setup. Sized 0 because a microcap run-up with no stated cause is not evidence of direction.",
+    "independence": "Sealed baseline tape: run_up_5d_pct 23.58, run_up_20d_pct -53.52 (research/2026/11/2026-11-30/edge-panel/baselines/MOB.json).",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "MOB.json",
+    "text": "Regulatory overhang removed earlier in the year: the FCC's conditional approval for Mobilicom's SkyHopper series and ICE software (March 18, 2026) was originally due to lapse on Dec 31, 2026. In July 2026 the FCC said conditional approvals will not terminate at Dec 31 so long as the applicant complies with its approved onshoring plan. The Phoenix manufacturing announcement (Nov 12) is that onshoring plan advancing, so the call can confirm the product stays saleable into 2027.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://dronelife.com/2026/07/27/fcc-conditional-drone-approvals-onshoring-framework/",
+    "source_date": "2026-07-27",
+    "reaction_history_on_this_line": "No release-day reaction is attributable to this line.",
+    "why_not_priced": "Public since July, so mostly priced. It only matters if management ties the Phoenix timeline to the approval on the call.",
+    "independence": "The FCC's own March notice lists Mobilicom's SkyHopper in the first conditional-approval batch (https://dronelife.com/2026/03/20/fcc-updates-covered-list-introduces-first-conditional-approvals-for-drone-systems/).",
+    "i": 5
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "MOB.json",
+    "text": "AGM on 2026-12-22 (virtual) with one resolution, the re-election of director Guy Givoni. There are no share-issuance, placement-ratification or capacity resolutions, so the AGM does not signal an imminent raise.",
+    "resolves_by": "2026-12-22",
+    "source": "https://www.sec.gov/Archives/edgar/data/1898643/000121390026124439/ea031368101ex99-1.htm",
+    "i": 6
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "MOB.json",
+    "text": "Virtual investor summit on Dec 9, 2026 and initial US-made products targeted by end-2026: both catalysts fall after the exit window.",
+    "resolves_by": "2026-12-31",
+    "source": "https://www.suasnews.com/2026/11/mobilicom-announces-participation-in-upcoming-industry-investor-conferences/",
+    "i": 7
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "MOB.json",
+    "text": "Paid IBN/FinanceWire promotional release 'Builds on $2.2M in orders with pipeline of nine Tier-1 design wins' (Nov 2026)",
+    "source": "https://www.suasnews.com/2026/11/mobilicom-ltd-nasdaq-mob-builds-on-2-2-million-in-orders-with-pipeline-of-nine-tier-1-design-wins-globally/",
+    "first_hunter_reason": "duplicate",
+    "i": 8
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "MOB.json",
+    "text": "Stale consensus of FY26 revenue $10-11M (Benzinga, Seeking Alpha April 2026) and a $3.29M quarterly estimate (Chartmill)",
+    "source": "https://www.chartmill.com/stock/quote/MOB/estimates",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 9
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "MOB.json",
+    "text": "A company-specific cause for the November drawdown (-20.7% Nov 5, -10% Nov 16, -21% Nov 17): no filing, offering, compliance notice or news explains it. The drone-sector slide (UMAC -43% in a month, per 247wallst 2026-11-13) is a partial explanation only.",
+    "i": 10
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "MOB.json",
+    "text": "Any 424B prospectus supplement or registered direct after the F-3 went effective: none in the EDGAR submissions index through 2026-11-27.",
+    "i": 11
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "MOB.json",
+    "text": "A Q3-specific consensus revenue/EPS figure: none found. Only FY figures, which conflict.",
+    "i": 12
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "MOB.json",
+    "text": "Any Q3 pre-release or comment from the ROTH conference (Nov 18): nothing found.",
+    "i": 13
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "MOB.json",
+    "text": "The Nov 27 6-K: it is only the AGM notice, with no financial content.",
+    "i": 14
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "MOB.json",
+    "text": "Teledyne FLIR Q3 commentary on actual Rogue 1 OPF-L delivery pace: not found.",
+    "i": 15
+   }
+  ]
+ },
+ {
+  "id": "us/2026-11-30/NIO",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "NIO",
+   "event_date": "2026-12-01",
+   "session": "bmo",
+   "as_of_utc": "2026-11-30T18:08:30+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-11-30",
+    "spot": 2.8899,
+    "run_up_5d_pct": 17.96,
+    "run_up_20d_pct": -9.97,
+    "pct_from_52w_high": -57.93,
+    "pct_from_52w_low": 17.96,
+    "realised_vol_20d_annualised_pct": 65.2,
+    "avg_volume_20d": 48656169
+   },
+   "cik": "0001736541",
+   "history": {
+    "moves": [],
+    "n": 0,
+    "basis": "foreign private issuer: its 6-K exhibits are on www.sec.gov and SEC_USER_AGENT is not set to a User-Agent with a contact address, and www.sec.gov refuses requests without one (403), so its earnings dates were not looked for",
+    "median_abs_move_pct": null,
+    "max_abs_move_pct": null,
+    "up_count": 0,
+    "session_conflicts": 0
+   },
+   "event_plausibility": {
+    "verdict": "unknown",
+    "reason": "fewer than 3 prior prints to infer a cadence from"
+   },
+   "options": {
+    "status": "ok",
+    "expiry": "2026-12-04",
+    "days_to_expiry": 4,
+    "atm_strike": 3.0,
+    "atm_iv_pct": 115.6,
+    "straddle_implied_move_pct": 11.42,
+    "event_implied_move_pct": 9.99,
+    "event_implied_move_basis": "11.42% straddle over 4 calendar days less 6.94% of ordinary 20d-realised movement, subtracted in variance",
+    "skew_25d_vol_points": -0.83,
+    "skew_note": "IV(25d put) - IV(25d call). Positive = the market is paying more for downside protection than for upside.",
+    "put_call_open_interest_ratio": 0.35,
+    "total_open_interest": 39651,
+    "atm_spread_frac_of_mid": 0.133,
+    "warnings": [],
+    "priced_direction_lean": "balanced"
+   },
+   "deadband_pct": 4.11,
+   "deadband_basis": "one day at 20d realised vol (no earnings history on EDGAR)",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": 9.99,
+   "expected_move_basis": "option straddle net of ordinary vol, front expiry",
+   "baseline_quality": {
+    "options_usable": true,
+    "history_events": 0,
+    "history_usable": 0,
+    "event_plausibility": "unknown",
+    "priced_direction_available": true,
+    "tier": "partial",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "Q3 revenue: company guide RMB 33.29-34.05bn (https://cnevpost.com/2026/11/17/nio-schedules-q3-earnings-dec-1/), consensus about RMB 33.7bn / $4.97bn with non-GAAP EPS around -$0.03 (Benzinga/Chartmill via search, snippet only), so Q3 is expected in line (print_vs_bar about 0 on Q3). The line that moves the stock is the Q4 guide. Company target: an average of >40,000 deliveries a month in Q4, i.e. >120k (https://stocktwits.com/news-articles/markets/equity/nio-china-auto-recovery-q4-deliveries-bofa-isnt-buying-bull-case/cZsAaiZRJuR, 2026-09-01). The 2026 revenue consensus is about RMB 128.2bn (https://www.tikr.com/blog/nio-sinks-15-in-a-week-its-dec-1-report-has-to-show-the-40000-goal-is-still-alive, updated 2026-11-19; same figure in TIKR's 2026-11-15 piece). That implies Q4 revenue of about RMB 36.8bn against a record quarter of RMB 34.7bn. The -5% print_vs_bar is my expected Q4 revenue-guide midpoint against that implied bar. The revenue bar has ONE estimate source (TIKR), so findings that depend on it are capped. The delivery bar (>120k) is the company's own target.",
+   "positioning_check": "Short interest 130.22M shares, about 5.5% of shares outstanding, about 4.5-5.1 days to cover as of the 2026-11-17 reading (https://www.macroaxis.com/stock/NIO; massive.com snapshot). The 2026-10-15 settlement was 123.06M, 3.8-4.0 days to cover, 6.5% of float per tapeboard (https://tapeboard.com/stock/NIO/short-squeeze). Moderate and rising slightly; not crowded. Baseline skew_25d is -0.83 vol points (calls slightly richer than puts), put/call OI 0.35 (call-heavy), event-implied move 9.99%, 5-day run-up +17.96% off the 52-week low after a 20-day run-up of -9.97%. Retail-heavy name (Stocktwits sentiment 'extremely bullish' at the Q2 print). The options market leans neither way to slightly up. Shorts are not large enough to make a squeeze the mechanism, but the 5-day bounce gives a disappointing guide room to give back.",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "NIO.json",
+    "text": "The Q4 guide given 2026-12-01 is likely to fall short of the company's own >40,000-a-month (>120k) Q4 goal, and with it the ~RMB 36.8bn Q4 revenue implied by the RMB 128bn 2026 consensus. October was 34,246 (-15% YoY). Company milestone data put November near 35k (range 34-38k). December would then need about 50k against a record month of 48,135 (Dec 2025). Management made the goal conditional on a China market recovery, and CPCA had passenger-car retail -25% YoY in 1-15 November. My expectation is a Q4 delivery guide of roughly 110-118k and a revenue guide around RMB 34-36bn.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://cnevpost.com/2026/11/29/nio-delivers-170000th-third-gen-es8/",
+    "source_date": "2026-11-29",
+    "reaction_history_on_this_line": "Guide below consensus: 2026-09-01 (Q2 print, Q3 revenue guide about 7% under the RMB 36.33bn consensus) the stock closed -4% at $4.06 (https://stocktwits.com/news-articles/markets/equity/nio-china-auto-recovery-q4-deliveries-bofa-isnt-buying-bull-case/cZsAaiZRJuR). 2025-11-25 (Q3'25 print, Q4 revenue guide slightly under consensus and volume well under the earlier 150k outlook) the stock closed -4.4% at $5.50 (https://stocktwits.com/news-articles/markets/equity/nio-stock-tumbles-as-wall-street-cuts-targets-on-weak-q4-outlook/cL53ERIREgK; page carries a 2026 update stamp, content is November 2025). Guide above consensus: 2026-05-21 (Q2 guide RMB 32.78-34.44bn vs 31.83bn consensus) shares were +5% premarket (https://finance.yahoo.com/markets/stocks/articles/nio-shares-rally-first-quarter-104258877.html). March 2026 (first quarterly profit) +15%. Guide misses have cost about 4%, below the 10% implied move.",
+    "why_not_priced": "TIKR (updated 2026-11-19) says the analyst models were built on the 40k pace and that the 2026 revenue estimate 'would be the first cut', so the estimate apparently had not been cut. The November milestone pace (ES8 160k to 170k took 37 days, the slowest stretch yet; L60's latest 10k took about 3 months; L90's latest 10k over 4 months) was published 26-30 November, after most previews. If a sub-120k guide were fully priced, the stock would not have bounced 18% in five sessions into the print and calls would not be bid over puts. The 6-year low and the 0.4x forward sales multiple suggest part of it is priced, which is why this is [sizing note removed].5 and not at the implied move.",
+    "independence": "Several sources point the same way. October breakdown with Onvo -52% YoY: https://cnevpost.com/2026/11/09/nio-oct-2026-deliveries-breakdown/. Firefly marketing head says November will exceed 10,000, which offsets part of the gap: https://cnevpost.com/2026/11/27/nio-firefly-reaches-100000-cumulative-deliveries/. L60 at about 3.3k in November: https://cnevpost.com/2026/11/30/nio-onvo-l60-hits-120000-deliveries/. CPCA 1-15 November passenger retail -25% YoY: https://chinaevhome.com/2026/11/18/china-passenger-car-retail-sales-fall-25-yoy-to-611k-in-first-half-of-november/. Electrek's arithmetic that the Q4 goal already sat below the 456-489k annual target: https://electrek.co/?p=486292. The November-delivery finding below shares the milestone documents.",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "NIO.json",
+    "text": "November deliveries, released the morning of 2026-12-01, are likely around 35k (range 34-38k): roughly flat on Nov 2025's 36,275 and on October's 34,246, and well short of the ~43k a month needed for the Q4 goal. Estimated from company milestone data: ES8 about 270 a day (about 8k a month), ES9 about 6k (its latest 10k took 49 days), L60 at least 3,162 through 29 November, L90 slowing, L80 about 2.8k, and Firefly above 10,000 for the first time per its marketing head.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://cnevpost.com/2026/11/27/nio-firefly-reaches-100000-cumulative-deliveries/",
+    "source_date": "2026-11-27",
+    "reaction_history_on_this_line": "Monthly delivery releases are separate events and were not measured here (the baseline history is empty). The October release (34,246) began a slide of about 15% in the week to 13 November, with no other company news (https://www.tikr.com/blog/nio-sinks-14-in-a-week-to-a-new-52-week-low-is-the-selling-overdone).",
+    "why_not_priced": "The milestone-implied pace came out from 26 to 30 November and nobody aggregates it into a monthly estimate. Firefly crossing 10k is an upside surprise inside the total, so the net is close to flat. A November total near 35k is mostly a confirmation of October, which is why the size is small.",
+    "independence": "Shares the milestone documents with the guidance finding (the ES8 and L60 milestone articles). ES9 40,000th delivery with the latest 10k taking 49 days: https://cnevpost.com/2026/11/11/nio-es9-40000-deliveries/ (title and snippet only; the eletric-vehicles.com copy returned 403).",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "NIO.json",
+    "text": "Q3 vehicle margin should hold near Q2's 18.5%, as management guided ('maintain vehicle margin in Q3 and Q4 at about the Q2 level'). Q3 mix moved slightly toward the high-margin NIO brand: 62,500 vs 60,945 in Q2, with Onvo 27,728 vs 29,124 and Firefly 18,950 vs 17,589, and the ES9 had its first full quarter. Both peers that reported after NIO last spoke improved vehicle margin quarter on quarter: XPeng 13.1% vs 12.1%, Li Auto 15.3% vs 9.4%.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://investingnews.com/nio-inc-reports-unaudited-second-quarter-2026-financial-results/",
+    "source_date": "2026-09-01",
+    "reaction_history_on_this_line": "2026-09-01: vehicle margin 18.5% held near Q1's 18.8% and the stock still fell 4% on the guide. 2026-05-21: gross margin 19.0%, stock +5% premarket together with a guide beat. Margin has not moved the stock without the guide.",
+    "why_not_priced": "TIKR says a vehicle margin at or above 18.5% 'would make the stock look too cheap', so the market price carries some doubt about the margin. The result lands inside what management guided, so it is small.",
+    "independence": "Q3 brand split: https://cnevpost.com/2026/11/17/nio-schedules-q3-earnings-dec-1/. XPeng Q3: https://cnevpost.com/2026/11/16/xpeng-q3-2026-earnings. Li Auto Q3 6-K: https://www.sec.gov/Archives/edgar/data/0001791706/000110465926131768/tm2630657d1_ex99-1.htm. Margin guidance: https://www.nasdaq.com/articles/nio-q2-earnings-call-highlights.",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "NIO.json",
+    "text": "Peers that reported after NIO last spoke gave mixed Q4 reads. XPeng (2026-11-16) guided Q4 deliveries of 169-174k (+45-50% YoY), about 7% above the Goldman midpoint, and the shares rose about 3%. Li Auto (2026-11-25) guided Q4 deliveries of 110-115k (+0.7-5.3% YoY) and revenue of RMB 31.7-33.1bn. The China premium segment is flat; growth sits with XPeng's newer models.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://cnevpost.com/2026/11/16/xpeng-q3-2026-earnings",
+    "source_date": "2026-11-16",
+    "reaction_history_on_this_line": "None for NIO specifically. Sector moves co-moved: XPEV and LI fell 3.8% and 3.7% on 2026-11-12, the same week NIO fell 14%.",
+    "why_not_priced": "Both peer guides are public and were digested in the stocks' moves. They carry no NIO-specific information, so the size is zero.",
+    "independence": "Li Auto Q4 outlook: https://www.sec.gov/Archives/edgar/data/0001791706/000110465926131768/tm2630657d1_ex99-1.htm (2026-11-25).",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "NIO.json",
+    "text": "Liquidity is not the issue the price implies. Cash, restricted cash, short-term investments and long-term deposits were RMB 56.7bn ($8.4bn) at 30 June 2026. The CFO said NIO expected positive operating and free cash flow in Q3 and Q4. Geely agreed on 2026-09-28 to take 30% of NIO Power (RMB 640m cash plus its Yiyi swap unit, ~RMB 16bn post-money), pending approvals. No 2026 equity or convertible raise was found.",
+    "lands_on": "financing",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://investingnews.com/nio-inc-reports-unaudited-second-quarter-2026-financial-results/",
+    "source_date": "2026-09-01",
+    "reaction_history_on_this_line": "A Q3 print with a positive cash-flow message is untested in this window. The equity raise of September 2025 ($1.16bn) was taken badly (-10% on the day per Stocktwits). The Geely deal news lifted the stock overnight on 2026-09-28.",
+    "why_not_priced": "0.4x forward sales at a six-year low prices some risk of a raise or cash burn. A Q3 cash build confirmed in the release would remove part of that. It is the company's own guided expectation, so the size is small.",
+    "independence": "CFO statement on positive operating and free cash flow: https://www.nasdaq.com/articles/nio-q2-earnings-call-highlights. Geely deal: https://cnevpost.com/2026/09/28/geely-to-take-30-stake-in-nio-power/.",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "NIO.json",
+    "text": "Q3 non-GAAP profit is likely to beat the small-loss consensus (about -$0.03 per ADS, Benzinga). Q2 SG&A of RMB 4.42bn included RMB 500m of one-time sales expense, and management guided H2 non-GAAP SG&A to 10-11% of revenue (about RMB 3.4-3.7bn on ~RMB 33.7bn Q3 revenue). With gross margin around 18%, that points to a fourth straight quarter of positive adjusted operating profit (Q2: RMB 206.9m).",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://stocktwits.com/news-articles/markets/equity/nio-china-auto-recovery-q4-deliveries-bofa-isnt-buying-bull-case/cZsAaiZRJuR",
+    "source_date": "2026-09-01",
+    "reaction_history_on_this_line": "2026-09-01: adjusted EPS of RMB 0.01 beat the -RMB 0.30 forecast and the stock fell 4% on the guide, so this name sells EPS beats when the guide is weak.",
+    "why_not_priced": "Consensus still carries a small loss after three adjusted-profit quarters, which suggests the opex step-down is not fully modelled. It sits inside management's own SG&A guide, and EPS has not moved this stock, so the size is small.",
+    "independence": "Q2 opex and adjusted operating profit: https://investingnews.com/nio-inc-reports-unaudited-second-quarter-2026-financial-results/. Consensus EPS figures are Benzinga snippets, not fetched.",
+    "i": 5
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "NIO.json",
+    "text": "Positioning into the print is bouncy and call-heavy: +17.96% in five sessions off the 52-week low, put/call open interest 0.35, 25-delta skew -0.83 (calls slightly richer), Stocktwits retail sentiment historically 'extremely bullish' into prints. Short interest is moderate at about 5.5% of shares outstanding and 4.5-5 days to cover. A disappointing guide therefore has a fresh bounce to unwind, and the shorts are not large enough to force a squeeze.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.macroaxis.com/stock/NIO",
+    "source_date": "2026-11-17",
+    "reaction_history_on_this_line": "2026-09-01: retail sentiment 89/100 'extremely bullish' going in, close -4%.",
+    "why_not_priced": "The run-in itself is the market's position: a bounce with no company-level cause beyond Guangzhou show launches and the tech day. Had the market priced a weak guide, the stock would not have recovered 18% in the five sessions before the print.",
+    "independence": "Sealed baseline tape and options block (run_up_5d_pct 17.96, put_call_open_interest_ratio 0.35, skew -0.83). Tapeboard 2026-10-15 settlement: https://tapeboard.com/stock/NIO/short-squeeze.",
+    "i": 6
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "NIO.json",
+    "text": "Nio Day 2026 on 19 December in Wuhan, with the all-new ET5 Touring.",
+    "resolves_by": "2026-12-19",
+    "source": "https://cnevpost.com/tag/nio/",
+    "i": 7
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "NIO.json",
+    "text": "Closing of Geely's 30% NIO Power investment (RMB 640m cash) awaits regulatory approval; no closing date is given.",
+    "resolves_by": "unknown, after 2026-12-02",
+    "source": "https://cnevpost.com/2026/09/28/geely-to-take-30-stake-in-nio-power/",
+    "i": 8
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "NIO.json",
+    "text": "December deliveries (released 2027-01-01) are the line that finally settles whether the Q4 goal is met.",
+    "resolves_by": "2027-01-01",
+    "source": "https://electrek.co/?p=486292",
+    "i": 9
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "NIO.json",
+    "text": "CEO promises over 15,000 ES8 deliveries in December to rescue Q4",
+    "source": "https://stocktwits.com/news-articles/markets/equity/nio-stock-rises-premarket-as-ceo-promises-15-000-es-8-deliveries-in-december-to-rescue-q4/cLPMSfUREO5",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 10
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "NIO.json",
+    "text": "NIO licensing its NX9031 chip, after-hours rise following 10 straight losses",
+    "source": "https://stocktwits.com/news-articles/markets/equity/nio-stock-rises-after-hours-following-10-straight-losses-as-ev-maker-opens-its-autonomous-driving-chip-to-external-buyers/cLPAcXGRE94",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 11
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "NIO.json",
+    "text": "Pre-earnings consensus of $3.14bn revenue and -$0.22 adjusted EPS",
+    "source": "https://stocktwits.com/news-articles/markets/equity/nio-stock-slips-premarket-as-its-longest-losing-streak-in-almost-2-years-faces-new-test-before-earnings/cLPo5RvREJp",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 12
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "NIO.json",
+    "text": "Q1 2026 print 'stock sheds gains, -7.14%, no formal guidance'",
+    "source": "https://bvwd.ca.gov/first-dry/NIO-Q1-2026-Earnings-Narrower-Loss-Surprises-as-Stock-Sheds-Gains-22-5852",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 13
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "NIO.json",
+    "text": "Weekly China insurance registrations for NIO in November 2026 (CnEVPost, moomoo, itiger): only 2023-2025 weeks surfaced",
+    "i": 14
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "NIO.json",
+    "text": "Any 2026 NIO equity offering, convertible or placement: none found (the 2025 deals only)",
+    "i": 15
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "NIO.json",
+    "text": "A published Q4 2026 delivery or revenue consensus: none found beyond TIKR's annual RMB 128.2bn",
+    "i": 16
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "NIO.json",
+    "text": "Cause of the +18% five-day bounce: no NIO-specific news found beyond the 25 Nov tech day and the 27 Nov Guangzhou launches (ES8 Mirror Black 2.0, L60 Black Knight at a 6.8% lower start price)",
+    "i": 17
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "NIO.json",
+    "text": "Nio IN tech day (2026-11-25): AI and swap-network targets only, no delivery, profitability or financing content (https://cnevpost.com/2026/11/25/nio-goes-all-in-on-ai-12th-anniversary-tech-day/)",
+    "i": 18
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "NIO.json",
+    "text": "Chartmill estimates page and the seekingalpha Q4'25 guide article: HTTP 403",
+    "i": 19
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "NIO.json",
+    "text": "Exports: NIO exported 1,141 EVs through October (title only), immaterial to Q4",
+    "i": 20
+   }
+  ]
+ },
+ {
+  "id": "us/2026-11-30/NNE",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "NNE",
+   "event_date": "2026-11-30",
+   "session": "amc",
+   "as_of_utc": "2026-11-30T18:08:25+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-11-30",
+    "spot": 10.17,
+    "run_up_5d_pct": 11.76,
+    "run_up_20d_pct": -12.7,
+    "pct_from_52w_high": -73.83,
+    "pct_from_52w_low": 15.05,
+    "realised_vol_20d_annualised_pct": 108.9,
+    "avg_volume_20d": 2038024
+   },
+   "cik": "0001923891",
+   "history": {
+    "moves": [],
+    "n": 0,
+    "basis": "no 8-K item 2.02 filings found before the cutoff",
+    "median_abs_move_pct": null,
+    "max_abs_move_pct": null,
+    "up_count": 0,
+    "session_conflicts": 0
+   },
+   "event_plausibility": {
+    "verdict": "unknown",
+    "reason": "fewer than 3 prior prints to infer a cadence from"
+   },
+   "options": {
+    "status": "ok",
+    "expiry": "2026-12-04",
+    "days_to_expiry": 4,
+    "atm_strike": 10.0,
+    "atm_iv_pct": 113.5,
+    "straddle_implied_move_pct": 10.57,
+    "event_implied_move_pct": 5.11,
+    "event_implied_move_basis": "10.57% straddle over 4 calendar days less 11.6% of ordinary 20d-realised movement, subtracted in variance",
+    "skew_25d_vol_points": 16.66,
+    "skew_note": "IV(25d put) - IV(25d call). Positive = the market is paying more for downside protection than for upside.",
+    "put_call_open_interest_ratio": 0.8,
+    "total_open_interest": 2224,
+    "atm_spread_frac_of_mid": 0.24,
+    "warnings": [],
+    "priced_direction_lean": "downside paid"
+   },
+   "deadband_pct": 6.86,
+   "deadband_basis": "one day at 20d realised vol (no earnings history on EDGAR)",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": 5.11,
+   "expected_move_basis": "option straddle net of ordinary vol, front expiry",
+   "baseline_quality": {
+    "options_usable": true,
+    "history_events": 0,
+    "history_usable": 0,
+    "event_plausibility": "unknown",
+    "priced_direction_available": true,
+    "tier": "partial",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "There is no company guide; this is a pre-revenue company and the period is fiscal Q4 (Jul-Sep 2026). The only consensus seen is a search snippet from Chartmill (https://www.chartmill.com/stock/quote/NNE/estimates, page 403 on fetch) of EPS -$0.29 and revenue $1.558m. A Barchart snippet carried conflicting -$0.32 and -$0.64 figures, and EarningsWhispers (https://www.earningswhispers.com/epsdetails/NNE) shows no number for this quarter. The bar is therefore UNSOURCED under the two-agreeing-sources rule, and every finding is capped small. My own run-rate from the Q3 10-Q: net loss $10.1m on 53.7m shares = -$0.19 (opex $15.9m, interest income ~$5.7m), so Q4 is about -$0.20 to -$0.24. STS (acquired May 22, 2026) did ~$3.9m revenue in H1 2026, about $1.9m a quarter. The stock does not trade on EPS; it trades on cash, dilution, NRC/KRONOS milestones and announced deals. Sell-side context: Wedbush Outperform, $18 target, 2026-11-03 (https://stocktwits.com/news-articles/markets/equity/oklo-nne-smr-stocks-wedbush-picks-oklo-nano-nuclear-ai-power-demand-fuels-bull-case-warns-on-nu-scale/cNGQycVR95W).",
+   "positioning_check": "Short interest: 15.46m shares, 35.37% of float, days to cover 9.8 at the 2026-09-15 settlement (MarketBeat via search snippet, https://www.marketbeat.com/stocks/NASDAQ/NNE/short-interest/; page 403 on direct fetch). AltIndex gives 9.77 DTC on the same 15.46m shares; Curved Trading gives 7.1 DTC on 14.6m short at the 2026-08-14 settlement. A July 2026 Nasdaq article gives 13.84m short of a 42.81m float, 32%, DTC 5.0 (https://www.nasdaq.com/articles/nano-nuclears-air-force-contract-puts-its-short-squeeze-setup-focus). No October or November settlement found. Crowded short. Options (baseline): 25-delta skew +16.66 vol points, so downside is paid; put/call OI 0.8; event-implied move 5.11% net of ordinary vol; 4-day straddle 10.57%; ATM spread 24% of mid (thin chain, 2,224 OI total). Tape: 5-day run-up +11.76% (Nov 24 close 8.84 to Nov 30 ~10.14-10.17), 20-day -12.7%, -73.8% from the 52-week high.",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "NNE.json",
+    "text": "NNE trades at or below net cash going into the 10-K. Spot $10.17 x ~53.7m shares (10-Q cover, Aug 10, 2026, plus a few RSU settlements) is about $549m of market cap. Cash and short-term Treasuries were $580.0m at Jun 30, 2026 ($298.5m cash + $281.5m ST investments). Nine-month operating cash use was only $18.7m, and the 10-Q says no ATM shares were sold Jul 1 to Aug 12. So the 10-K should print Sep 30 cash of roughly $560-575m, i.e. enterprise value near zero or negative.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226037345/form10-q.htm",
+    "source_date": "2026-08-12",
+    "reaction_history_on_this_line": "Own prints, close before to next close (Yahoo daily bars): FY25 10-K Dec 18, 2025 +9.3%; Q1 Feb 17, 2026 -0.6%; Q2 May 14, 2026 -9.5% (the release also announced the $900m shelf / $400m ATM going effective); Q3 Aug 12, 2026 +7.9% (EPS beat, $580m cash restated). The cash line has not been tested at an EV of about zero before.",
+    "why_not_priced": "Anyone can compute cash per share, but the last audited number is five months old and the stock has halved since (19.01 on Aug 12 to ~10). A fresh Sep 30 balance sheet showing cash about equal to market cap is what the peers' rallies were built on. If the market already held an EV-of-zero floor with confidence, the put skew would not be 16.7 vol points and the stock would not have printed 8.84 on Nov 24.",
+    "independence": "Peer framing: TIKR, Nov 7, 2026, on OKLO and SMR rallying because they 'now trade near their cash balances' (https://www.tikr.com/blog/oklo-soars-23-on-a-narrower-loss-and-forging-capacity-for-27-reactors-it-hasnt-sold-yet). The cash figure is also in the Q3 release (https://finviz.com/news/381376/nano-nuclear-reports-q3-fy-2026-financial-results-and-provides-business-update), which is the same company document set.",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "NNE.json",
+    "text": "Peers reported after NNE last spoke and their prints were bought hard. Oklo's Q3 2026 print (Nov 6, narrower loss -$0.22 vs -$0.27, revenue $1.86m vs $1.01m) closed +22.7% on Nov 7, and NuScale rose 16.3% the same day on a smaller-than-feared loss. Both had been 'sold hard into the election' and traded near cash, which is the same setup NNE carries into tonight.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.tikr.com/blog/oklo-soars-23-on-a-narrower-loss-and-forging-capacity-for-27-reactors-it-hasnt-sold-yet",
+    "source_date": "2026-11-07",
+    "reaction_history_on_this_line": "NNE itself closed Nov 9, 2026 at $11.11, +12.33% (Fox Business quote snippet), in the sector rebound after the OKLO/SMR prints. It has since round-tripped to 8.84 (Nov 24) and back to ~10.1.",
+    "why_not_priced": "This is a peer reaction function, not an NNE fact. NNE gave back the whole Nov 9 sector pop by Nov 24, so the market is not currently pricing a peer-style relief rally. The put skew says the opposite is paid for.",
+    "independence": "Oklo results detail: https://finviz.com/news/418461/oklo-narrows-its-loss-against-expectations-but-an-aurora-slip-and-pjm-setback-overshadow-construction-progress. This is a proxy (peer), not NNE's own number, and it shares a narrative with finding 1 (near-cash valuations being bought).",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "NNE.json",
+    "text": "The reported quarter likely beats a thin, disputed bar. Run-rate net loss is about -$0.20 to -$0.24 a share (Q3 was -$0.19: opex $15.9m less ~$5.7m interest income on $580m), against a snippet consensus of -$0.29. The first full quarter of STS revenue (~$1.9m, from H1 2026 $3.9m) sits against $1.56m consensus. NNE has beaten EPS three quarters running.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.earningswhispers.com/epsdetails/NNE",
+    "source_date": "2026-08-12",
+    "reaction_history_on_this_line": "EPS beats: Q3 FY26 (-$0.19 vs -$0.28) +7.9% next day; Q1 FY26 (-$0.173 vs -$0.265) -0.6%. EPS beats are not reliably paid for.",
+    "why_not_priced": "Consensus has at most one or two estimates and visibly lags the run-rate (it was -$0.28 vs -$0.19 last quarter). The beat pattern itself is known, so the reaction is small.",
+    "independence": "STS revenue run-rate from the Q3 release (https://finviz.com/news/381376/nano-nuclear-reports-q3-fy-2026-financial-results-and-provides-business-update). The bar is a single unverified snippet (Chartmill), so this finding is capped.",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "NNE.json",
+    "text": "Crowded short into a binary-ish update: 35.37% of float short, about 9.8 days to cover (Sep 15, 2026 settlement), on a 2.0m-share average daily volume. Any positive deal or framework announcement on the webcast meets forced covering.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.marketbeat.com/stocks/NASDAQ/NNE/short-interest/",
+    "source_date": "2026-09-15",
+    "reaction_history_on_this_line": "Sector short squeezes in this name: +12.33% on Nov 9, 2026; ~+25% in a sector week cited by Zacks (undated). The two up prints (+9.3%, +7.9%) came with no hard catalyst beyond the update.",
+    "why_not_priced": "Short interest is public, so this is an amplifier, not unpriced information. It is filed because it makes the right tail fatter than the put skew implies.",
+    "independence": "Nasdaq/July 2026: 32% of float, DTC 5.0 (https://www.nasdaq.com/articles/nano-nuclears-air-force-contract-puts-its-short-squeeze-setup-focus). The SI data is ~2.5 months stale.",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "NNE.json",
+    "text": "The stock ran +14.7% in the three sessions before the print (8.84 on Nov 24 to 10.14 on Nov 30; baseline 5-day +11.76%) with no company news since the Nov 19 SJ Group MOU. That is pre-positioning that a non-event update can unwind.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://query1.finance.yahoo.com/v8/finance/chart/NNE?range=1y&interval=1d",
+    "source_date": "2026-11-30",
+    "reaction_history_on_this_line": "Q2 FY26: stock 27.05 to 27.54 into the May 14 print, then -9.5%. Q3 FY26: 18.57 to 19.01 into the print, then +7.9%. No consistent pattern.",
+    "why_not_priced": "Partly priced by definition, since it is the price. It is filed because the run-in removes some of the near-cash cushion in finding 1: at 8.84 the EV was clearly negative, at 10.17 it is about zero.",
+    "independence": "Baseline tape run_up_5d_pct +11.76 (sealed baseline, same price source).",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "NNE.json",
+    "text": "Dilution question on the 10-K cover. $373.25m of ATM capacity remained at Jun 30 (TD/UBS/Piper agreement); the company sold 1.0m shares at $26.75 in June and says it 'still expects to raise additional capital for future growth'. Any ATM sales since Aug 12 at $9-19 will show in the 10-K's share count. No 424B5 or 8-K discloses any.",
+    "lands_on": "financing",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226037345/form10-q.htm",
+    "source_date": "2026-08-12",
+    "reaction_history_on_this_line": "Q2 FY26 print (May 14, 2026), which announced the $900m shelf incl. the $400m ATM going effective: -9.5% next day.",
+    "why_not_priced": "Whether the ATM was tapped below cash value is unknowable until the cover share count prints. What would the money buy? KRONOS construction starts 2H27 and fuel-cycle M&A (Radnostix $9.5m cash). $570m already covers years of an $8m-a-quarter operating cash burn, so a raise has no corroborated near-term need and would read as dilution. If no shares were sold, this is zero.",
+    "independence": "None. This is an inference from an open facility, not evidence that it was used.",
+    "i": 5
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "NNE.json",
+    "text": "The NRC review of the KRONOS construction permit is on its published schedule, so the 10-K should restate rather than move the timeline. Schedule letter issued 2026-06-16; draft safety evaluation and draft EA Feb 2027; final EA May 2027; final SE Sep 2027 (NRC page updated 2026-09-14). The company guided construction start in 2H 2027.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/who-were-working-with/advanced-reactor-application-projects/university-of-illinois-urbana-champaign-kronos-micro-modular-reactor-kronos-mmr",
+    "source_date": "2026-09-14",
+    "reaction_history_on_this_line": "Q2 FY26 (May): CPA submission and a 12-month review guide, -9.5% (confounded by the shelf). Q3 FY26 (Aug): docketing confirmed, +7.9%.",
+    "why_not_priced": "Mostly priced. It sits inside what the company already guided. It is filed because a slip in the 10-K language would be the one milestone surprise that could hit, and the NRC record shows none.",
+    "independence": "Grainger College (UIUC) states EA spring 2027 and SE early fall 2027 (https://grainger.illinois.edu/news/stories/NRC-application).",
+    "i": 6
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "NNE.json",
+    "text": "Radnostix DUF6/fluorine asset purchase ($9.5m cash + $4.0m NNE stock, NRC-licensed Lea County NM facility, never built). Closing needs NRC consent to the license transfer and NM approvals, expected 90-120 days from Oct 1, 2026. Immaterial against ~$570m cash.",
+    "resolves_by": "2027-01-29",
+    "source": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226045534/ex99-1.htm",
+    "i": 7
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "NNE.json",
+    "text": "NRC draft safety evaluation and draft environmental assessment for KRONOS at UIUC targeted February 2027.",
+    "resolves_by": "2027-02-28",
+    "source": "https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/who-were-working-with/advanced-reactor-application-projects/university-of-illinois-urbana-champaign-kronos-micro-modular-reactor-kronos-mmr",
+    "i": 8
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "NNE.json",
+    "text": "Schedule 13G/A filed 2026-11-13 by filer agent 0000869178 (a recurring quarterly amendment, likely a passive ETF holder)",
+    "source": "https://www.sec.gov/Archives/edgar/data/1923891/000086917826000112/0000869178-26-000112-index.htm",
+    "first_hunter_reason": "no_source",
+    "i": 9
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "NNE.json",
+    "text": "Wedbush Outperform, $18 target on NNE (Nov 3, 2026)",
+    "source": "https://stocktwits.com/news-articles/markets/equity/oklo-nne-smr-stocks-wedbush-picks-oklo-nano-nuclear-ai-power-demand-fuels-bull-case-warns-on-nu-scale/cNGQycVR95W",
+    "first_hunter_reason": "duplicate",
+    "i": 10
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "NNE.json",
+    "text": "Q3 release promise of 'potential for more than one announcement in the coming months' on fuel-cycle acquisitions/partnerships",
+    "source": "https://finviz.com/news/381376/nano-nuclear-reports-q3-fy-2026-financial-results-and-provides-business-update",
+    "first_hunter_reason": "duplicate",
+    "i": 11
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "NNE.json",
+    "text": "EDGAR at ~13:20 ET 2026-11-30: no 10-K filed yet for FY ended 2026-09-30; last filings are Form 4s (2026-11-17) and a 13G/A (2026-11-13)",
+    "i": 12
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "NNE.json",
+    "text": "EDGAR 424B filings: none since 2026-03-13, so no prospectus supplement disclosing new ATM or offering activity after June",
+    "i": 13
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "NNE.json",
+    "text": "8-Ks since the Q3 print: only 2026-09-17 (5.07 vote results) and 2026-10-02 (Radnostix agreement); no 2.02, no financing 8-K",
+    "i": 14
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "NNE.json",
+    "text": "Form 4 cluster 2026-11-17: director RSU settlements of Nov 13, 2025 grants (code M, e.g. Yu Kenny Joe Yung 2,968 shares), no open-market buys or sales",
+    "i": 15
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "NNE.json",
+    "text": "NRC KRONOS docket page: no RAIs, audits or schedule changes listed; last update 2026-09-14",
+    "i": 16
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "NNE.json",
+    "text": "Company news Aug-Nov 2026: MOUs and frameworks (Tillman, IP3/Cybernetic, Enveniam, Hyundai Engineering, IMPSA MSA, SJ Group) and STS operational items; no binding PPA or offtake announced",
+    "i": 17
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "NNE.json",
+    "text": "Current (Oct/Nov) short-interest settlement figures: not found; latest is Sep 15",
+    "i": 18
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "NNE.json",
+    "text": "Webcast-day previews or whisper numbers: none found (EarningsWhispers blank)",
+    "i": 19
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "NNE.json",
+    "text": "Stockholder litigation: one suit dismissed with prejudice, the other dismissed but subject to appeal (10-Q); no new development found",
+    "i": 20
+   }
+  ]
+ },
+ {
+  "id": "us/2026-11-30/PXS",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "PXS",
+   "event_date": "2026-11-30",
+   "session": "amc",
+   "as_of_utc": "2026-11-30T18:08:28+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-11-30",
+    "spot": 4.965,
+    "run_up_5d_pct": 3.01,
+    "run_up_20d_pct": -30.12,
+    "pct_from_52w_high": -39.38,
+    "pct_from_52w_low": 79.89,
+    "realised_vol_20d_annualised_pct": 54.2,
+    "avg_volume_20d": 78490
+   },
+   "cik": "0001640043",
+   "history": {
+    "moves": [],
+    "n": 0,
+    "basis": "foreign private issuer: its 6-K exhibits are on www.sec.gov and SEC_USER_AGENT is not set to a User-Agent with a contact address, and www.sec.gov refuses requests without one (403), so its earnings dates were not looked for",
+    "median_abs_move_pct": null,
+    "max_abs_move_pct": null,
+    "up_count": 0,
+    "session_conflicts": 0
+   },
+   "event_plausibility": {
+    "verdict": "unknown",
+    "reason": "fewer than 3 prior prints to infer a cadence from"
+   },
+   "options": {
+    "status": "no_options_market"
+   },
+   "deadband_pct": 3.41,
+   "deadband_basis": "one day at 20d realised vol (no earnings history on EDGAR)",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": null,
+   "expected_move_basis": "median historical reaction (no usable option chain)",
+   "baseline_quality": {
+    "options_usable": false,
+    "history_events": 0,
+    "history_usable": 0,
+    "event_plausibility": "unknown",
+    "priced_direction_available": false,
+    "tier": "thin",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "No sell-side consensus found. Earnings Whispers shows no EPS or revenue estimate and no whisper (https://www.earningswhispers.com/stocks/PXS, read 2026-11-30). Reference bar used instead is the Q2 2026 actual: TCE revenue $11.5m, net revenue $12.1m, EPS $0.27 (https://irp.cdn-website.com/fedb857f/files/uploaded/PXS+2026+Q2+Results+PR_+Final.pdf, 2026-08-31). Q3 was guided through bookings: 87% of fleet days fixed at about $22,250/day, MR 100% at about $22,000, dry bulk 75% at about $22,600 (same release). Because the bar is unsourced, every reported-quarter size is capped small.",
+   "positioning_check": "Short interest is negligible: 30,083 shares at the 2026-10-30 FINRA settlement, about 0.2-0.5% of float, 1.0 day to cover (https://equibles.com/stocks/pxs/short-interest). Fintel shows 22,497 shares and 0.97 days (https://fintel.io/ss/us/pxs). There is no options market (baseline options.status = no_options_market), so no skew. The stock fell from $8.19 on 2026-10-13 to $4.965 (−39%; run_up_20d −30.1%) on 25k-155k shares a day. Over the same span peers fell less: ASC 20.13 to 18.07 (−10%) and STNG 88.75 to 79.99 (−10%) (Yahoo chart API). So PXS underperformed by about 29 points, with no negative company news. Its newswire list since October is all positive: Lamda charter, Ormi buy-in, Karteria sale, results date (https://www.stocktitan.net/news/PXS/). The chairman/CEO is an affiliate of both managers; holder concentration was not verified.",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "PXS.json",
+    "text": "The Pyxis Karteria sale (agreed 2026-11-12) books about a $21.0m gain, about $2.05/share on about 10.2m shares, in Q4 2026 and releases about $25.9m of net cash after repaying $10.7m of debt. That cash is about half of the current market cap (about $51m at $4.965). Equity attributable to PXS was $99.7m (about $9.74/share) at 2026-06-30, so pro-forma book is roughly $11.8/share against a $4.97 spot (about 0.42x). The Q3 release will restate this and give closing status (delivery window Nov 20-Dec 20) and the final gain.",
+    "lands_on": "one_off",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://finviz.com/news/422209/pyxis-tankers-agrees-to-sell-pyxis-karteria-at-an-expected-210-million-gain-370-million-sale-price-expected-to-generate-a-gain-of-approximately-205-per-share-and-support-fleet-expansion-and-renewal",
+    "source_date": "2026-11-12",
+    "reaction_history_on_this_line": "On announcement the stock went from $5.65 (11/12) to $5.78 (11/13), +2.3%, then fell to $4.82 by 11/20. The market has not paid for this gain so far.",
+    "why_not_priced": "It is public, but the price moved the other way: −14% since the announcement, now 0.42x pro-forma book. If the gain were priced, the stock would have held at or above the $5.65-5.78 announcement level. The release restating it next to closing confirmation is the only in-window mechanism, and it is weak, because the fact is already public.",
+    "independence": "Book value comes from a different document, the Q2 2026 balance sheet (https://irp.cdn-website.com/fedb857f/files/uploaded/PXS+2026+Q2+Results+PR_+Final.pdf). The fact itself is one company release.",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "PXS.json",
+    "text": "The $3.0m buyback started in December 2025 expires in November 2026. As of 2026-01-23 it had $2.7m remaining (https://finviz.com/news/287420/...). Last year the Q3 2025 results release (2025-11-20 amc) came with a new $3m repurchase program, and the stock rose from $2.62 to $2.85 (+8.8%) the next session. A renewal or upsizing alongside this release is plausible but unconfirmed: the stock trades at about 0.42x pro-forma book, $25.9m of sale cash is incoming, and management named share repurchases among its capital-allocation options in May 2026.",
+    "lands_on": "capital_return",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://finviz.com/news/287420/pyxis-tankers-announces-updates-on-loan-agreements-common-share-repurchase-program-chartering-activity",
+    "source_date": "2026-01-26",
+    "reaction_history_on_this_line": "Q3 2025 release plus new buyback (2025-11-21 session): +8.8%, 2.62 to 2.85 (Yahoo daily bars); the stock reached 3.06 by 11/26.",
+    "why_not_priced": "Nothing has been announced. A market expecting a renewal would not have let the stock fall 14% into the print after the cash-raising sale. The Karteria release itself said proceeds support 'fleet expansion and renewal' and did not mention a buyback, so the market may read the cash as earmarked for vessels.",
+    "independence": "Last year's pattern: https://www.globenewswire.com/news-release/2025/11/21/3192793/0/en/pyxis-tankers-announces-new-3-million-common-share-re-purchase-program.html (2025-11-21). Management listed share repurchases among options in the Q1 2026 release (https://finviz.com/news/355335/pyxis-tankers-announces-financial-results-for-the-three-months-ended-march-31-2026). This is an inference, not a confirmation.",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "PXS.json",
+    "text": "MR product tanker earnings in Q4 2026 are about double Q3. Ardmore (reported 2026-11-03, after PXS last spoke on 2026-08-31) has Q4 MR spot fixed at $57,600/day on 45% of days, against $27,031 realised in Q3, with recent fixtures above $80k. PXS fixed Lamda with CITGO in October for 24 months at $31,000 gross, $8,000 above its old rate. So the Q4/forward MR bookings PXS discloses (Theta's employment, the Lamda step-up) should show rates above Q3's roughly $22,000, though PXS runs time charters and has little spot exposure.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://finviz.com/news/414619/ardmore-shippings-q3-drops-sharply-from-q2-peak-but-q4-mr-bookings-more-than-double-q3-rates",
+    "source_date": "2026-11-03",
+    "reaction_history_on_this_line": "The Q2 release (8/31 amc), with 'strongest quarter in seven' and Q3 bookings at $22,250, was followed by +16.2% (5.36 to 6.23) and +3.5% more the next day. Q1 2026 (5/18 amc), with Q2 MR 100% at $21,850: +3.5%. FY2025 (3/5 bmo): −6.9%.",
+    "why_not_priced": "Product tanker equities fell after these prints (ASC −10%, STNG −10% from mid-October) on worries that Hormuz-related trade normalisation would end the conflict premium. PXS fell 39%, so the stock is not discounting stronger forward charter rates. Theta's current employment is not public, so its Q4 rate is genuinely unknown to the market.",
+    "independence": "Company-level: the Lamda $31k charter, https://finviz.com/news/399497/pyxis-tankers-announces-two-year-time-charter-for-pyxis-lamda-at-31000-per-day (2026-10-06), already public. Only 3 of 6 vessels are MRs (2 after the Karteria delivery), so this is about half the fleet and is sized net of dry bulk. The peer link is a proxy.",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "PXS.json",
+    "text": "Q4 2026 operating days will be visibly reduced, so Q4 bookings will cover fewer revenue days and underlying Q4 EBITDA (ex-gain) will be weaker. Three causes: the Ultramax Konkar Ormi's special survey, scheduled for October 2026; Lamda's special survey and drydock after its charter ended about 2026-11-20 (the CITGO charter starts only after drydock); and Karteria leaving the fleet between Nov 20 and Dec 20.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://irp.cdn-website.com/fedb857f/files/uploaded/PXS+2026+Q2+Results+PR_+Final.pdf",
+    "source_date": "2026-08-31",
+    "reaction_history_on_this_line": "No prior PXS release has been isolated on drydock-driven guidance. The FY2025 release (Q1 dry-bulk bookings at $13,300, low) was followed by −6.9%.",
+    "why_not_priced": "Mostly disclosed: the Ormi survey is in the Q2 release and the Lamda drydock is in the 10/6 charter release. Investors screening on quarterly EBITDA may still be surprised by the size of the Q4 dip, but this lands inside what the company already told the market.",
+    "independence": "Lamda drydock timing: https://finviz.com/news/399497/pyxis-tankers-announces-two-year-time-charter-for-pyxis-lamda-at-31000-per-day. Karteria delivery window: the 11/12 sale release. Same company, different documents.",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "PXS.json",
+    "text": "Q3 2026 itself should print a little above Q2. Q2 actuals: MR TCE $21,899, dry-bulk TCE $20,245, TCE revenue $11.5m, EPS $0.27. Q3 bookings: MR 100% at about $22,000, dry bulk 75% at about $22,600. Offset: Karteria's 7.5 off-hire days for intermediate survey. Estimated TCE revenue is about $12.0m (+4% vs Q2), with EPS in the high $0.20s. There is no consensus to beat.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://irp.cdn-website.com/fedb857f/files/uploaded/PXS+2026+Q2+Results+PR_+Final.pdf",
+    "source_date": "2026-08-31",
+    "reaction_history_on_this_line": "The last four prints moved +8.8, −6.9, +3.5 and +16.2 (median absolute about 7.9). The reaction appears driven by the forward read and capital actions more than by the reported quarter, which was pre-booked each time.",
+    "why_not_priced": "It is inside what the company guided through its bookings, so it is largely known. The only open item is the unbooked 25% of dry-bulk days, which a strong Q3 Atlantic market favours. [sizing note removed].",
+    "independence": "Same document as the Q4 off-hire finding (Ormi survey disclosure), but a different line. None independent.",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "PXS.json",
+    "text": "The dry-bulk market into Q4 2026 is firm. The BDI was about 2,980 on 2026-11-13, after a seven-day rally. The Supramax index was at its highest since Nov 3, and transatlantic Ultramax grain fixtures reached about $39,000. Kamsarmax period fixtures were about $17,000-19,500/day. So PXS's Q4 dry-bulk bookings (two Kamsarmaxes and one Ultramax, now 100% owned) are likely near or above Q3's $22,600 on the Ultramax and somewhat below it on the Kamsarmaxes.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://tradingeconomics.com/commodity/baltic/news/601633",
+    "source_date": "2026-11-13",
+    "reaction_history_on_this_line": "Q2 2026, with dry-bulk TCE up 58% y/y: +16.2% next session. FY2025, with weak dry-bulk Q1 bookings at $13,300: −6.9%.",
+    "why_not_priced": "It is a market series, so it is partly priced in dry-bulk equities generally. PXS is classified as a tanker name (Earnings Whispers describes it as five tankers), so dry-bulk strength may not be read into it until the release prints the bookings.",
+    "independence": "The Edge Malaysia weekly dry-bulk reports for 2026-11-07 and 2026-11-14 (https://theedgemalaysia.com/node/825704). This is a proxy; nothing company-level.",
+    "i": 5
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "PXS.json",
+    "text": "The Karteria sale closes and the $21m gain is booked in Q4 2026, with the final gain and cash set at delivery (window Nov 20-Dec 20). If delivery falls after Dec 1 it is confirmed by a later 6-K, outside the window.",
+    "resolves_by": "2026-12-20",
+    "source": "https://finviz.com/news/422209/pyxis-tankers-agrees-to-sell-pyxis-karteria-at-an-expected-210-million-gain-370-million-sale-price-expected-to-generate-a-gain-of-approximately-205-per-share-and-support-fleet-expansion-and-renewal",
+    "i": 6
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "PXS.json",
+    "text": "PXS fell 39% from its 2026-10-13 high against about −10% for ASC and STNG, with no company-specific negative news, read as 'oversold'",
+    "source": "https://query1.finance.yahoo.com/v8/finance/chart/PXS?range=3mo&interval=1d",
+    "first_hunter_reason": "duplicate",
+    "i": 7
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "PXS.json",
+    "text": "Acquisition of the remaining 40% of Ultramax Konkar Ormi for about $6.83m of equity (vessel appraised at $32.08m, $15.0m of debt), 'immediately accretive'",
+    "source": "https://finviz.com/news/401721/pyxis-tankers-announces-acquisition-of-remaining-40-interest-in-ultramax-dry-bulk-vessel-ormi-transaction-expected-to-be-immediately-accretive-and-further-simplify-ownership-structure",
+    "first_hunter_reason": "duplicate",
+    "i": 8
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "PXS.json",
+    "text": "Atlantic MR rates softening in early November (TC2 and TC14 down; US Gulf MR rates near six-month lows per Argus)",
+    "source": "https://www.kpler.com/blog/plunging-atlantic-rates-reprice-midsizes-into-west-east-trades",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 9
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "PXS.json",
+    "text": "Sell-side consensus EPS/revenue for Q3 2026: none on Earnings Whispers; no other estimate source found",
+    "i": 10
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "PXS.json",
+    "text": "PXS-specific negative news or 6-K explaining the 39% fall since 2026-10-13: the StockTitan news list shows only the Lamda charter, Ormi buy-in, Karteria sale and results date",
+    "i": 11
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "PXS.json",
+    "text": "Pyxis Theta's current charter rate and expiry: not disclosed since the January 2026 fleet table (then on spot)",
+    "i": 12
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "PXS.json",
+    "text": "Lloyd's List November 2026 tanker-equity articles (403, not readable)",
+    "i": 13
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "PXS.json",
+    "text": "November 2026 FINRA short-interest settlement for PXS (not yet shown on Equibles)",
+    "i": 14
+   }
+  ]
+ },
+ {
+  "id": "us/2026-11-30/RBRK",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "RBRK",
+   "event_date": "2026-11-30",
+   "session": "amc",
+   "as_of_utc": "2026-11-30T18:08:23+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-11-30",
+    "spot": 119.25,
+    "run_up_5d_pct": 11.73,
+    "run_up_20d_pct": -3.95,
+    "pct_from_52w_high": -12.32,
+    "pct_from_52w_low": 172.2,
+    "realised_vol_20d_annualised_pct": 80.6,
+    "avg_volume_20d": 2734536
+   },
+   "cik": "0001943896",
+   "history": {
+    "moves": [
+     {
+      "event_date": "2026-08-27",
+      "session": "amc",
+      "move_pct": -13.05
+     },
+     {
+      "event_date": "2026-06-04",
+      "session": "amc",
+      "move_pct": -4.66
+     },
+     {
+      "event_date": "2026-03-12",
+      "session": "amc",
+      "move_pct": -1.09
+     },
+     {
+      "event_date": "2026-02-04",
+      "session": "amc",
+      "move_pct": -6.81
+     },
+     {
+      "event_date": "2025-12-04",
+      "session": "amc",
+      "move_pct": 22.49
+     },
+     {
+      "event_date": "2025-09-09",
+      "session": "amc",
+      "move_pct": -18.05
+     },
+     {
+      "event_date": "2025-06-05",
+      "session": "amc",
+      "move_pct": -0.67
+     },
+     {
+      "event_date": "2025-03-13",
+      "session": "amc",
+      "move_pct": 27.79
+     }
+    ],
+    "n": 8,
+    "basis": "8-K item 2.02 acceptance times (exact)",
+    "median_abs_move_pct": 9.93,
+    "max_abs_move_pct": 27.79,
+    "up_count": 2,
+    "session_conflicts": 0
+   },
+   "event_plausibility": {
+    "days_since_last_print": 95,
+    "median_gap_days": 84,
+    "ratio": 1.13,
+    "last_print": "2026-08-27",
+    "verdict": "fits_cadence",
+    "reason": "95 days since the last print against a 84-day cadence"
+   },
+   "options": {
+    "status": "ok",
+    "expiry": "2026-12-04",
+    "days_to_expiry": 4,
+    "atm_strike": 119.0,
+    "atm_iv_pct": 141.3,
+    "straddle_implied_move_pct": 13.17,
+    "event_implied_move_pct": 11.25,
+    "event_implied_move_basis": "13.17% straddle over 4 calendar days less 8.58% of ordinary 20d-realised movement, subtracted in variance",
+    "skew_25d_vol_points": 23.72,
+    "skew_note": "IV(25d put) - IV(25d call). Positive = the market is paying more for downside protection than for upside.",
+    "put_call_open_interest_ratio": 0.56,
+    "total_open_interest": 4352,
+    "atm_spread_frac_of_mid": 0.293,
+    "warnings": [],
+    "priced_direction_lean": "downside paid"
+   },
+   "deadband_pct": 4.96,
+   "deadband_basis": "half the median of 8 prior reactions, floored at 1.5%",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": 11.25,
+   "expected_move_basis": "option straddle net of ordinary vol, front expiry",
+   "baseline_quality": {
+    "options_usable": true,
+    "history_events": 8,
+    "history_usable": 8,
+    "event_plausibility": "fits_cadence",
+    "priced_direction_available": true,
+    "tier": "full",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "Q3 FY27 revenue consensus $430.43M and adj EPS $0.08. Both sit at the company's own guide midpoint ($429-431M; $0.07-0.09) per TipRanks (https://www.tipranks.com/news/article/is-rubrik-stock-rbrk-a-buy-ahead-of-q3-earnings-top-analysts-raise-price-targets, 2026-11-30) and Investing.com/trendandticker (https://trendandticker.com/news/markets/software/2026-11-30/rubrik-rbrk-q3-preview-guide-implies-23-percent-growth, 2026-11-30). One outlier: Investing.com quotes an EPS 'loss of $0.27' against the $0.08 guide. The line the stock actually trades on is net new subscription ARR, which has no published consensus. Wedbush models about $100M (and says ~$105M would be a catalyst). Goldman says the buy side wants about $20M of net new ARR upside (https://www.investing.com/news/earnings/rubrik-earnings-in-focus-can-arr-momentum-and-identity-growth-continue-93CH-5056262, 2026-11-30). Rosenblatt expects subscription ARR growth of about 31%. The company's FY27 subscription ARR guide is $1.880-1.885B.",
+   "positioning_check": "Short interest about 13.1M shares, 6.3% of shares outstanding, 4.0 days to cover, settlement 2026-11-13, down about 172K shares from the prior period (Equibles via search, https://equibles.com/stocks/rbrk/shortinterest). Benzinga shows 7.9% of float, undated and declining (https://www.benzinga.com/quote/RBRK/short-interest). Not a crowded short. Options from the baseline: 25-delta skew +23.72 vol points (downside paid), event-implied move 11.25%, put/call OI 0.56, ATM spread 29% of mid. Tape: +11.73% over 5 days, -3.95% over 20 days, 12.3% below the 52-week high ($136 close on 2026-10-28 per Trefis). Sentiment: all 29 covering analysts at Buy. Six target raises between Nov 17 and Nov 25 (Oppenheimer, Guggenheim, Rosenblatt, Cantor, Mizuho; Wedbush reiterated $150).",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "RBRK.json",
+    "text": "The Q3 FY27 revenue guide of $429-431M is essentially flat sequentially against Q2's $427.3M. Q2 beat the top of its own $395-397M guide by about $30M (7.8% over the $396.3M consensus), and Q3 FY26 beat consensus by 9%. Consensus of $430.43M sits exactly at the guide midpoint; Oppenheimer models $437M. A revenue beat of several percent is the base case. The caveat: about $18M of FY27 revenue is non-recurring material-rights revenue, so part of the past beat cadence is not repeatable.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-11-30",
+    "source": "https://www.blocksandfiles.com/data-protection/2026/08/28/rubrik-revenues-roar-ahead/5293217",
+    "source_date": "2026-08-28",
+    "reaction_history_on_this_line": "Revenue beats have been sold. Q2 FY27 (2026-08-27): beat consensus by 7.8%, stock -13.05%. Q1 FY27 (2026-06-04): beat, -4.66%. Q3 FY26 (2025-12-04): beat by 9%, +22.49%, which is the one exception, on a record net new ARR. 6 of the last 8 reactions were negative.",
+    "why_not_priced": "Wire consensus sits at the guide midpoint, so a print of $440M+ shows up on every screen as a 2-3% 'beat'. But the buy side knows Rubrik beats every quarter (its '10th consecutive quarter of outperformance'), so most of the beat is expected. If the market treated the beat as news, the stock would not have fallen after the last two beats.",
+    "independence": "Oppenheimer's $437M model (https://finimize.com/content/rubriks-next-earnings-test-demand-is-there-share-is-mixed, undated, pre-print) points the same way. Material-rights detail from Quartr's Q2 summary (https://quartr.com/events/rubrik-inc-rbrk-q2-2027_F3MapYXM).",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "RBRK.json",
+    "text": "The FY27 subscription ARR guide of $1.880-1.885B, against $1.66B at Q2, implies about $222M of net new ARR in H2. The prior year's H2 delivered $209M (Q3 FY26 $94M, Q4 FY26 $115M), so the guide asks for only about 6% y/y growth in H2 net new ARR. Q2 FY27 alone delivered about $96M against a $75.9M analyst estimate. Another ARR raise is the base case (Guggenheim and Oppenheimer both expect one). The FY27 FCF guide ($323-333M) and revenue guide (raised from $1,638-1,648M to $1,685-1,693M in August) have also been lifted every quarter. Strata Identity ARR (acquired 2026-06-30) is excluded from guidance, which is additional headroom if management starts counting it.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-11-30",
+    "source": "https://trendandticker.com/news/markets/software/2026-11-30/rubrik-rbrk-q3-preview-guide-implies-23-percent-growth",
+    "source_date": "2026-11-30",
+    "reaction_history_on_this_line": "The company raised FY27 guidance at Q4 FY26 (stock -1.09%), Q1 FY27 (-4.66%) and Q2 FY27 (-13.05%). Raises have not been bought this year. The one strong positive reaction (+22.49%, Dec 2025) came with a record net new ARR of $94M.",
+    "why_not_priced": "Only partly unpriced. The sell side's net new ARR models (Wedbush ~$100M) sit near the guide's implied pace. A raise priced fully would show as call skew and a stock at its $136 high. Instead the stock is 12% below the high and puts are bid 24 vol points over calls.",
+    "independence": "The prior-year H2 net new ARR ($94M + $115M) comes from Q4 FY26 coverage (https://www.proactiveinvestors.com.au/companies/news/1088865/rubrik-delivers-fourth-quarter-earnings-beat-guidance-above-expectations-1088865). Strata is excluded from guidance per Q2 call coverage (https://www.webull.ca/news-detail/15476728333419520).",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "RBRK.json",
+    "text": "Oppenheimer's pre-print partner/customer survey points softer. The 2026 IT-spending expectation index fell to 1.05 from 1.13 last quarter. Rubrik's share of 'top-two' vendor picks fell to 13% from 23% in data security/ransomware and to 17% from 22% in hybrid cloud, and rose to 20% from 17% in on-premise.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-11-30",
+    "source": "https://finimize.com/content/rubriks-next-earnings-test-demand-is-there-share-is-mixed",
+    "source_date": "undated on page; pre-print preview of the 2026-11-30 report (references 'fiscal Q3 results on Nov. 30')",
+    "reaction_history_on_this_line": "There is no clean history of a survey read moving this stock. Competitive share is what decides net new ARR, which is the line the stock reacted to in Dec 2025 (+22.5%) and Aug 2026 (-13%).",
+    "why_not_priced": "This is a survey from one broker that still rates the stock Outperform and expects a beat-and-raise, so the negative internals sit under a positive headline. If they were priced, consensus net new ARR would be drifting down. Instead targets were raised six times in November.",
+    "independence": "This is a proxy, not company data. Goldman's flag of a shift toward self-hosted (non-cloud) deployments (https://www.investing.com/news/earnings/rubrik-earnings-in-focus-can-arr-momentum-and-identity-growth-continue-93CH-5056262) is consistent with the on-prem share gain. A peer read pointing the other way is the Commvault finding below.",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "RBRK.json",
+    "text": "Commvault, Rubrik's closest listed peer, reported Q2 FY27 on 2026-10-27, inside Rubrik's quarter. Net new subscription ARR accelerated to $51M constant currency from $41M, identity ARR nearly doubled, and close rates rose. But management said hardware and memory supply constraints are still delaying some on-premise deals. Wedbush separately flags industry-wide hardware inflation as a possible bottom-line pressure for Rubrik. Read across: the category's demand is healthy, with a modest headwind to self-hosted deals and margins. Rubrik is less exposed, with 89% of subscription ARR in cloud.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-11-30",
+    "source": "https://finviz.com/news/408911/commvault-beats-and-raises-across-the-board-but-slowing-arr-growth-and-a-cautious-second-half-temper-a-stock-priced-for-momentum",
+    "source_date": "2026-10-27",
+    "reaction_history_on_this_line": "No history for peer read-through. RBRK rose 9.3% on 2026-11-18 on a software-sector rally that also lifted CVLT 6.3% (https://www.trefis.com/stock/rbrk/articles/626903/why-did-rubrik-stock-jump/2026-11-19), so the two trade together.",
+    "why_not_priced": "Largely priced. The peer print is a month old and RBRK made its $136 high the next day. It is filed small, for the hardware caveat, which is not in any RBRK revenue consensus.",
+    "independence": "Wedbush's hardware-inflation flag (https://www.tipranks.com/news/article/is-rubrik-stock-rbrk-a-buy-ahead-of-q3-earnings-top-analysts-raise-price-targets) is a different source pointing to the same headwind. Industry backup-appliance prices are up ~20% (https://www.presidio.com/learn-from-us/blog/navigating-the-new-era-of-rising-it-infrastructure-costs-2026/).",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "RBRK.json",
+    "text": "Cash flow, the line the August sell-off was blamed on: Q2 OCF margin was 18% vs 21% in Q1, and FCF margin 15% vs 19%. FCF per quarter has gone $76.9M (Q3 FY26), $73.6M (Q1 FY27), $65.7M (Q2 FY27). The FY27 FCF guide of $323-333M implies about $189M in H2 against $139M in H1. Q3 therefore has to resume FCF growth, or the step-up is pushed into Q4.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-11-30",
+    "source": "https://trendandticker.com/news/markets/software/2026-11-30/rubrik-rbrk-q3-preview-guide-implies-23-percent-growth",
+    "source_date": "2026-11-30",
+    "reaction_history_on_this_line": "Aug 2026: OCF margin compression was cited as the cause of the -11.9% to -13% reaction to a beat-and-raise (https://www.fool.com/investing/2026/08/28/why-rubrik-stock-is-plummeting-today/).",
+    "why_not_priced": "Revenue and EPS consensus carry no FCF line. A second quarter of margin compression would repeat the August mechanism on a stock that ran into the print again. Sized small because the H2 skew is seasonal (Q4 collections) and Q3 FY26 FCF was a record.",
+    "independence": "Shares the trendandticker document with the guidance finding (a different line in it). The OCF-margin history is from the Motley Fool piece.",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "RBRK.json",
+    "text": "Positioning into the print repeats the August setup. The stock is +11.7% over the five sessions before the print and up from $110 on Nov 18 to $119.25. Six target raises landed between Nov 17 and 25 (Oppenheimer $150, Rosenblatt $125, Guggenheim $120, Cantor $125, Mizuho $125, Wedbush $150 reiterated). All 29 analysts rate it Buy. In August the stock rose 11% the session before the print and fell about 12-13% on a beat-and-raise.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-11-30",
+    "source": "https://www.tipranks.com/news/article/is-rubrik-stock-rbrk-a-buy-ahead-of-q3-earnings-top-analysts-raise-price-targets",
+    "source_date": "2026-11-30",
+    "reaction_history_on_this_line": "6 of the last 8 reactions were negative, median absolute 9.93%. Aug 2026 (-13.05%) came after an 11% pre-print rally.",
+    "why_not_priced": "Partly priced. The options market agrees (skew +23.7, downside paid), so this finding goes with the skew rather than against it. It is kept at -1.0 rather than larger for that reason. Short interest (6.3%, 4 days) is too small for a squeeze to offset it.",
+    "independence": "The baseline tape (run_up_5d +11.73%) and skew are an independent market read. The August precedent is in the Fool article (https://www.fool.com/investing/2026/08/28/why-rubrik-stock-is-plummeting-today/).",
+    "i": 5
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "RBRK.json",
+    "text": "Goldman Sachs says investors want about $20M of net new subscription ARR upside, and calls it 'a demanding hurdle given generally moderating beat magnitudes since the IPO'. Wedbush's base is about $100M of net new ARR, with ~$105M as the catalyst level. Rosenblatt expects subscription ARR growth to slow to ~31% from 33%. The buy-side bar therefore sits well above the sell-side models and the guide-implied pace.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-11-30",
+    "source": "https://www.investing.com/news/earnings/rubrik-earnings-in-focus-can-arr-momentum-and-identity-growth-continue-93CH-5056262",
+    "source_date": "2026-11-30",
+    "reaction_history_on_this_line": "Q2 FY27 net new ARR of ~$96M beat a $75.9M estimate by about $20M, and the stock still fell 13%. Clearing the sell-side number has not been enough.",
+    "why_not_priced": "The wire consensus (revenue $430M, EPS $0.08) is anchored at the guide and carries no ARR line, so a ~$105M net new ARR print reads as a beat on screens while falling short of the buy-side bar. If the bar were at the sell-side number, the stock would not have needed a 12% pre-print run.",
+    "independence": "Wedbush's $100M/$105M model is in a different article (https://www.tipranks.com/news/article/is-rubrik-stock-rbrk-a-buy-ahead-of-q3-earnings-top-analysts-raise-price-targets). This finding is distinct from the positioning finding above: that one is about price action and target raises, this one is about the level of the bar.",
+    "i": 6
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "RBRK.json",
+    "text": "Investing.com quotes consensus Q3 EPS as a loss of $0.27",
+    "source": "https://www.investing.com/news/earnings/rubrik-earnings-in-focus-can-arr-momentum-and-identity-growth-continue-93CH-5056262",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 7
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "RBRK.json",
+    "text": "Strata Identity was 'generating over $50 million ARR' and could add inorganic ARR to the print",
+    "source": "https://www.webull.ca/news-detail/15476728333419520",
+    "first_hunter_reason": "no_source",
+    "i": 8
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "RBRK.json",
+    "text": "The 2026-11-18 +9.3% jump on the Azure Cosmos DB announcement",
+    "source": "https://www.trefis.com/stock/rbrk/articles/626903/why-did-rubrik-stock-jump/2026-11-19",
+    "first_hunter_reason": "duplicate",
+    "i": 9
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "RBRK.json",
+    "text": "Rubrik press releases in November 2026: product launches only (unstructured data on Nov 5, DevOps/Azure DevOps/GitHub and Google BigQuery on Nov 10, Azure Cosmos DB on Nov 18). Nothing on customers, pipeline or financials.",
+    "i": 10
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "RBRK.json",
+    "text": "Insider Form 4 activity in November 2026: none found. 12-month insider selling was in line with the trailing pace and 98% of it under 10b5-1 plans.",
+    "i": 11
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "RBRK.json",
+    "text": "Cohesity 2026 IPO/S-1 as an independent series: none found.",
+    "i": 12
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "RBRK.json",
+    "text": "Zscaler Q1 FY27 results (partner read-through): not yet published or not found.",
+    "i": 13
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "RBRK.json",
+    "text": "Management statements made inside the quarter: the Goldman Communacopia summary of 2026-09-10 has no quantified demand, pipeline or Q3 commentary.",
+    "i": 14
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "RBRK.json",
+    "text": "Strata Identity ARR contribution: excluded from guidance. One fragmentary '>$50M ARR' claim was unverified and not used.",
+    "i": 15
+   }
+  ]
+ },
+ {
+  "id": "us/2026-11-30/VSTS",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "VSTS",
+   "event_date": "2026-12-01",
+   "session": "bmo",
+   "as_of_utc": "2026-11-30T18:08:32+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-11-30",
+    "spot": 14.82,
+    "run_up_5d_pct": 8.33,
+    "run_up_20d_pct": -0.07,
+    "pct_from_52w_high": -10.18,
+    "pct_from_52w_low": 137.88,
+    "realised_vol_20d_annualised_pct": 35.1,
+    "avg_volume_20d": 958831
+   },
+   "cik": "0001967649",
+   "history": {
+    "moves": [
+     {
+      "event_date": "2026-08-11",
+      "session": "bmo",
+      "move_pct": 0.07
+     },
+     {
+      "event_date": "2026-05-12",
+      "session": "bmo",
+      "move_pct": 29.03,
+      "session_conflict": {
+       "tagged_session": "bmo",
+       "volume_says": "bmo",
+       "event_day_volume": 9378100,
+       "next_day_volume": 3984900,
+       "median_20d_before": 1082950,
+       "move_as_tagged_pct": 29.03,
+       "move_if_bmo_pct": 29.03,
+       "note": "the event date carries the volume spike, so the market reacted on that date and the print was bmo. If tagged amc, the recorded move is the day-after give-back and may carry the wrong sign."
+      }
+     },
+     {
+      "event_date": "2026-02-10",
+      "session": "bmo",
+      "move_pct": 16.12
+     },
+     {
+      "event_date": "2025-12-01",
+      "session": "amc",
+      "move_pct": -7.29
+     },
+     {
+      "event_date": "2025-08-05",
+      "session": "amc",
+      "move_pct": -5.84
+     },
+     {
+      "event_date": "2025-05-06",
+      "session": "amc",
+      "move_pct": -37.54
+     }
+    ],
+    "n": 6,
+    "basis": "8-K item 2.02 acceptance times (exact)",
+    "median_abs_move_pct": 11.71,
+    "max_abs_move_pct": 37.54,
+    "up_count": 3,
+    "session_conflicts": 1
+   },
+   "event_plausibility": {
+    "days_since_last_print": 112,
+    "median_gap_days": 91,
+    "ratio": 1.23,
+    "last_print": "2026-08-11",
+    "verdict": "fits_cadence",
+    "reason": "112 days since the last print against a 91-day cadence"
+   },
+   "options": {
+    "status": "ok",
+    "expiry": "2026-12-18",
+    "days_to_expiry": 18,
+    "atm_strike": 15.0,
+    "atm_iv_pct": 87.5,
+    "straddle_implied_move_pct": 16.03,
+    "event_implied_move_pct": 14.73,
+    "event_implied_move_basis": "16.03% straddle over 18 calendar days less 7.93% of ordinary 20d-realised movement, subtracted in variance",
+    "skew_25d_vol_points": 4.85,
+    "skew_note": "IV(25d put) - IV(25d call). Positive = the market is paying more for downside protection than for upside.",
+    "put_call_open_interest_ratio": 0.07,
+    "total_open_interest": 437,
+    "atm_spread_frac_of_mid": 0.244,
+    "warnings": [],
+    "priced_direction_lean": "downside paid"
+   },
+   "deadband_pct": 5.86,
+   "deadband_basis": "half the median of 6 prior reactions, floored at 1.5%",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": 14.73,
+   "expected_move_basis": "option straddle net of ordinary vol, front expiry",
+   "baseline_quality": {
+    "options_usable": true,
+    "history_events": 6,
+    "history_usable": 6,
+    "event_plausibility": "fits_cadence",
+    "priced_direction_available": true,
+    "tier": "full",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "Q4 FY26 revenue consensus about $666m (Benzinga preview cited in search, Nov 2026; https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/63616951/vestis-likely-to-report-higher-q4-earnings-these-most-accurate-analysts-revise-forecasts-ahead-of-earnings-call), with adj. EPS about $0.17 (Benzinga and Chartmill agree). Other aggregators show $665.8m, $671.4m and $679.2m, so the revenue bar is disputed and the revenue finding is capped small. Investing.com's $844.9m / $0.54 (https://www.investing.com/news/earnings/vestis-earnings-up-next-can-transformation-deliver-after-q3-stumble-93CH-5056258, 2026-11-30) is plainly wrong and is ignored. The company-guided bar is firm: FY26 adj. EBITDA $310-315m (implied Q4 $84-89m), FCF $160-170m, revenue flat to -2% vs normalized FY25 of about $2,683m (https://www.sec.gov/Archives/edgar/data/0001967649/000162828026055485/vstsq3fy26earningsrelease-.htm, 2026-08-11), reaffirmed 2026-09-28. FY27 revenue consensus is $2.69B from 7 analysts (Simply Wall St, 2026-08-14, https://www.webull.com/news/15400739965576192). No FY27 EBITDA consensus was found.",
+   "positioning_check": "Short interest is about 7.2% of float with 6.3 days to cover as of early Oct 2026 (equibles snippet, https://equibles.com/stocks/vsts/short-interest), and 9.53m shares / 5.7 days at 2026-09-30 per the sweep row (https://massive.com/quote/vsts). That is moderate, not crowded. Skew: 25d put minus call is +4.85 vol points, so downside is paid. Option OI is tiny (437 contracts, put/call OI 0.07, ATM spread 24% of mid), so the 14.73% implied move is noisy. Run-up is +8.33% over 5 days and -0.07% over 20; spot is 137.9% off the 52-week low and 10.2% under the high. Spot $14.82 sits above the mean target of $13.00 with 2 Buy / 3 Hold / 3 Sell (investing.com, 2026-11-30). Holders: BlackRock 11.4% (13G/A, 2026-10-27).",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "VSTS.json",
+    "text": "Q4 revenue run-rate is about $648-655m against a ~$666m consensus. Q4 FY25 normalized for the 53rd week was $660.4m ($712.0m less $51.6m). FY26 revenue ran -1.9% through 9 months ($1,984.5m vs $2,022.8m) and -1.8% in Q3 with pounds -4.5%. The ~$666m consensus needs about +0.8% year on year in Q4, which would be a trend break. The FY guide midpoint (-1%) implies Q4 about $672m; the low end (-2%) implies about $645m, so revenue most likely lands at the bottom of the guide and below consensus by ~1.5-2.7%.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001967649/000162828026055485/vstsq3fy26earningsrelease-.htm",
+    "source_date": "2026-08-11",
+    "reaction_history_on_this_line": "On Q3 (2026-08-11) revenue of $661.7m missed ~$669.5m while EBITDA beat and FCF guide was raised. The stock was +8% pre-market and closed +0.07% (baseline). It has missed revenue 6 times in 2 years; the revenue line has not been what moves it.",
+    "why_not_priced": "Aggregator revenue consensus sits at $666-679m. If the street had modelled the 53rd-week-normalized trend it would sit near $650m. The consensus looks mechanically anchored to the guide midpoint rather than to the run-rate.",
+    "independence": "The 53rd-week figure ($51.6m, Q4 FY25 normalized ~$660m, -3.5%) is from a separate document: https://www.sec.gov/Archives/edgar/data/1967649/000162828025054471/vstsfy25earningsrelease-ex.htm (2025-12-01). The consensus figure comes from a Benzinga preview cited in search results and is disputed across aggregators.",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "VSTS.json",
+    "text": "CEO Jim Barber bought 84,500 shares on the open market at $12.37 on 2026-09-02 (~$1.05m; holdings 867,222). The purchase was made inside fiscal Q4, after July and August trading was visible to him.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1967649/000157116626000003/xslF345X06/wk-form4_1788466802.xml",
+    "source_date": "2026-09-03",
+    "reaction_history_on_this_line": "No prior Vestis print followed a disclosed CEO open-market buy in this record.",
+    "why_not_priced": "The Form 4 is public and the stock has since risen 20% past the purchase price, so most of the signal is in the price. What remains is that a CEO buying with sight of the quarter and of the FY27 budget lowers the odds of a negative FY27 surprise. If that were fully priced the put skew would not be +4.85.",
+    "independence": "The company reaffirmed FY26 guidance on 2026-09-28 with the CFO appointment (https://finviz.com/news/395835/vestis-appoints-russell-tiejema-as-chief-financial-officer-and-reiterates-fiscal-full-year-2026-financial-outlook), which points the same way for the quarter.",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "VSTS.json",
+    "text": "The reported quarter is inside a guide reaffirmed five days before fiscal year end. FY26 adj. EBITDA $310-315m (implied Q4 $84-89m against Q3's $80.9m) and FCF $160-170m (implied Q4 roughly $39-49m) were reiterated in the 2026-09-28 8-K. Net leverage was 4.10x at Q3 and should fall further with a ~$40m+ Q4 FCF.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://finviz.com/news/395835/vestis-appoints-russell-tiejema-as-chief-financial-officer-and-reiterates-fiscal-full-year-2026-financial-outlook",
+    "source_date": "2026-09-28",
+    "reaction_history_on_this_line": "FCF and EBITDA guide raises drove +16% (Feb 2026) and +29% (May 2026). The Q3 FCF raise faded to +0.07% by the close.",
+    "why_not_priced": "Largely priced: the market was told to expect this. The small positive is a top-of-range EBITDA or FCF result, which the reaffirmation five days before year end makes more likely than a miss.",
+    "independence": "Same company guide as the Q3 release (https://www.sec.gov/Archives/edgar/data/0001967649/000162828026055485/vstsq3fy26earningsrelease-.htm). This is one fact reaffirmed, not two.",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "VSTS.json",
+    "text": "The transformation savings give a mechanical FY27 EBITDA step-up. The company expects ~$50m in-year FY26 benefit and at least $75m annualized entering FY27, so about +$25m. It also expects ~$10m a year of SG&A savings from outsourcing starting in FY27. Against a $312.5m FY26 midpoint, and an implied Q4 of $84-89m (annualized $336-356m), that points to an FY27 EBITDA guide around $335-350m before any volume recovery.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001967649/000162828026055485/vstsq3fy26earningsrelease-.htm",
+    "source_date": "2026-08-11",
+    "reaction_history_on_this_line": "Guide raises: +16.1% (2026-02-10) and +29.0% (2026-05-12). The first FY26 guide (2025-12-01, $285-315m alongside the transformation) drew -7.3%.",
+    "why_not_priced": "No FY27 EBITDA consensus could be found, and the sell side leans Reduce with a $13 mean target, below spot. If the bridge were in the numbers, targets would sit at or above spot. The stock has re-rated on FCF, though, so part of this is in the price.",
+    "independence": "The $75m run-rate target and the $50m in-year figure are in the Q1 FY26 call coverage (https://marketchameleon.com/articles/b/2026/2/10/vestis-targets-75m-annual-savings-transformation-q1-2026). It is the same company source family, so independence is limited.",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "VSTS.json",
+    "text": "The FY27 revenue bar demands a volume turn the company has not yet shown. FY27 revenue consensus is $2.69B from 7 analysts (2026-08-14), against an FY26 of about $2.63-2.64B on the 9-month run-rate. That is about +2% growth, from a company whose pounds fell 4.5% in Q3 and which has exited about 22m pounds of low-margin volume. Management has only said volume growth should 'resume in 2027', with plans to be shared after Q4.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.webull.com/news/15400739965576192",
+    "source_date": "2026-08-14",
+    "reaction_history_on_this_line": "The first-of-year guide in Dec 2025 (revenue flat to -2% against a street at ~$2.78B) drew -7.3%. A revenue-led guide shortfall is the line that has sold this stock; the -37.5% in May 2025 was a retention and revenue reset.",
+    "why_not_priced": "If the market expected a flat-revenue FY27, the consensus would sit near $2.63B rather than $2.69B, and the stock would not trade above every mean target after a +8% week. The street is carrying a volume recovery that the company has only promised in words.",
+    "independence": "Pounds -4.5% and the deliberate exits come from the Q3 release (https://www.sec.gov/Archives/edgar/data/0001967649/000162828026055485/vstsq3fy26earningsrelease-.htm), a different document from the consensus source. The Dec 2025 precedent, where the street was at $2.78B and the guide came in below it, is at https://www.chartmill.com/news/VSTS/Chartmill-38461-Vestis-Corp-NYSEVSTS-Posts-Mixed-Q4-Results-Unveils-Strategic-Restructuring-Plan.",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "VSTS.json",
+    "text": "The FY27 guide will be the first annual guide set by a new CFO. Russell Tiejema (ex-US LBM, ex-Masonite) joined 2026-09-28. Interim CFO Bowen stayed only through October, and the Chief Accounting Officer resigns effective 2026-12-11, with Tiejema taking over the CAO duties.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1967649/000110465926124534/tm2629244d1_8k.htm",
+    "source_date": "2026-11-09",
+    "reaction_history_on_this_line": "Vestis's own first-of-year guide in Dec 2025, set under an interim CFO, drew -7.3%. A first guide on this name has been set low and then raised.",
+    "why_not_priced": "The appointments are public, but the street's $2.69B FY27 revenue was set in August, before the CFO change. Nothing shows that consensus was cut for a likely conservative first guide; Investing.com says estimates were flat over 60 days.",
+    "independence": "This is an inference about guide conservatism, not a document. The CFO 8-K (https://finviz.com/news/395835/vestis-appoints-russell-tiejema-as-chief-financial-officer-and-reiterates-fiscal-full-year-2026-financial-outlook) is the second source for the appointment.",
+    "i": 5
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "VSTS.json",
+    "text": "Peers show industry demand is healthy and Vestis's decline is its own. Cintas Uniform Rental & Facility Services organic growth was 8.0% for Jun-Aug 2026, with better retention, and it raised its FY27 guide. UniFirst core organic growth was 4.6% for the quarter to Aug 29, 2026. Both overlap Vestis's Q4 (Jul-Sep).",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://finviz.com/news/394699/cintas-corporation-announces-fiscal-2027-first-quarter-results",
+    "source_date": "2026-09",
+    "reaction_history_on_this_line": "None measured. Cintas's strong prints in 2025-26 did not stop Vestis's retention-driven declines.",
+    "why_not_priced": "These are peer prints after Vestis last spoke (Aug 11). They support the plausibility of the promised FY27 volume turn, but they are a proxy: Vestis has lost share in a growing market, so the transmission is weak.",
+    "independence": "UniFirst FQ4 2026: https://finviz.com/news/405339/unifirst-announces-financial-results-for-the-fourth-quarter-and-full-year-of-fiscal-2026 (2026-10-21). It is a proxy, not company-confirmed.",
+    "i": 6
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "VSTS.json",
+    "text": "The Cintas-UniFirst merger is under FTC challenge. Semafor reported on 2026-10-27 that the FTC signalled it will sue; the companies cannot close before 2026-12-11. UniFirst names Vestis as a primary competitor, so the call may address customer-switching opportunity or interest in any divestiture.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://members.asicentral.com/news/industry-news/october-2026/ftc-sources-say-regulator-will-sue-to-block-cintas-unifirst-deal/",
+    "source_date": "2026-10",
+    "reaction_history_on_this_line": "None for Vestis on this line.",
+    "why_not_priced": "Market commentary has treated Vestis as an unlikely buyer (it is B-rated with 4.1x leverage). Any call comment on disruption-driven wins would be new. The FTC decision itself falls outside the window; only the call commentary is inside it.",
+    "independence": "Deal timing: https://www.mlex.com/mlex/articles/2534850/cintas-unifirst-agree-not-to-close-before-dec-11-unless-us-ftc-closes-merger-probe-sooner",
+    "i": 7
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "VSTS.json",
+    "text": "Chief Accounting Officer John Laveck resigned on 2026-11-04, effective 2026-12-11, in the middle of the FY26 year-end close and 10-K. The filing says there was no disagreement; no successor has been named, and the new CFO takes the principal accounting officer role.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1967649/000110465926124534/tm2629244d1_8k.htm",
+    "source_date": "2026-11-09",
+    "reaction_history_on_this_line": "None measured.",
+    "why_not_priced": "A quiet item 5.02 that drew no coverage in the searches. The stock rose after it, so it carries little weight. It matters only if the release carries an accounting surprise.",
+    "independence": "Shares the 8-K with the new-CFO finding, but it bears on a different question (close and controls rather than guide conservatism).",
+    "i": 8
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "VSTS.json",
+    "text": "BlackRock reported 15.11m shares, 11.4% of the class, as of 2026-09-30 (13G/A filed 2026-10-27). Passive ownership is concentrated.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.sec.gov/Archives/edgar/data/1967649/000201238326003777/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "source_date": "2026-10-27",
+    "reaction_history_on_this_line": "None.",
+    "why_not_priced": "Public. The prior amount was not compared, so the direction of change is unknown; near zero.",
+    "independence": "none",
+    "i": 9
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "VSTS.json",
+    "text": "The stock goes into the print stretched against the sell side: +8.33% over 5 days, spot $14.82 against a $13.00 mean target (2 Buy / 3 Hold / 3 Sell), +116% year to date, and put skew +4.85. On the last print it gave back an +8% pre-market gain to close flat.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-01",
+    "source": "https://www.investing.com/news/earnings/vestis-earnings-up-next-can-transformation-deliver-after-q3-stumble-93CH-5056258",
+    "source_date": "2026-11-30",
+    "reaction_history_on_this_line": "2026-08-11: +8% pre-market faded to +0.07% at the close (baseline and https://finviz.com/news/380598/vestis-shares-jump-8-as-higher-cash-flow-outlook-offsets-q3-earnings-miss).",
+    "why_not_priced": "The skew already leans the same way, so this is partly priced. The 5-day run-up into the print raises the bar for the FY27 guide beyond what the August consensus carries.",
+    "independence": "The skew and run-up come from the sealed baseline, a different source. Short interest is a moderate 7.2% / 6.3 days, so squeeze risk on the downside is limited.",
+    "i": 10
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "VSTS.json",
+    "text": "FTC decision or lawsuit on Cintas-UniFirst; the companies cannot close before 2026-12-11. A block or divestiture remedy could reshape Vestis's competitive position or create an asset opportunity.",
+    "resolves_by": "2026-12-11",
+    "source": "https://www.mlex.com/mlex/articles/2534850/cintas-unifirst-agree-not-to-close-before-dec-11-unless-us-ftc-closes-merger-probe-sooner",
+    "i": 11
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "VSTS.json",
+    "text": "CAO departure takes effect 2026-12-11, around the FY26 10-K filing.",
+    "resolves_by": "2026-12-11",
+    "source": "https://www.sec.gov/Archives/edgar/data/1967649/000110465926124534/tm2629244d1_8k.htm",
+    "i": 12
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "VSTS.json",
+    "text": "Investing.com preview consensus of $844.9m revenue and $0.54 EPS for Q4",
+    "source": "https://www.investing.com/news/earnings/vestis-earnings-up-next-can-transformation-deliver-after-q3-stumble-93CH-5056258",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 13
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "VSTS.json",
+    "text": "Form 4 tax-withholding dispositions by the COO (2026-10-01, 9,986 sh) and CHRO (2026-11-01, 6,520 sh), and CFO new-hire grants (2026-10-05)",
+    "source": "https://www.sec.gov/Archives/edgar/data/1967649/000176689926000008/xslF345X06/wk-form4_1790971954.xml",
+    "first_hunter_reason": "duplicate",
+    "i": 14
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "VSTS.json",
+    "text": "Webull/Simply Wall St 'Doubters were wrong' piece with narrative fair values of $5-7.58",
+    "source": "https://www.webull.com/news/15892849709925376",
+    "first_hunter_reason": "duplicate",
+    "i": 15
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "VSTS.json",
+    "text": "EDGAR 8-K item 1.01 or 2.03 since August (credit amendment or refinancing): none; only 5.02 items on 2026-09-28 and 2026-11-09",
+    "i": 16
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "VSTS.json",
+    "text": "SC 13D or activist filings since August: none (only BlackRock's 13G/A)",
+    "i": 17
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "VSTS.json",
+    "text": "November 2026 analyst rating or price target changes: none found; the latest dated are the Aug 13 raises (JPM $13 UW, Baird $16)",
+    "i": 18
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "VSTS.json",
+    "text": "FY27 adj. EBITDA consensus: not found on any free page",
+    "i": 19
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "VSTS.json",
+    "text": "Current (November) short interest settlement: not found beyond the early-October figure in the sweep row",
+    "i": 20
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "VSTS.json",
+    "text": "The Q3 call transcript detail on the run-rate and 13% margin claim (ainvest, marketbeat and stocktaper returned 403/429)",
+    "i": 21
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "VSTS.json",
+    "text": "What drove the +8.3% move in the last 5 sessions: no company-specific news found",
+    "i": 22
+   }
+  ]
+ }
+]

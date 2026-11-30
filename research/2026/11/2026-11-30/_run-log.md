@@ -70,3 +70,11 @@
 ## Edge hunt (panel v3b) — wave 1
 - Logged at 2026-11-30 18:20 UTC
 - Sweep: 10 in window, 10 confirmed, 0 phantom, 0 session unsettled, none shed (cap 20). Wave 1 (6 unpriced-searcher-v3b, agent form): RBRK NNE CANG MOB PXS (amc) + VSTS. Wave 2 next turn: CTRN NIO CPRT AMBR.
+
+## Edge hunt (panel) — step 3s sell
+- Logged at 2026-11-30 18:26 UTC
+- 18:26 UTC (13:26 ET): all 10 searchers returned, hunt_status 0 unfinished of 10 (none retried). LIVE: mode ok (enabled, kill switch off); flatten found 0 positions held, nothing sold, no amc leg left over. PAPER: flatten found 0 positions held, nothing sold.
+
+## Edge hunt (panel) — panel STARTED
+- Logged at 2026-11-30 18:26 UTC
+- 10 packs, four judges
