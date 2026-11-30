@@ -82,3 +82,11 @@
 ## Edge hunt (panel) — panel
 - Logged at 2026-11-30 18:31 UTC
 - 4/4 judges on pinned models, no fallback, 10/10 coverage. Selected (panel_pct>=80, 4 present): NIO short 83, AMBR short 81. Next: CPRT 78 short, RBRK 76 short, PXS 76 long, CANG 74 short (70-79 band; top-up applies only on a 0- or 1-name day, so not today). Stage E files absent (Routine stopped).
+
+## Edge hunt (panel) — step 6b buy
+- Logged at 2026-11-30 18:35 UTC
+- 18:35 UTC (13:35 ET), after the note. Selected NIO short 83 and AMBR short 81; AMBR not shortable at Alpaca (dropped before the split), so one strong name and top-up APPLIED with CPRT, RBRK, PXS (70-79). CANG also not shortable. LIVE (equity $3,272): NIO -567 50.0%, CPRT -16, RBRK -4, PXS +112; NIO/CPRT/RBRK filled, PXS buy limit still working (thin, 0.4m turnover) at status time. PAPER (equity $23,294): NIO -4037 50%, CPRT -119, RBRK -32, PXS +797; NIO/CPRT/RBRK filled, PXS working. Same names on both books. Any PXS limit that does not fill expires at the close.
+
+## Edge hunt (panel) — done
+- Logged at 2026-11-30 18:35 UTC
+- Note, panel, book and status published. Stage E absent (no <RUN>/edge). SEC_USER_AGENT missing in this environment: FPI baselines had no reaction history. Merge needed once on publish (other stages pushing to main); resolved by merge, no force.
