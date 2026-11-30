@@ -66,3 +66,7 @@
 ## Edge hunt (panel v3b) — 2026-11-30 amc + 2026-12-01 bmo — STARTED
 - Logged at 2026-11-30 18:13 UTC
 - Fired 18:11 UTC (13:11 ET). Universe 10 names (--window, no unknown-session rows). Baselines sealed into edge-panel-v3b/baselines before any agent. Plan: one edge-sweep, up to 10 unpriced-searcher-v3b (<=6 per turn, amc first), four panel-judge-v3b judges in one message. No orders.
+
+## Edge hunt (panel v3b) — wave 1
+- Logged at 2026-11-30 18:20 UTC
+- Sweep: 10 in window, 10 confirmed, 0 phantom, 0 session unsettled, none shed (cap 20). Wave 1 (6 unpriced-searcher-v3b, agent form): RBRK NNE CANG MOB PXS (amc) + VSTS. Wave 2 next turn: CTRN NIO CPRT AMBR.
