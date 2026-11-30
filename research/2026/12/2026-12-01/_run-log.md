@@ -3,3 +3,12 @@
 ## Stage EU — Europe researcher — STARTED
 - Logged at 2026-11-30 14:37 UTC
 - Fired 14:36 UTC 2026-11-30 (Mon). Sealing for event date 2026-12-01 (Tue). RUN=research/2026/12/2026-12-01/europe. Plan: universe (cap 20), seal, one hunter per name in waves of 5, score, 4-judge intl panel, note, IBKR handoff. Local main was a stale pre-force-push copy (diverged 52/51); re-pointed local main at origin/main (old commits live on remote branches).
+
+## Stage EU — IBKR
+- Logged at 2026-11-30 14:42 UTC
+- mode: auth tws, cloud session only hands over (step 6b). 'would refuse: IBKR_ENVIRONMENT is None' is expected here: no gateway in this session; the server trades.
+
+## Stage EU — universe + seal
+- Logged at 2026-11-30 14:42 UTC
+- 14 scheduled, 11 eligible, 11 hunted (all eligible, under cap 20): uk 10, fr 1. market_concentration: uk 0.909. Registers: uk as_of 2026-11-27, fr 2026-11-25. Baselines sealed 11/11; provenance stamped.
+- Hunters dispatched concurrently rather than in strict waves of 5 (8 at once, the session's subagent limit; remaining 3 as slots free), to get the IBKR handoff out before the 16:30 London close. Same isolation: one name, one baseline per hunter.
