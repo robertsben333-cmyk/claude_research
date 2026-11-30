@@ -59,3 +59,7 @@
 ## Edge hunt (panel) — 2026-11-30 amc + 2026-12-01 bmo — STARTED
 - Logged at 2026-11-30 18:08 UTC
 - Fired 18:07 UTC (13:07 ET). Universe 10 names (RBRK NNE CANG PXS MOB amc; CPRT NIO VSTS CTRN AMBR bmo), baselines sealed (CPRT on retry after a bars HTTPError). SEC_USER_AGENT not set in this environment, so www.sec.gov history reads may be empty (hist_n=0 on several). Plan: 1 sweep, up to 10 searchers, 4 judges.
+
+## Edge hunt (panel) — wave 1
+- Logged at 2026-11-30 18:12 UTC
+- Sweep: 10 in window, 10 confirmed, 0 phantom, CANG session unsettled (release hour not stated, 9pm ET call; hunted as amc). Hunting all 10, none shed (cap 20). Wave 1 (8): RBRK NNE CANG PXS MOB VSTS CTRN NIO; wave 2 next turn: CPRT AMBR. CTRN baseline_history_trustworthy=false.
