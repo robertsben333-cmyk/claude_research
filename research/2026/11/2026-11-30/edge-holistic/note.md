@@ -34,3 +34,26 @@ None today: no name cleared the playbook's bar.
 | AMBR | control | ok | 50.0 | none | 50.0 |
 
 This is a forecasting exercise over public information, not investment advice.
+
+## Comparison with stage E-P (read after the recommendations were published)
+
+| ticker | H evolving p_up / action | H control p_up / action | E-P panel_pct_signed | E-P selected |
+| --- | --- | --- | --- | --- |
+| NIO | 38 / none | 45 / none | -82.9 | yes (short) |
+| AMBR | 57 / none | 50 / none | -81.2 | yes (short) |
+| CPRT | 36 / none | 38 / none | -78.5 | no |
+| RBRK | 57 / none | 46 / none | -76.5 | no |
+| PXS | 63 / none | 57 / none | +75.6 | no |
+| CANG | 42 / none | 46 / none | -74.2 | no |
+| CTRN | 62 / none | 57 / none | +68.0 | no |
+| MOB | 50 / none | 45 / none | -61.8 | no |
+| NNE | 60 / none | 55 / none | +49.1 | no |
+| VSTS | 44 / none | 53 / none | -43.5 | no |
+
+Sign disagreements (evolving arm against E-P):
+- RBRK: H evolving leans up (57, conservative H2 ARR guide), E-P strongly down (-76.5); the H control (46) sides with E-P.
+- AMBR: H evolving leans up (57, buyback lapse and 0.6x book), E-P selects it short (-81.2); the H control is at 50.
+- MOB: H evolving at 50 (no lean), E-P down (-61.8); the H control (45) leans with E-P.
+- VSTS: the H control (53) leans up against E-P's -43.5; the evolving arm (44) agrees with E-P.
+
+The other six names agree in sign on both arms. Neither H arm recommends anything today.
