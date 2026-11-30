@@ -106,3 +106,7 @@
 ## Holistic research — 2026-11-30 — STARTED
 - Logged at 2026-11-30 19:16 UTC
 - 14:17 ET. Pick from E-P sweep, playbook hp.v4 + control hp.v1 on every name, then resolve/evaluate.
+
+## Holistic research — learning step
+- Logged at 2026-11-30 19:34 UTC
+- 20/20 hunts ok (holistic-researcher type, both arms per name, rolling pairs under the 8-concurrency cap), 0 recommendations, published 19:34 UTC. Comparison with E-P appended: sign disagreements RBRK, AMBR, MOB (evolving), VSTS (control). resolve: 0 new, 28 still pending (the 11-25 run's name-arms; not resolved by today). Gate CLOSED: hp.v4 has 3/30 resolved names over 1/3 run days; drift alarm off (60 recent pairs, diff +0.004, t 0.69). Reflector not launched. Tomorrow uses hp.v4.
