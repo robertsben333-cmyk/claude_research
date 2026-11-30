@@ -55,3 +55,7 @@
 ## Stage E-P amc exit — 2026-11-30
 - Logged at 2026-11-30 14:09 UTC
 - Fired 14:08 UTC (09:08 ET). Guard mode --require-exit-tif opg exited 0 on LIVE and PAPER (amc -> open as day). verify --fix --submit: LIVE 9 exit legs all filled, none held; PAPER 11 exit legs all filled, none held; no UNFILLED, no rescue. close --today-only --submit: LIVE nothing due, PAPER nothing due, no orders sent and no refusals (2026-11-27 E-P names HMR/BOSC/NAT are all 2026-11-30 bmo, left for E-P's own run).
+
+## Edge hunt (panel) — 2026-11-30 amc + 2026-12-01 bmo — STARTED
+- Logged at 2026-11-30 18:08 UTC
+- Fired 18:07 UTC (13:07 ET). Universe 10 names (RBRK NNE CANG PXS MOB amc; CPRT NIO VSTS CTRN AMBR bmo), baselines sealed (CPRT on retry after a bars HTTPError). SEC_USER_AGENT not set in this environment, so www.sec.gov history reads may be empty (hist_n=0 on several). Plan: 1 sweep, up to 10 searchers, 4 judges.
