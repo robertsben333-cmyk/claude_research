@@ -12,3 +12,7 @@
 - Logged at 2026-11-30 14:42 UTC
 - 14 scheduled, 11 eligible, 11 hunted (all eligible, under cap 20): uk 10, fr 1. market_concentration: uk 0.909. Registers: uk as_of 2026-11-27, fr 2026-11-25. Baselines sealed 11/11; provenance stamped.
 - Hunters dispatched concurrently rather than in strict waves of 5 (8 at once, the session's subagent limit; remaining 3 as slots free), to get the IBKR handoff out before the 16:30 London close. Same isolation: one name, one baseline per hunter.
+
+## Stage EU — panel STARTED
+- Logged at 2026-11-30 14:51 UTC
+- 11/11 hunted. 3 phantoms (CER webinar, EAH results out 11-30 07:00, VCP court hearing). 8 rankable, 0 above floor 2.8. 8 packs, four judges.
