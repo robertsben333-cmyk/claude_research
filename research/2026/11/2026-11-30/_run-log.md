@@ -90,3 +90,11 @@
 ## Edge hunt (panel) — done
 - Logged at 2026-11-30 18:35 UTC
 - Note, panel, book and status published. Stage E absent (no <RUN>/edge). SEC_USER_AGENT missing in this environment: FPI baselines had no reaction history. Merge needed once on publish (other stages pushing to main); resolved by merge, no force.
+
+## Edge hunt (panel v3b) — searchers done
+- Logged at 2026-11-30 18:38 UTC
+- 10 of 10 hunts returned, all search_complete, all carry expectations/next_guide/evidence_type (no relaunch). No alpaca_trade.py call (stage places no orders; steps 3s/6b skipped). edge_score ranked 10; V2 grounded written before first print.
+
+## Edge hunt (panel v3b) — panel STARTED
+- Logged at 2026-11-30 18:38 UTC
+- 10 packs, four panel-judge-v3b judges
