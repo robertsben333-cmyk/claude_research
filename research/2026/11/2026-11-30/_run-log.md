@@ -51,3 +51,7 @@
 ## Stage EU — done
 - Logged at 2026-11-27 14:50 UTC
 - Note published after the handoff (handoff 14:49 UTC). Pushed to main (EARNINGS_DATA_BRANCH=main). Calendar phantom again: POLR dated on an RNS Reach webinar of 24 Nov interims. NORSE is a solvency event, not a print.
+
+## Stage E-P amc exit — 2026-11-30
+- Logged at 2026-11-30 14:09 UTC
+- Fired 14:08 UTC (09:08 ET). Guard mode --require-exit-tif opg exited 0 on LIVE and PAPER (amc -> open as day). verify --fix --submit: LIVE 9 exit legs all filled, none held; PAPER 11 exit legs all filled, none held; no UNFILLED, no rescue. close --today-only --submit: LIVE nothing due, PAPER nothing due, no orders sent and no refusals (2026-11-27 E-P names HMR/BOSC/NAT are all 2026-11-30 bmo, left for E-P's own run).
