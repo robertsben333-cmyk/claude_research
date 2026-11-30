@@ -21,3 +21,7 @@
 - Logged at 2026-11-30 14:56 UTC
 - ibkr-handoff.json written: BUY OTB (92.9), GNC (87.1), VCT (85.1), CDA (72.0); rule panel_pct >= 70 with all four judges; offline plan 33.9/27.9/25.8/12.2% of 10k EUR equity. No broker call from this session.
 - Ranking: 8 rankable, 0 above floor 2.8; panel selects OTB, GNC, VCT (consensus); 3 phantoms CER/EAH/VCP.
+
+## Stage EU — published
+- Logged at 2026-11-30 14:56 UTC
+- Pushed to main (EARNINGS_DATA_BRANCH=main); origin/main head 8d9d9d897 'stage EU: IBKR handoff for 2026-12-01' confirmed via git log.
