@@ -72,3 +72,7 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-01 18:40 UTC
 - 20 packs, four judges (opus5, opus55, sonnet55, fable51), one wave. edge_score: 20 rankable, 0 clear the 2.8 floor; V2 written before the first print.
+
+## Edge hunt (panel v3b) — hunts scored, panel STARTED
+- Logged at 2026-12-01 18:52 UTC
+- 20 of 20 unpriced-searcher-v3b hunts returned (named agent, no fallback), all search_complete, all 20 carry expectations, next_guide and evidence_type on every item; 0 unfinished. edge_score: 0 of 20 clear 2.8. 20 packs, four panel-judge-v3b judges launching in one message.
