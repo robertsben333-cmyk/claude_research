@@ -83,3 +83,7 @@
 ## Edge hunt (panel v3b) — done
 - Logged at 2026-12-01 19:02 UTC
 - Four v3b judges ran (opus5, opus55, sonnet55, fable51), 20/20 coverage. Own history: selected CRDO long 84 (E-P scale 81); MDB 79, VFS short 78 below. vs stage E-P: 19 names both ranked, Spearman panel_pct_signed +0.640, selected overlap none (E-P selected NCNO). No orders; alpaca_trade.py not called; shadow ledger not run; V2 grounded written before the first print.
+
+## Holistic research — 2026-12-01 — STARTED
+- Logged at 2026-12-01 19:17 UTC
+- Fired 19:16 UTC (14:16 ET). 12 names from E-P sweep, playbook hp.v4 + control hp.v1 on all 12 = 24 holistic-researchers in 3 waves of 8, amc first. No orders.
