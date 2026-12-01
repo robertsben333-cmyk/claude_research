@@ -73,21 +73,16 @@ from pathlib import Path
 # is where they can actually affect a number. Rewriting this table to {} rather than
 # leaving the 2026-09-10 entries in place is the point of the staleness guard below.
 AMENDMENTS: dict[str, tuple[str, str, str]] = {
-    # 2026-11-18, stage E-P (edge-panel). Applied after the searchers, before scoring.
-    # Symmetry: of the 20 hunted names only RRGB and MMS read 'suspect'; HP and ROAD
-    # read 'suspect' but were not hunted (shed on hunt_priority) and are left alone.
-    # Both go to 'unknown', not fits_cadence.
-    "RRGB": ("unknown",
-             "Off 'suspect' to 'unknown'. The matcher read the 2026-11-02 preliminary "
-             "comparable-sales release as a print; the company itself moved the full Q3 "
-             "release and call from Nov 4 to Nov 18, call 16:30 ET.",
-             "https://finviz.com/news/413576/red-robin-announces-preliminary-third-quarter-comparable-restaurant-revenue-reschedules-earnings-call-to-november-18-2026"),
-    "MMS": ("unknown",
-            "Off 'suspect' to 'unknown'. The matcher read the 2026-10-20 8-K (Agile Defense "
-            "acquisition and preliminary leverage ratios, no results) as a print; the last "
-            "real print was 2026-08-06 and the company's IR page lists the Q4 FY26 call for "
-            "2026-11-19 09:00 ET.",
-            "https://investor.maximus.com/"),
+    # 2026-12-01, stage E-P (edge-panel). Applied after the searchers, before scoring,
+    # as on 2026-11-18. Symmetry: of the 20 hunted names only MRVL reads 'suspect';
+    # every other hunted name reads fits_cadence or unknown. It goes to 'unknown', not
+    # fits_cadence.
+    "MRVL": ("unknown",
+             "Off 'suspect' to 'unknown'. The matcher read the 2026-11-02 8-K (the Lumentum "
+             "all-stock merger announcement, with an item 2.02 reaffirming preliminary Q3 "
+             "FY27 revenue at the guide midpoint) as a print; the full Q3 FY27 results are "
+             "company-confirmed for 2026-12-01 after the close.",
+             "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex991.htm"),
 }
 
 # SYMMETRY, 2026-09-22: one upgrade and no downgrades, which needs stating rather
