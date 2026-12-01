@@ -1,0 +1,55 @@
+{
+  "ticker": "DVD",
+  "market": "NO",
+  "expected_move_pct": 0.0,
+  "conviction_note": "No report is due on 2026-12-02. The issuer's own financial calendar (NewsWeb 2026-04-24) puts Q3 on 29.10.2026, which was published that day, and Q4 on 11.02.2027. The vendor date is a phantom, so expected_move is 0 and there are no findings.",
+  "print_vs_bar_pct": 0.0,
+  "abs_move_pct": 5.0,
+  "p_up": 50,
+  "already_public": [
+    {"what": "Q3 2026 interim report: rig sold for USD 297m, loan of USD 101.4m repaid, NOK 20.60/share extraordinary dividend provisioned (USD 200.6m). Post-dividend group equity is USD 10.05m (about NOK 1.0/share on 93.5m shares). Only an inventory of 'unknown market value' remains, and the board is 'in discussions with interests within O&G, O&G Services and other maritime industries'", "date": "2026-10-29", "source": "https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=685056"},
+    {"what": "CEO Svend Anton Maier to step down (in office until 31 January 2027). The company is now 'focused on realization of the Group's remaining assets and evaluating strategic alternatives'", "date": "2026-10-29", "source": "https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=685057"},
+    {"what": "CEO sold his entire holding (275,000 shares personally plus 900,000 via Tarraco AS) on the day of the Q3 report", "date": "2026-10-29", "source": "https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=685121"},
+    {"what": "Financial calendar: Q3 on 29.10.2026, Q4 on 11.02.2027, annual report on 22.04.2027. Nothing is scheduled for December 2026", "date": "2026-04-24", "source": "https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=671416"},
+    {"what": "Board guidance that residual cash would be NOK 0.80-1.00 per share after the dividend and liquidation costs, plus inventory; 'indications of interest within the marine industry'", "date": "2026-09-23", "source": "https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=682898"}
+  ],
+  "new_in_release": [
+    {"line": "other", "expect": "No release is scheduled in the window. The next scheduled report is Q4 2026 on 2027-02-11. An unscheduled strategic announcement (a deal or reverse merger into the cash shell) is possible at any time but nothing dates it to 2026-12-02."}
+  ],
+  "bar": "unsourced: no consensus exists (analyst_count null) and no print is due in the window",
+  "event_confirmed": false,
+  "session_check": "baseline, not checked: there is no release to time. NewsWeb (issuer=DVD, 2026-11-01 to 2026-12-02) returns zero messages, and the issuer's calendar has nothing in December 2026 (https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=671416). The issuer's past results went out at 05:00-06:00 UTC, i.e. before the open.",
+  "positioning_check": "Finanstilsynet SSR: 0.79% of shares, one disclosed seller, position_date 2026-11-24. That is up from 0.63% on 2026-11-21 (+0.16 pts), so the short is building modestly. Source: https://ssr.finanstilsynet.no/api/v2/instruments, as of 2026-11-30 (sealed baseline). The short is small and not crowded.",
+  "findings": [],
+  "outside_window": [
+    {"finding": "Q4 2026 report scheduled 2027-02-11 per the issuer's financial calendar. For a cash shell carrying about NOK 1.0/share of book equity against a NOK 3.06 spot, the print itself should carry little. The premise lives in any strategic deal the board announces.", "expected_impact_pct": 0.0, "resolves_by": "2027-02-11", "source": "https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=671416"}
+  ],
+  "searched_and_found_nothing": [
+    "Oslo Børs NewsWeb issuer=DVD, 2026-11-01 to 2026-12-02: zero announcements (https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=DVD&fromDate=2026-11-01&toDate=2026-12-02). Nothing published since the Q3 report and CEO notices of 2026-10-29",
+    "Issuer financial calendar (NewsWeb 671416, 2026-04-24): no event on 2026-12-02. Q3 was 29.10.2026 and Q4 is 11.02.2027, so the vendor's 2026-12-02 row is a phantom",
+    "Company website www.deepvaluedriller.no: no financial calendar and no news after the October EGM",
+    "Norwegian-language web search ('3030 DVD aksje', '3030 DVD Greve strategiske alternativer aksjen stiger'): only Nordnet quote pages and release mirrors (inderes, mfn); no press article explaining the +15.6% on 9.7m shares on 2026-12-01",
+    "English web search for November 2026 news: one aggregator lists a next earnings date of 2 Dec 2026, which is algorithmic and contradicted by the issuer's calendar. No company news",
+    "Yahoo daily tape DVD.OL: close 2.63 on 2026-11-30 and 3.04 on 2026-12-01 (+15.6%, volume 9.75m against about 1-2.5m typical), with no disclosure on NewsWeb to explain it. Under the hard rule an unexplained move is worth 0"
+  ],
+  "rejected_candidates": [
+    {"candidate": "Q3 2026 results as the event in the window", "source": "https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=685056", "reason": "outside_window", "detail": "Published 2026-10-29 06:00 UTC, five weeks before the window; already in the price"},
+    {"candidate": "Vendor/aggregator 'next earnings 2 Dec 2026'", "source": "https://www.stockopedia.com/share-prices/3030-dvd-as-OSL:DVD/", "reason": "contradicted_by_document", "detail": "The issuer's own financial calendar (NewsWeb 671416, 2026-04-24) lists Q4 on 11.02.2027 and nothing in December 2026"},
+    {"candidate": "Board strategic-alternatives process ('discussions with interests within O&G, O&G Services and other maritime industries') as a deal catalyst", "source": "https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=685056", "reason": "outside_window", "detail": "No dated mechanism places an announcement inside close(2026-12-01) to close(2026-12-02); the company says it will present a plan 'if or when' a deal is agreed"}
+  ],
+  "baseline_tension": "Nothing found cuts either way. The +43.7% 20-day run-up (including +15.6% on 2026-12-01 with no disclosure) puts spot near 3x book equity per share, which is speculation on a shell deal. A modestly building 0.79% short sits against that. Neither is tied to an event in this window.",
+  "language_note": [
+    "nothing the English sources did not already carry: every DVD disclosure, including the financial calendar, is filed in English only on NewsWeb. Norwegian-language searches returned only Nordnet quote and forum pages and no press coverage explaining the 2026-12-01 jump"
+  ],
+  "pre_lessons": {
+    "impact_sum_pct": 0.0,
+    "expected_move_pct": 0.0,
+    "print_vs_bar_pct": 0.0,
+    "abs_move_pct": 5.0,
+    "p_up": 50,
+    "findings_count": 0,
+    "sizes_pct": []
+  },
+  "lessons_applied": ["nothing changed"],
+  "sources_used": 9
+}
