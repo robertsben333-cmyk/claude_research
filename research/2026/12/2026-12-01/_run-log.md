@@ -60,3 +60,7 @@
 ## Edge hunt (panel) — searchers
 - Logged at 2026-12-01 18:30 UTC
 - All 20 searchers launched by 18:31 UTC (13 amc, 7 bmo; launches spread over turns, never >8 at once). Done so far, all search_complete true: OOMA GTLB NCNO CRNC TCOM ASAN CRDO HQY BOX NTAP CXM OKTA. Running: MDB MRVL CBRL SIG M SY DCI WDH.
+
+## Edge hunt (panel) — baseline amendment
+- Logged at 2026-12-01 18:32 UTC
+- MRVL event_plausibility amended suspect -> unknown after the searchers, before scoring (2026-11-18 precedent): the 2026-11-02 'print' was the Lumentum merger 8-K with a preliminary revenue reaffirmation; the event is company-confirmed amc 12-01. Only hunted name reading suspect; no other verdict changed. Original kept in amended_from.
