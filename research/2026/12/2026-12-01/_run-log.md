@@ -53,3 +53,6 @@
 ## Edge hunt (panel v3b) — sweep
 - Logged at 2026-12-01 18:18 UTC
 - edge-sweep: 23 of 24 confirmed, 0 phantom, RGCO unconfirmed (no results date found). Cap 20: hunting CBRL SIG CRNC CRDO OOMA ASAN MDB GTLB CXM M MRVL BOX HQY NCNO OKTA NTAP SY TCOM VFS DCI; shed by hunt_priority: WDH (26), BMO (20), BNS (18), plus RGCO unconfirmed. Searchers launch amc first, <=6 per turn.
+## Edge hunt (panel) — sweep and waves
+- Logged at 2026-12-01 18:15 UTC
+- Sweep: 24 names, 22 company-confirmed, 0 phantom, 2 unconfirmed (VFS, RGCO). Cap 20: shed VFS, RGCO (unconfirmed) and BNS (20), BMO (18) (lowest hunt_priority). Hunting 20: 13 amc first (CRNC ASAN CRDO OOMA GTLB NCNO HQY TCOM | BOX MDB OKTA NTAP MRVL), then 7 bmo (CBRL CXM SIG M SY DCI WDH); <=8 launches per turn. ASAN session unsettled (likely amc). SEC_USER_AGENT unset: FPI 6-K histories empty.
