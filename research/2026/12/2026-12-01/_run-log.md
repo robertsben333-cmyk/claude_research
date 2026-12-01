@@ -29,3 +29,7 @@
 ## Stage E-P amc exit — 2026-12-01
 - Logged at 2026-12-01 14:08 UTC
 - Fired 14:07 UTC (09:07 ET). Guards: live exit 0, paper exit 0 (amc open as day, matched on placement). verify --fix --submit: live 9 legs all ok, paper 11 legs all ok, nothing UNFILLED, no rescues. close --today-only: RBRK (amc, 2026-11-30 run) SENT market DAY queued for the open — live d1829dcf-4c32-40b3-a531-adb2289017c3, paper cb56f5a6-32d0-40c8-836b-9a5e54e66f38. PXS (amc) not sent on either account: no open position at Alpaca (404); its 2026-11-30 entry was a day LIMIT buy at 4.91 on a stale, 29%-wide quote and evidently never filled. NIO, CPRT (bmo) refused by design: market placement, market closed — left for stage E-P's own run.
+
+## Stage EU — Europe researcher — STARTED
+- Logged at 2026-12-01 14:37 UTC
+- Sealing for event date 2026-12-02 (Wed, next European session). Universe -> baselines -> one hunter per name in waves of 5 -> score -> four-model panel -> note -> IBKR handoff. Session working on branch eu-run-20261201 from origin/main (local main was stale after a remote force-update); publish.sh pushes HEAD to main.
