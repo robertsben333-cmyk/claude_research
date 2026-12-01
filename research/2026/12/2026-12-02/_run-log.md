@@ -9,3 +9,7 @@
 ## Stage EU — hunters
 - Logged at 2026-12-01 14:50 UTC
 - Dispatched concurrently rather than in strict waves of 5 (8 at once, the session's subagent cap), to get the IBKR handoff out before the closes: first 8 = BOWL DSCV SOLI VCT ZIG NDA 1INN 1SMA; WAVE ITX BOHUS DVD ABE CRQ SCW as slots free. One name and one baseline per hunter.
+
+## Stage EU — panel STARTED
+- Logged at 2026-12-01 15:00 UTC
+- 15/15 hunted. 8 phantoms by the hunters' own document checks (VCT reported 12-01; 1INN trading update is 12-03; CRQ reported 11-30 amc; SCW 11-30; 1SMA, BOHUS, DVD, ABE: no report due). 7 rankable, 0 above floor 2.8. 7 packs, four judges.
