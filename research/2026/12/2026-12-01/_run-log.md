@@ -49,3 +49,6 @@
 ## Edge hunt (panel v3b) — 2026-12-01 amc + 2026-12-02 bmo — STARTED
 - Logged at 2026-12-01 18:14 UTC
 - Stage E-P v3b fired 18:11 UTC (13:11 ET). Own universe 24 of 71 rows (14 amc 12-01, 10 bmo 12-02); 24 baselines sealed in edge-panel-v3b/baselines before any agent. Plan: one edge-sweep, up to 20 unpriced-searcher-v3b (amc first, <=6 per turn), four panel-judge-v3b judges, two panel_score calls. No orders.
+## Edge hunt (panel) — sweep and waves
+- Logged at 2026-12-01 18:15 UTC
+- Sweep: 24 names, 22 company-confirmed, 0 phantom, 2 unconfirmed (VFS, RGCO). Cap 20: shed VFS, RGCO (unconfirmed) and BNS (20), BMO (18) (lowest hunt_priority). Hunting 20: 13 amc first (CRNC ASAN CRDO OOMA GTLB NCNO HQY TCOM | BOX MDB OKTA NTAP MRVL), then 7 bmo (CBRL CXM SIG M SY DCI WDH); <=8 launches per turn. ASAN session unsettled (likely amc). SEC_USER_AGENT unset: FPI 6-K histories empty.
