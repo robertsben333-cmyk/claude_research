@@ -72,3 +72,7 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-01 18:40 UTC
 - 20 packs, four judges (opus5, opus55, sonnet55, fable51), one wave. edge_score: 20 rankable, 0 clear the 2.8 floor; V2 written before the first print.
+
+## Edge hunt (panel) — panel, note and step 6b buy
+- Logged at 2026-12-01 18:49 UTC
+- Panel: all four judges ran on pinned models (opus5, opus55, sonnet55, fable51), 20/20 coverage each. Selected (pct>=80, 4 members): NCNO 86 long. One strong name -> top-up with 70-79: CRDO 72 L, CRNC 72 S, DCI 72 L, MRVL 71 L. Note published 18:48 UTC. LIVE (18:50 UTC): plan gross $3,295 (93.0% eq) — NCNO 85 sh 49.5%, CRDO 3, CRNC -63, DCI 5, MRVL 2; all 5 SENT and filled (NCNO 85@20.6424, CRDO 3@121.855, CRNC -63@7.0334, DCI 5@85.3186, MRVL 2@153.4393); mean cost vs mid +0.26%. PAPER: gross $24,819 (99.1% eq) — NCNO 606, CRDO 25, CRNC -445, DCI 36, MRVL 20; all filled (NCNO @20.65, CRDO @121.96, DCI @85.32, CRNC @7.04, MRVL @153.46); mean cost +0.09%. No unfilled entries. Stage E has no edge/ run today (Routine stopped), so no comparison.
