@@ -13,3 +13,8 @@
 ## Stage EU — panel STARTED
 - Logged at 2026-12-01 15:00 UTC
 - 15/15 hunted. 8 phantoms by the hunters' own document checks (VCT reported 12-01; 1INN trading update is 12-03; CRQ reported 11-30 amc; SCW 11-30; 1SMA, BOHUS, DVD, ABE: no report due). 7 rankable, 0 above floor 2.8. 7 packs, four judges.
+
+## Stage EU — IBKR handoff
+- Logged at 2026-12-01 15:04 UTC
+- ibkr-handoff.json written 15:04 UTC: BUY DSCV (85.0), SELL BOWL (80.5), BUY ZIG (77.0), BUY NDA (74.4); rule panel_pct >= 70 with all four judges; offline plan 32.5/26.6/22.1/17.7% of 10k EUR equity. No broker call from this session.
+- Panel: four judges, all ran on their pinned agents; DSCV selected (3 of 4 in own top 20%).
