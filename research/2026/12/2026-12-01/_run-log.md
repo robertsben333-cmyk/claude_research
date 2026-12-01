@@ -64,3 +64,7 @@
 ## Edge hunt (panel) — baseline amendment
 - Logged at 2026-12-01 18:32 UTC
 - MRVL event_plausibility amended suspect -> unknown after the searchers, before scoring (2026-11-18 precedent): the 2026-11-02 'print' was the Lumentum merger 8-K with a preliminary revenue reaffirmation; the event is company-confirmed amc 12-01. Only hunted name reading suspect; no other verdict changed. Original kept in amended_from.
+
+## Edge hunt (panel) — step 3s sell
+- Logged at 2026-12-01 18:40 UTC
+- All 20 searchers returned by 18:39 UTC, hunt_status check: 0 unfinished of 20 (none retried). LIVE: mode OK (live enabled, kill switch off); flatten held 2 (CPRT -16 sh short, unrealised +4.25%; NIO -567 sh short, +9.86%) -> closed at market, account flat. PAPER: flatten held 2 (CPRT -119 short +4.26%; NIO -4037 short +9.55%) -> closed, flat. Both were the 2026-11-30 E-P book (shorts), still held at 3s.
