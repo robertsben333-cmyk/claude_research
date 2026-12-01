@@ -1,0 +1,7 @@
+# Run log — 2026-12-02
+
+## Stage EU — Europe researcher — STARTED
+- Logged at 2026-12-01 14:48 UTC
+- Fired 14:36 UTC 2026-12-01 (Tue); sealing for event date 2026-12-02 (Wed). RUN=research/2026/12/2026-12-02/europe.
+- 39 scheduled, 15 eligible, 15 hunted (all eligible, under cap 20, no draw): uk 5, de 3, pl 3, no 2, fr 1, es 1. market_concentration: uk 0.333, 6 markets. Calendar: UK RNS calendar read (added AXS, VCT; AXS did not survive the floor); Yahoo calendar unavailable on every market; DE EQS read; bankier (PL) HTTP 403.
+- Registers: uk 2026-11-30, de 2026-11-30, fr 2026-11-27, no 2026-11-30; es/pl none. 15/15 baselines sealed, provenance stamped. IBKR mode: auth tws, hand-over only.

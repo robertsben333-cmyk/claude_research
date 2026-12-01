@@ -33,3 +33,11 @@
 ## Stage EU — Europe researcher — STARTED
 - Logged at 2026-12-01 14:37 UTC
 - Sealing for event date 2026-12-02 (Wed, next European session). Universe -> baselines -> one hunter per name in waves of 5 -> score -> four-model panel -> note -> IBKR handoff. Session working on branch eu-run-20261201 from origin/main (local main was stale after a remote force-update); publish.sh pushes HEAD to main.
+
+## Stage EU — IBKR
+- Logged at 2026-12-01 14:38 UTC
+- mode: broker=IB Gateway on the executor's server (auth tws); this session only hands over. Last line: would refuse: IBKR_ENVIRONMENT is None but execution_eu.environment is 'live' (expected here — no credentials in the Routine).
+
+## Stage EU — correction
+- Logged at 2026-12-01 14:48 UTC
+- The two sections above (STARTED 14:37, IBKR 14:38 on 2026-12-01) belong to the run sealed for 2026-12-02; its run directory is research/2026/12/2026-12-02/europe and its log continues in that day's _run-log.md. This session briefly wrote today's universe and baselines into 2026-12-01/europe (yesterday's run); they were moved out and yesterday's universe.json and baselines/VCT.json restored from git before anything was committed.
