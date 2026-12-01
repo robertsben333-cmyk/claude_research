@@ -38,3 +38,24 @@ None today: no name cleared the playbook's bar.
 | TCOM | control | ok | 52.0 | none | 52.0 |
 
 This is a forecasting exercise over public information, not investment advice.
+
+## Comparison with stage E-P (read after the recommendations were published)
+
+| ticker | H evolving p_up / action | H control p_up / action | E-P panel_pct_signed | E-P selected |
+| --- | --- | --- | --- | --- |
+| CRNC | 50 / none | 48 / none | -71.8 | False |
+| CBRL | 57 / none | 60 / none | 60.2 | False |
+| ASAN | 50 / none | 53 / none | 58.6 | False |
+| CRDO | 55 / none | 47 / none | 72.1 | False |
+| OOMA | 58 / none | 65 / long | 45.6 | False |
+| GTLB | 57 / none | 54 / none | -23.5 | False |
+| NCNO | 57 / none | 54 / none | 85.8 | True |
+| CXM | 50 / none | 47 / none | -68.0 | False |
+| SIG | 58 / none | 56 / none | 63.6 | False |
+| HQY | 57 / none | 55 / none | 4.9 | False |
+| M | 42 / none | 47 / none | 4.1 | False |
+| TCOM | 50 / none | 52 / none | -23.1 | False |
+
+Sign disagreements (evolving arm vs E-P; p_up 50 counted as no sign):
+- GTLB: H evolving p_up 57 vs E-P panel_pct_signed -23.5 (opposite sign).
+- M: H evolving p_up 42 vs E-P panel_pct_signed +4.1 (opposite sign).
