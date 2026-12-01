@@ -68,3 +68,7 @@
 ## Edge hunt (panel) — step 3s sell
 - Logged at 2026-12-01 18:40 UTC
 - All 20 searchers returned by 18:39 UTC, hunt_status check: 0 unfinished of 20 (none retried). LIVE: mode OK (live enabled, kill switch off); flatten held 2 (CPRT -16 sh short, unrealised +4.25%; NIO -567 sh short, +9.86%) -> closed at market, account flat. PAPER: flatten held 2 (CPRT -119 short +4.26%; NIO -4037 short +9.55%) -> closed, flat. Both were the 2026-11-30 E-P book (shorts), still held at 3s.
+
+## Edge hunt (panel) — panel STARTED
+- Logged at 2026-12-01 18:40 UTC
+- 20 packs, four judges (opus5, opus55, sonnet55, fable51), one wave. edge_score: 20 rankable, 0 clear the 2.8 floor; V2 written before the first print.
