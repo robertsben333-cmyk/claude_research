@@ -87,3 +87,7 @@
 ## Holistic research — 2026-12-01 — STARTED
 - Logged at 2026-12-01 19:17 UTC
 - Fired 19:16 UTC (14:16 ET). 12 names from E-P sweep, playbook hp.v4 + control hp.v1 on all 12 = 24 holistic-researchers in 3 waves of 8, amc first. No orders.
+
+## Holistic research — learning step
+- Logged at 2026-12-01 19:37 UTC
+- All 24 holistic-researchers (12 names x evolving hp.v4 + control hp.v1) returned ok, 0 recommendations from the evolving arm (control: OOMA long 65). Published 19:37 UTC (14:37 ET), before 16:00 ET. Resolved 20 new name-arms. Gate closed: hp.v4 13/30 names, 2/3 days; drift alarm off (60 recent pairs, Brier diff +0.008, t 1.22). Reflector not launched. Tomorrow's playbook: hp.v4.
