@@ -18,3 +18,7 @@
 - Logged at 2026-12-01 15:04 UTC
 - ibkr-handoff.json written 15:04 UTC: BUY DSCV (85.0), SELL BOWL (80.5), BUY ZIG (77.0), BUY NDA (74.4); rule panel_pct >= 70 with all four judges; offline plan 32.5/26.6/22.1/17.7% of 10k EUR equity. No broker call from this session.
 - Panel: four judges, all ran on their pinned agents; DSCV selected (3 of 4 in own top 20%).
+
+## Stage EU — published
+- Logged at 2026-12-01 15:05 UTC
+- Note written (europe-note.md). 7 ranked, 0 above floor 2.8, 8 phantoms; panel selects DSCV; handoff DSCV/BOWL/ZIG/NDA. Pushed to main with EARNINGS_DATA_BRANCH=main.
