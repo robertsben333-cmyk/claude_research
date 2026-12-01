@@ -45,3 +45,7 @@
 ## Edge hunt (panel) — 2026-12-01 amc + 2026-12-02 bmo — STARTED
 - Logged at 2026-12-01 18:09 UTC
 - Stage E-P fired 18:08 UTC (13:08 ET). Universe 24 of 71 rows (14 amc 12-01, 10 bmo 12-02); 24 baselines sealed in edge-panel/baselines before any agent. Plan: one edge-sweep, up to 20 unpriced-searchers (amc first, <=8 per turn), flatten at 3s (live then paper), four judges, book at 6b (live then paper).
+
+## Edge hunt (panel v3b) — 2026-12-01 amc + 2026-12-02 bmo — STARTED
+- Logged at 2026-12-01 18:14 UTC
+- Stage E-P v3b fired 18:11 UTC (13:11 ET). Own universe 24 of 71 rows (14 amc 12-01, 10 bmo 12-02); 24 baselines sealed in edge-panel-v3b/baselines before any agent. Plan: one edge-sweep, up to 20 unpriced-searcher-v3b (amc first, <=6 per turn), four panel-judge-v3b judges, two panel_score calls. No orders.
