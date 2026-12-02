@@ -65,3 +65,7 @@
 ## Edge hunt (panel v3b) — panel STARTED
 - Logged at 2026-12-02 19:00 UTC
 - All 20 searchers returned by 19:00 UTC, 0 unfinished, 20 of 20 hunts carry expectations, next_guide and evidence_type on every finding (no fallback used). Scored 20 rankable. Four v3b judges launching on panel/packs.json.
+
+## Edge hunt (panel v3b) — done
+- Logged at 2026-12-02 19:11 UTC
+- Four v3b judges ran (opus5, opus55, sonnet55, fable51), 20/20 coverage each. E-P scale dry run -> edge-scores-panel-epscale.json; own history -> edge-scores-panel.json, 80 sizes appended to panel-history-v3b.json (E-P's history untouched). Selected (panel_pct>=80, 4 judges): NTSK S96, TLYS L93, AEO S90, BBW L90, CAL L86, HOV S82, PVH S81. vs stage E-P: 19 names in common, Spearman rho +0.75 on panel_pct_signed, selected overlap TLYS only (E-P: AOUT TLYS VSXY). No orders placed, no alpaca_trade.py call, no shadow ledger. V2 grounded written before the first print.
