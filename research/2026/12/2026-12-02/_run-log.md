@@ -61,3 +61,7 @@
 ## Edge hunt (panel v3b) — CAL baseline amended
 - Logged at 2026-12-02 18:59 UTC
 - CAL event_plausibility suspect -> unknown (11-19 8-K was a pre-announcement; full release 12-03 bmo), by hand into edge-panel-v3b/baselines/CAL.json with amended_from kept; the shared AMENDMENTS table was not edited. Only hunted name reading suspect. Searchers done 18 of 20; SAIC DXLG running.
+
+## Edge hunt (panel v3b) — panel STARTED
+- Logged at 2026-12-02 19:00 UTC
+- All 20 searchers returned by 19:00 UTC, 0 unfinished, 20 of 20 hunts carry expectations, next_guide and evidence_type on every finding (no fallback used). Scored 20 rankable. Four v3b judges launching on panel/packs.json.
