@@ -1,0 +1,146 @@
+{
+ "ticker": "AOUT",
+ "event_date": "2026-12-02",
+ "session": "amc",
+ "as_of_utc": "2026-12-02T18:14:02+00:00",
+ "options_as_of_valid": true,
+ "sources": [
+  "yahoo chart v8 daily bars",
+  "yahoo options v7 front expiry (cookie+crumb)",
+  "sec edgar submissions api, 8-K item 2.02 acceptance times"
+ ],
+ "tape": {
+  "last_close_date": "2026-12-02",
+  "spot": 18.045,
+  "run_up_5d_pct": -4.25,
+  "run_up_20d_pct": -0.08,
+  "pct_from_52w_high": -6.98,
+  "pct_from_52w_low": 163.43,
+  "realised_vol_20d_annualised_pct": 46.5,
+  "avg_volume_20d": 159131
+ },
+ "cik": "0001808997",
+ "history": {
+  "moves": [
+   {
+    "event_date": "2026-09-03",
+    "session": "amc",
+    "move_pct": 44.66
+   },
+   {
+    "event_date": "2026-06-26",
+    "session": "intraday",
+    "move_pct": 17.05,
+    "session_conflict": {
+     "tagged_session": "intraday",
+     "volume_says": "bmo",
+     "event_day_volume": 1811700,
+     "next_day_volume": 350000,
+     "median_20d_before": 39300,
+     "move_as_tagged_pct": 17.05,
+     "move_if_bmo_pct": 17.05,
+     "note": "the event date carries the volume spike, so the market reacted on that date and the print was bmo. If tagged amc, the recorded move is the day-after give-back and may carry the wrong sign."
+    }
+   },
+   {
+    "event_date": "2026-06-25",
+    "session": "amc",
+    "move_pct": 17.05
+   },
+   {
+    "event_date": "2026-03-12",
+    "session": "amc",
+    "move_pct": -6.55
+   },
+   {
+    "event_date": "2025-12-09",
+    "session": "amc",
+    "move_pct": 4.42
+   },
+   {
+    "event_date": "2025-09-05",
+    "session": "bmo",
+    "move_pct": -18.12,
+    "session_conflict": {
+     "tagged_session": "bmo",
+     "volume_says": "bmo",
+     "event_day_volume": 385200,
+     "next_day_volume": 106400,
+     "median_20d_before": 42100,
+     "move_as_tagged_pct": -18.12,
+     "move_if_bmo_pct": -18.12,
+     "note": "the event date carries the volume spike, so the market reacted on that date and the print was bmo. If tagged amc, the recorded move is the day-after give-back and may carry the wrong sign."
+    }
+   },
+   {
+    "event_date": "2025-09-04",
+    "session": "amc",
+    "move_pct": -18.12
+   },
+   {
+    "event_date": "2025-06-27",
+    "session": "bmo",
+    "move_pct": -13.13,
+    "session_conflict": {
+     "tagged_session": "bmo",
+     "volume_says": "bmo",
+     "event_day_volume": 2037000,
+     "next_day_volume": 327200,
+     "median_20d_before": 47900,
+     "move_as_tagged_pct": -13.13,
+     "move_if_bmo_pct": -13.13,
+     "note": "the event date carries the volume spike, so the market reacted on that date and the print was bmo. If tagged amc, the recorded move is the day-after give-back and may carry the wrong sign."
+    }
+   }
+  ],
+  "n": 8,
+  "basis": "8-K item 2.02 acceptance times (exact)",
+  "median_abs_move_pct": 17.05,
+  "max_abs_move_pct": 44.66,
+  "up_count": 4,
+  "session_conflicts": 3
+ },
+ "event_plausibility": {
+  "days_since_last_print": 90,
+  "median_gap_days": 69,
+  "ratio": 1.3,
+  "last_print": "2026-09-03",
+  "verdict": "unknown",
+  "cadence_implausible": true,
+  "reason": "inferred cadence of 69 days is too short to be an earnings cadence (quarterly is ~91, semi-annual ~182), so the 8 matched filings are not earnings -- most likely monthly operational updates caught by the 6-K text matcher. No cadence verdict is possible and the reaction history above should not be used as an earnings base rate. Confirm the date from a company source instead."
+ },
+ "options": {
+  "status": "ok",
+  "expiry": "2026-12-18",
+  "days_to_expiry": 16,
+  "atm_strike": 17.5,
+  "atm_iv_pct": 108.8,
+  "straddle_implied_move_pct": null,
+  "event_implied_move_pct": null,
+  "event_implied_move_basis": "straddle taken as-is (no vol anchor to net off)",
+  "skew_25d_vol_points": 37.06,
+  "skew_note": "IV(25d put) - IV(25d call). Positive = the market is paying more for downside protection than for upside.",
+  "put_call_open_interest_ratio": 0.68,
+  "total_open_interest": 79,
+  "atm_spread_frac_of_mid": 0.909,
+  "warnings": [
+   "ATM bid-ask spread 91% of mid; too wide to mean anything"
+  ],
+  "priced_direction_lean": "downside paid"
+ },
+ "deadband_pct": 8.53,
+ "deadband_basis": "half the median of 8 prior reactions, floored at 1.5%",
+ "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+ "expected_move_pct": 17.05,
+ "expected_move_basis": "median historical reaction (no usable option chain)",
+ "baseline_quality": {
+  "options_usable": true,
+  "history_events": 8,
+  "history_usable": 8,
+  "event_plausibility": "unknown",
+  "priced_direction_available": true,
+  "tier": "full",
+  "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+ },
+ "status": "ok"
+}
