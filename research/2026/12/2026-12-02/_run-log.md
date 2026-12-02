@@ -73,3 +73,7 @@
 ## Holistic research — 2026-12-02 — STARTED
 - Logged at 2026-12-02 19:17 UTC
 - 14:17 ET fire. 12 names from E-P sweep (TLYS AOUT LE BBW PHR GCO HOV BLBD AI REX SAIC CSIQ), evolving hp.v4 + control hp.v1 on all = 24 holistic-researchers in 3 waves of 8, amc first. No orders.
+
+## Holistic research — learning step
+- Logged at 2026-12-02 19:46 UTC
+- 24/24 hunts ok (3 rate-limited hunts relaunched once, all finished); 1 rec: TLYS long conf 68 (control also long 65). resolve: 24 new name-arms, 32 pending. Gate closed: hp.v4 25/30 names, 3/3 days; drift alarm no (60 pairs, diff +0.009, t 1.54). Reflector not launched. Tomorrow: hp.v4.
