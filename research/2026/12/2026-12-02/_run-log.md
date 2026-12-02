@@ -49,3 +49,7 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-02 18:39 UTC
 - 20 packs, four judges
+
+## Edge hunt (panel) — panel and note
+- Logged at 2026-12-02 18:49 UTC
+- Four judges ran on their pinned agents (opus5 claude-opus-5, opus55, sonnet55, fable51), 20/20 coverage first pass. panel_score: selected TLYS 99 L, AOUT 88 L, VSXY 82 L (all four members). Next: HOV 76 S, NTSK 74 S. Searcher keys: 0 of 20 above 2.8. V2 grounded written before first print. Stage E files absent (Routine stopped): no comparison. Note published.
