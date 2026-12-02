@@ -26,3 +26,7 @@
 ## Stage E-P amc exit — 2026-12-02
 - Logged at 2026-12-02 14:07 UTC
 - Fired 14:07 UTC (09:07 ET). Guards: live exit 0, paper exit 0 (amc open as day, matched on placement). Verify: live 10 legs all ok, paper 12 legs all ok; nothing UNFILLED, no rescues. Close (run 2026-12-01, --today-only), market DAY queued for the open. LIVE: NCNO a121f93c-d8b3-455a-ad48-5508c794403c, CRDO 86ea793b-e5fb-4e34-bb29-0ea2b04ff887, CRNC 8a11681b-de3b-40b6-9441-9161251dc759, MRVL fb07f417-3ed9-4fbc-9a59-f0f543bcff76. PAPER: NCNO 859512fc-3c07-4965-8446-2559c8d01da9, CRDO 4613c47c-26df-4bbc-84d3-cb749b9fbf3e, CRNC 603efe41-6d93-4f5c-a18c-90c052986a65, MRVL 77fbc1b6-dd04-4b7f-8e8a-c191c5055580. Refused on both accounts: DCI (bmo) — market placement and the market is closed; left for stage E-P's own run (correct).
+
+## Edge hunt (panel) — 2026-12-02 amc + 2026-12-03 bmo — STARTED
+- Logged at 2026-12-02 18:09 UTC
+- Fired 18:06 UTC (13:06 ET). Universe 34 names (11 amc 12-02, 23 bmo 12-03), 0 share classes folded by the script (BF.A/BF.B both present: hunt BF.B only, one issuer one event). 34 baselines sealed (RY/TD/CRM bars retried once, ok). CAL baseline reads suspect (last print 11-19), AOUT cadence_implausible. Plan: one edge-sweep, then up to 20 unpriced-searchers by hunt_priority, amc first, max 8 per turn.
