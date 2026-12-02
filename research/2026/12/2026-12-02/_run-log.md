@@ -41,3 +41,7 @@
 ## Edge hunt (panel v3b) — sweep and waves
 - Logged at 2026-12-02 18:31 UTC
 - Sweep 18:29 UTC: 32 confirmed of 34; DDC phantom (semi-annual FPI); BF.A folded into BF.B; session unsettled (company hour not read) on AEO BLBD AI REX GCO TLYS DSC MNY. CAL baseline 'suspect' is wrong per sweep (11-19 was a pre-announcement): amend after searchers, before scoring. Hunt 20 by hunt_priority: CSIQ BBW AI LE BLBD HOV PHR TLYS AEO PVH GCO NTSK AOUT VSXY REX CAL FIVE BF.B SAIC DXLG. Shed (lowest priority): DG DSGX SNOW HRL DOO KR CRM DSC MNY TD CM RY. Wave 1 (amc, 18:32 UTC, 6 per turn): AI BLBD PHR TLYS AEO NTSK; wave 2: AOUT FIVE + 4 bmo; then bmo.
+
+## Edge hunt (panel) — searchers done, step 3s flatten
+- Logged at 2026-12-02 18:38 UTC
+- All 20 searchers returned by 18:38 UTC (13:38 ET), 0 unfinished (hunt_status check: 20 finished, search_complete true on all); no retries. CAL baseline amended suspect -> unknown (company-confirmed 12-03 bmo; 11-19 8-K was a preannouncement). Stray scratch-note.txt written by the PVH searcher removed. FLATTEN LIVE: held DCI 5 sh (bmo leg, +7.95%) -> closed, account flat. FLATTEN PAPER: held DCI 36 sh (+7.95%) -> closed, account flat. No amc leg was still held (E-PX had sold NCNO CRDO CRNC MRVL at the open).
