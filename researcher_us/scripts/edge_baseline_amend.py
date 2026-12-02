@@ -73,16 +73,16 @@ from pathlib import Path
 # is where they can actually affect a number. Rewriting this table to {} rather than
 # leaving the 2026-09-10 entries in place is the point of the staleness guard below.
 AMENDMENTS: dict[str, tuple[str, str, str]] = {
-    # 2026-12-01, stage E-P (edge-panel). Applied after the searchers, before scoring,
-    # as on 2026-11-18. Symmetry: of the 20 hunted names only MRVL reads 'suspect';
+    # 2026-12-02, stage E-P (edge-panel). Applied after the searchers, before scoring,
+    # as on 2026-12-01. Symmetry: of the 20 hunted names only CAL reads 'suspect';
     # every other hunted name reads fits_cadence or unknown. It goes to 'unknown', not
     # fits_cadence.
-    "MRVL": ("unknown",
-             "Off 'suspect' to 'unknown'. The matcher read the 2026-11-02 8-K (the Lumentum "
-             "all-stock merger announcement, with an item 2.02 reaffirming preliminary Q3 "
-             "FY27 revenue at the guide midpoint) as a print; the full Q3 FY27 results are "
-             "company-confirmed for 2026-12-01 after the close.",
-             "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex991.htm"),
+    "CAL": ("unknown",
+            "Off 'suspect' to 'unknown'. The matcher read the 2026-11-19 8-K (a Q3 "
+            "preannouncement: sales $792.2m, adj EPS below the guide, FY reaffirmed) as a "
+            "print; the same release set the full Q3 results for 2026-12-03 before the open, "
+            "call 10:00 ET.",
+            "https://finviz.com/news/425603/caleres-announces-famous-footwear-leadership-transition"),
 }
 
 # SYMMETRY, 2026-09-22: one upgrade and no downgrades, which needs stating rather
