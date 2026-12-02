@@ -12,3 +12,7 @@
 ## Stage EU — hunters
 - Logged at 2026-12-02 14:40 UTC
 - Dispatched all 8 concurrently (one wave; 8 <= session cap) to get the IBKR handoff out before the closes: AJB BCG DUKE FRAS FUTR (uk), DBG (fr), CLAS_B (se, nordic hunter told Sweden), LPP (pl). One name and one baseline per hunter. Provenance stamped.
+
+## Stage EU — panel STARTED
+- Logged at 2026-12-02 14:48 UTC
+- 8/8 hunted. FRAS phantom (issuer RNS dates interims 10 Dec). DBG and LPP: hunters' session_check says amc (release after the 12-03 close), so the resolver's window is 12-03 close -> 12-04 close. 7 rankable, 0 above floor 2.8. 7 packs, four judges.
