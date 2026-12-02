@@ -8,3 +8,7 @@
 ## Stage EU — IBKR
 - Logged at 2026-12-02 14:39 UTC
 - mode: auth tws, hand-over only; IBKR_ENVIRONMENT None in this session (expected: no gateway here). No broker call.
+
+## Stage EU — hunters
+- Logged at 2026-12-02 14:40 UTC
+- Dispatched all 8 concurrently (one wave; 8 <= session cap) to get the IBKR handoff out before the closes: AJB BCG DUKE FRAS FUTR (uk), DBG (fr), CLAS_B (se, nordic hunter told Sweden), LPP (pl). One name and one baseline per hunter. Provenance stamped.
