@@ -69,3 +69,7 @@
 ## Edge hunt (panel v3b) — done
 - Logged at 2026-12-02 19:11 UTC
 - Four v3b judges ran (opus5, opus55, sonnet55, fable51), 20/20 coverage each. E-P scale dry run -> edge-scores-panel-epscale.json; own history -> edge-scores-panel.json, 80 sizes appended to panel-history-v3b.json (E-P's history untouched). Selected (panel_pct>=80, 4 judges): NTSK S96, TLYS L93, AEO S90, BBW L90, CAL L86, HOV S82, PVH S81. vs stage E-P: 19 names in common, Spearman rho +0.75 on panel_pct_signed, selected overlap TLYS only (E-P: AOUT TLYS VSXY). No orders placed, no alpaca_trade.py call, no shadow ledger. V2 grounded written before the first print.
+
+## Holistic research — 2026-12-02 — STARTED
+- Logged at 2026-12-02 19:17 UTC
+- 14:17 ET fire. 12 names from E-P sweep (TLYS AOUT LE BBW PHR GCO HOV BLBD AI REX SAIC CSIQ), evolving hp.v4 + control hp.v1 on all = 24 holistic-researchers in 3 waves of 8, amc first. No orders.
