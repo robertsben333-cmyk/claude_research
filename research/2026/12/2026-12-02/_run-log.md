@@ -53,3 +53,7 @@
 ## Edge hunt (panel) — panel and note
 - Logged at 2026-12-02 18:49 UTC
 - Four judges ran on their pinned agents (opus5 claude-opus-5, opus55, sonnet55, fable51), 20/20 coverage first pass. panel_score: selected TLYS 99 L, AOUT 88 L, VSXY 82 L (all four members). Next: HOV 76 S, NTSK 74 S. Searcher keys: 0 of 20 above 2.8. V2 grounded written before first print. Stage E files absent (Routine stopped): no comparison. Note published.
+
+## Edge hunt (panel) — step 6b book
+- Logged at 2026-12-02 18:52 UTC
+- 18:52 UTC (13:52 ET). LIVE (equity $3,435): TLYS 369 @ 4.1175, AOUT 59 @ 18.1156, VSXY 8 @ 95.4732, all long, all filled; gross $3,351 (97.6%). PAPER (equity $24,596): TLYS 1266 @ 4.13 (capacity-capped at 21.1%, 1.00 of ADV), AOUT 600 @ 18.14, VSXY 88 @ 95.51, all filled. Rule: panel_pct>=80 with four judges, weight pct-60, 50% cap; top-up not applied (3 strong names). Exits due 2026-12-03 (TLYS/AOUT amc -> open via E-PX; VSXY bmo -> tomorrow's step 3s). No unfilled entries. Books differ in weights only (live TLYS 44%, paper TLYS 21% by capacity).
