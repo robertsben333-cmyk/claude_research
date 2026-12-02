@@ -30,3 +30,7 @@
 ## Edge hunt (panel) — 2026-12-02 amc + 2026-12-03 bmo — STARTED
 - Logged at 2026-12-02 18:09 UTC
 - Fired 18:06 UTC (13:06 ET). Universe 34 names (11 amc 12-02, 23 bmo 12-03), 0 share classes folded by the script (BF.A/BF.B both present: hunt BF.B only, one issuer one event). 34 baselines sealed (RY/TD/CRM bars retried once, ok). CAL baseline reads suspect (last print 11-19), AOUT cadence_implausible. Plan: one edge-sweep, then up to 20 unpriced-searchers by hunt_priority, amc first, max 8 per turn.
+
+## Edge hunt (panel) — sweep and waves
+- Logged at 2026-12-02 18:16 UTC
+- Sweep 18:14 UTC: 32 confirmed of 34, DDC phantom (semi-annual FPI), BF.A folded into BF.B; session unsettled but historically known: TD, DG (bmo), BLBD (amc). CAL baseline 'suspect' is wrong per sweep (11-19 was a preannouncement; print 12-03 bmo) - amend after searchers, before scoring, as on 12-01. Hunt 20 by hunt_priority: TLYS AOUT LE BBW PHR GCO HOV BLBD AI REX SAIC CSIQ AEO NTSK VSXY CAL FIVE PVH DXLG DSGX. Shed (lowest priority): DOO BF.B MNY DG HRL SNOW DSC KR CRM CM RY TD. Wave 1 (amc, 18:17 UTC): TLYS AOUT PHR BLBD AI AEO NTSK FIVE; wave 2: DSGX + 7 bmo; wave 3: 4 bmo.
