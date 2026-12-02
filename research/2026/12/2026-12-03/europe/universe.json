@@ -1,0 +1,971 @@
+{
+  "market": "EU",
+  "markets": [
+    "uk",
+    "de",
+    "fr",
+    "se",
+    "dk",
+    "no",
+    "fi",
+    "it",
+    "es",
+    "pl"
+  ],
+  "event_date": "2026-12-03",
+  "window": "2026-12-03 close of the PREVIOUS session -> 2026-12-03 close, for a `bmo` name; 2026-12-03 close -> next close for an `amc` one. Europe reports before the open: 339 of 379 measured UK results announcements landed before 08:00 London.",
+  "fx": {
+    "USD": 1.0,
+    "source": "https://query1.finance.yahoo.com/v8/finance/chart/<pair>=X",
+    "as_of": "2026-12-02T14:37:26+00:00",
+    "GBP": 1.30217,
+    "EUR": 1.08601,
+    "SEK": 0.09682,
+    "DKK": 0.14529,
+    "NOK": 0.10164,
+    "PLN": 0.24542,
+    "GBp": 0.0130217,
+    "GBX": 0.0130217
+  },
+  "cap": 20,
+  "min_turnover_usd": 100000,
+  "calendar_source": "THREE sources since 2026-10-06, and every row says which in its own `calendar_source`: TradingView's public scanner (vendor), plus for the UK the issuer's own dated RNS notices and financial calendars (uk_rns_calendar.py), plus Yahoo's FIRM per-symbol dates in all ten markets (eu_yahoo_calendar.py). The vendor's measured UK phantom rate is 2 of 90 rows, but its RECALL was 45 of 126 UK results/trading updates over 2026-09-22 -> 10-05, and it skips Q1/Q3 statements for many continental issuers. Confirmation is eu_resolve.py's job, and whether event_occurred: false is reachable DIFFERS BY MARKET -- see per_market[*].event_occurred_false_reachable. It is false for Germany (EQS has no whole-day query) and for Spain and Poland (no archive reachable at all).",
+  "generated_utc": "2026-12-02T14:37:27+00:00",
+  "validation_only": false,
+  "per_market": {
+    "uk": {
+      "universe_size": 1064,
+      "vendor_total": 1064,
+      "off_primary_exchange_filtered": 0,
+      "scheduled_today": 7,
+      "market_closed": null,
+      "half_session": null,
+      "confirmation_source": "Investegate (RNS mirror)",
+      "short_register": "FCA aggregated net short positions",
+      "capability": {
+        "archive": "day",
+        "register": true,
+        "history": "observed",
+        "universal": true
+      },
+      "event_occurred_false_reachable": true,
+      "rns_calendar": {
+        "state": "read",
+        "rns_dated_for_target": 7,
+        "added": [
+          "PMI",
+          "DUKE"
+        ],
+        "confirmed_vendor": [
+          "FVA",
+          "FUTR",
+          "AJB",
+          "BCG"
+        ],
+        "outside_vendor_universe": [
+          "OMU"
+        ],
+        "calendar_file": "researcher_europe/analysis/uk-rns-calendar.json"
+      },
+      "yahoo_calendar": {
+        "state": "read",
+        "yahoo_dated_symbols": 204,
+        "added": [],
+        "agreed_with_vendor": [
+          "AJB",
+          "BCG",
+          "FUTR"
+        ],
+        "skipped_yahoo_estimates": []
+      }
+    },
+    "de": {
+      "universe_size": 423,
+      "vendor_total": 423,
+      "off_primary_exchange_filtered": 0,
+      "scheduled_today": 0,
+      "market_closed": null,
+      "half_session": null,
+      "confirmation_source": "EQS-News search (per issuer, paginated, back years)",
+      "short_register": "Bundesanzeiger Netto-Leerverkaufspositionen",
+      "capability": {
+        "archive": "issuer",
+        "register": true,
+        "history": "estimated",
+        "universal": true
+      },
+      "event_occurred_false_reachable": false,
+      "yahoo_calendar": {
+        "state": "read",
+        "yahoo_dated_symbols": 178,
+        "added": [],
+        "agreed_with_vendor": [],
+        "skipped_yahoo_estimates": []
+      },
+      "issuer_calendars": {
+        "state": "read",
+        "sources": {
+          "eqs_events": {
+            "state": "read",
+            "dated_for_target": 1,
+            "added": []
+          }
+        },
+        "joined": 0,
+        "dated_for_target": 1
+      }
+    },
+    "fr": {
+      "universe_size": 573,
+      "vendor_total": 573,
+      "off_primary_exchange_filtered": 0,
+      "scheduled_today": 2,
+      "market_closed": null,
+      "half_session": null,
+      "confirmation_source": "AMF regulated-information flux (info-financiere.gouv.fr)",
+      "short_register": "AMF positions courtes nettes (data.gouv.fr, per-holder history since 2012)",
+      "capability": {
+        "archive": "day",
+        "register": true,
+        "history": "estimated",
+        "universal": false
+      },
+      "event_occurred_false_reachable": false,
+      "yahoo_calendar": {
+        "state": "read",
+        "yahoo_dated_symbols": 139,
+        "added": [],
+        "agreed_with_vendor": [
+          "DBG"
+        ],
+        "skipped_yahoo_estimates": []
+      }
+    },
+    "se": {
+      "universe_size": 660,
+      "vendor_total": 759,
+      "off_primary_exchange_filtered": 99,
+      "scheduled_today": 2,
+      "market_closed": null,
+      "half_session": null,
+      "confirmation_source": "Nasdaq Nordic disclosure feed (issuer's own category; paged back ~12 days, no date query)",
+      "short_register": "Finansinspektionen aggregerade korta nettopositioner (ODS, snapshot; the date is when the level last changed)",
+      "capability": {
+        "archive": "paged",
+        "register": true,
+        "history": "estimated",
+        "universal": true
+      },
+      "event_occurred_false_reachable": true,
+      "yahoo_calendar": {
+        "state": "read",
+        "yahoo_dated_symbols": 245,
+        "added": [],
+        "agreed_with_vendor": [
+          "CLAS_B",
+          "INTEG_B"
+        ],
+        "skipped_yahoo_estimates": []
+      },
+      "issuer_calendars": {
+        "state": "read",
+        "sources": {
+          "inderes": {
+            "state": "read",
+            "dated_for_target": 3,
+            "reaches_to": "2027-01-28",
+            "added": []
+          },
+          "nasdaq_fincal": {
+            "state": "read",
+            "dated_for_target": 0,
+            "added": []
+          }
+        },
+        "joined": 2,
+        "dated_for_target": 3
+      }
+    },
+    "dk": {
+      "universe_size": 135,
+      "vendor_total": 135,
+      "off_primary_exchange_filtered": 0,
+      "scheduled_today": 0,
+      "market_closed": null,
+      "half_session": null,
+      "confirmation_source": "Nasdaq Nordic disclosure feed (issuer's own category; paged back ~12 days, no date query)",
+      "short_register": "Finanstilsynet aggregerede korte nettopositioner (HTML table, 0.1% threshold)",
+      "capability": {
+        "archive": "paged",
+        "register": true,
+        "history": "estimated",
+        "universal": true
+      },
+      "event_occurred_false_reachable": true,
+      "yahoo_calendar": {
+        "state": "read",
+        "yahoo_dated_symbols": 52,
+        "added": [],
+        "agreed_with_vendor": [],
+        "skipped_yahoo_estimates": []
+      },
+      "issuer_calendars": {
+        "state": "read",
+        "sources": {
+          "inderes": {
+            "state": "read",
+            "dated_for_target": 0,
+            "reaches_to": "2027-08-24",
+            "added": []
+          },
+          "nasdaq_fincal": {
+            "state": "read",
+            "dated_for_target": 0,
+            "added": []
+          }
+        },
+        "joined": 0,
+        "dated_for_target": 0
+      }
+    },
+    "no": {
+      "universe_size": 272,
+      "vendor_total": 272,
+      "off_primary_exchange_filtered": 0,
+      "scheduled_today": 0,
+      "market_closed": null,
+      "half_session": null,
+      "confirmation_source": "Oslo Bors NewsWeb (true day query, ticker-keyed, categorised)",
+      "short_register": "Finanstilsynet SSR register (JSON, dated events per issuer)",
+      "capability": {
+        "archive": "day",
+        "register": true,
+        "history": "estimated",
+        "universal": true
+      },
+      "event_occurred_false_reachable": true,
+      "yahoo_calendar": {
+        "state": "read",
+        "yahoo_dated_symbols": 123,
+        "added": [],
+        "agreed_with_vendor": [],
+        "skipped_yahoo_estimates": []
+      },
+      "issuer_calendars": {
+        "state": "read",
+        "sources": {
+          "euronext_oslo": {
+            "state": "read",
+            "dated_for_target": 0,
+            "added": []
+          }
+        },
+        "joined": 0,
+        "dated_for_target": 0
+      }
+    },
+    "fi": {
+      "universe_size": 184,
+      "vendor_total": 184,
+      "off_primary_exchange_filtered": 0,
+      "scheduled_today": 0,
+      "market_closed": null,
+      "half_session": null,
+      "confirmation_source": "Nasdaq Nordic disclosure feed (issuer's own category; paged back ~12 days, no date query)",
+      "short_register": "Finanssivalvonta net short positions (JSON, per holder)",
+      "capability": {
+        "archive": "paged",
+        "register": true,
+        "history": "estimated",
+        "universal": true
+      },
+      "event_occurred_false_reachable": true,
+      "yahoo_calendar": {
+        "state": "read",
+        "yahoo_dated_symbols": 82,
+        "added": [],
+        "agreed_with_vendor": [],
+        "skipped_yahoo_estimates": []
+      },
+      "issuer_calendars": {
+        "state": "read",
+        "sources": {
+          "inderes": {
+            "state": "read",
+            "dated_for_target": 0,
+            "reaches_to": "2027-04-01",
+            "added": []
+          },
+          "nasdaq_fincal": {
+            "state": "read",
+            "dated_for_target": 0,
+            "added": []
+          }
+        },
+        "joined": 0,
+        "dated_for_target": 0
+      }
+    },
+    "it": {
+      "universe_size": 371,
+      "vendor_total": 371,
+      "off_primary_exchange_filtered": 0,
+      "scheduled_today": 0,
+      "market_closed": null,
+      "half_session": null,
+      "confirmation_source": "eMarket STORAGE (Borsa Italiana OAM; WAF-intermittent, retried)",
+      "short_register": "CONSOB posizioni nette corte (PncPubbl.xlsx, per holder)",
+      "capability": {
+        "archive": "day",
+        "register": true,
+        "history": "estimated",
+        "universal": false
+      },
+      "event_occurred_false_reachable": false,
+      "yahoo_calendar": {
+        "state": "read",
+        "yahoo_dated_symbols": 71,
+        "added": [],
+        "agreed_with_vendor": [],
+        "skipped_yahoo_estimates": []
+      }
+    },
+    "es": {
+      "universe_size": 229,
+      "vendor_total": 229,
+      "off_primary_exchange_filtered": 0,
+      "scheduled_today": 0,
+      "market_closed": null,
+      "half_session": null,
+      "confirmation_source": "none reachable (CNMV OIR returns 403 from this container)",
+      "short_register": "none reachable (CNMV grid is an ASP.NET postback that returns no rows from this container)",
+      "capability": {
+        "archive": null,
+        "register": false,
+        "history": "estimated",
+        "universal": true
+      },
+      "event_occurred_false_reachable": false,
+      "yahoo_calendar": {
+        "state": "read",
+        "yahoo_dated_symbols": 45,
+        "added": [],
+        "agreed_with_vendor": [],
+        "skipped_yahoo_estimates": []
+      }
+    },
+    "pl": {
+      "universe_size": 674,
+      "vendor_total": 674,
+      "off_primary_exchange_filtered": 0,
+      "scheduled_today": 1,
+      "market_closed": null,
+      "half_session": null,
+      "confirmation_source": "none reachable (GPW and espi.pap.pl both 0 of 8 tries)",
+      "short_register": "none reachable (KNF RssOuterView returns 403)",
+      "capability": {
+        "archive": null,
+        "register": false,
+        "history": "estimated",
+        "universal": true
+      },
+      "event_occurred_false_reachable": false,
+      "yahoo_calendar": {
+        "state": "read",
+        "yahoo_dated_symbols": 37,
+        "added": [],
+        "agreed_with_vendor": [
+          "LPP"
+        ],
+        "skipped_yahoo_estimates": []
+      },
+      "issuer_calendars": {
+        "state": "read",
+        "sources": {
+          "bankier": {
+            "state": "unavailable",
+            "error": "HTTP 403 from https://www.bankier.pl/gielda/kalendarium/?eventType=10&navigation_type=week&navigation_start=1796040000",
+            "added": []
+          }
+        },
+        "joined": 0,
+        "dated_for_target": 0
+      }
+    }
+  },
+  "scheduled_today": 12,
+  "selection": {
+    "method": "all 8 eligible names (at or under the cap)",
+    "seed": "eu-2026-12-03",
+    "eligible": 8,
+    "dropped": 4,
+    "hunted": 8,
+    "by_market": {
+      "uk": 5,
+      "de": 0,
+      "fr": 1,
+      "se": 1,
+      "dk": 0,
+      "no": 0,
+      "fi": 0,
+      "it": 0,
+      "es": 0,
+      "pl": 1
+    },
+    "eligible_by_market": {
+      "uk": 5,
+      "de": 0,
+      "fr": 1,
+      "se": 1,
+      "dk": 0,
+      "no": 0,
+      "fi": 0,
+      "it": 0,
+      "es": 0,
+      "pl": 1
+    },
+    "market_concentration": {
+      "largest_market": "uk",
+      "largest_market_share": 0.625,
+      "markets_represented": 4,
+      "basis": "a day whose names are mostly one market is one market's day. The draw is deliberately not stratified; this field is how that shows up in the note and in eu_resolve.py's per_market block."
+    },
+    "basis": "Turnover floor, then a seeded random draw. The floor is $100k/day since 2026-10-01 ($200k from 2026-09-19) -- the bar every non-US stage uses and half the US one, so all ten markets are cut the same way. It is NOT a size-band cut: Phase 1 found coverage runs 5-7 analysts at $1-5m of turnover against 16-19 above $25m, and selecting on that band would bake this stage's own thesis into its universe. Turnover and `anchor_covered` ride in every baseline so the resolver can rank performance by band and by whether the name had a positioning anchor at all."
+  },
+  "eligible_symbols": [
+    "fr:DBG",
+    "pl:LPP",
+    "se:CLAS_B",
+    "uk:AJB",
+    "uk:BCG",
+    "uk:DUKE",
+    "uk:FRAS",
+    "uk:FUTR"
+  ],
+  "names": [
+    {
+      "name": "DBG",
+      "description": "Derichebourg SA",
+      "close": 8,
+      "currency": "EUR",
+      "market_cap_basic": 1246459387,
+      "average_volume_10d_calc": 130649,
+      "earnings_release_date": 1779969600,
+      "earnings_release_time": 0,
+      "earnings_release_next_date": 1796299200,
+      "earnings_release_next_time": 0,
+      "exchange": "EURONEXT",
+      "sector": "Commercial Services",
+      "country": "France",
+      "isin": "FR0000053381",
+      "tv_symbol": "EURONEXT:DBG",
+      "scheduled_date": "2026-12-03",
+      "session": "bmo",
+      "session_unresolved": true,
+      "session_basis": "vendor says unknown; defaulted to bmo because 339 of 379 measured UK results announcements landed before 08:00 -- the resolver measures BOTH windows for this row",
+      "yahoo_date": {
+        "date": "2026-12-03",
+        "is_estimate": false,
+        "start": "2026-12-03",
+        "end": "2026-12-03"
+      },
+      "calendar_source": "vendor+yahoo",
+      "_market": "fr",
+      "yahoo_symbol": "DBG.PA",
+      "tape": {
+        "spot": 8.0,
+        "currency": "EUR",
+        "run_up_20d_pct": -1.3,
+        "run_up_5d_pct": 11.34,
+        "median_turnover_native_20d": 747058,
+        "bars": 40
+      },
+      "median_turnover_usd_20d": 811312
+    },
+    {
+      "name": "LPP",
+      "description": "LPP S.A.",
+      "close": 28520,
+      "currency": "PLN",
+      "market_cap_basic": 52489914598,
+      "average_volume_10d_calc": 3849.9,
+      "earnings_release_date": 1789658580,
+      "earnings_release_time": 1,
+      "earnings_release_next_date": 1796299200,
+      "earnings_release_next_time": 0,
+      "exchange": "GPW",
+      "sector": "Retail Trade",
+      "country": "Poland",
+      "isin": "PLLPP0000011",
+      "tv_symbol": "GPW:LPP",
+      "scheduled_date": "2026-12-03",
+      "session": "bmo",
+      "session_unresolved": true,
+      "session_basis": "vendor says unknown; defaulted to bmo because 339 of 379 measured UK results announcements landed before 08:00 -- the resolver measures BOTH windows for this row",
+      "yahoo_date": {
+        "date": "2026-12-03",
+        "is_estimate": false,
+        "start": "2026-12-03",
+        "end": "2026-12-03"
+      },
+      "calendar_source": "vendor+yahoo",
+      "_market": "pl",
+      "yahoo_symbol": "LPP.WA",
+      "tape": {
+        "spot": 28500.0,
+        "currency": "PLN",
+        "run_up_20d_pct": 8.7,
+        "run_up_5d_pct": 3.49,
+        "median_turnover_native_20d": 105621000,
+        "bars": 40
+      },
+      "median_turnover_usd_20d": 25921505
+    },
+    {
+      "name": "CLAS_B",
+      "description": "Clas Ohlson AB Class B",
+      "close": 528,
+      "currency": "SEK",
+      "market_cap_basic": 33275750453,
+      "average_volume_10d_calc": 94269.3,
+      "earnings_release_date": 1788411600,
+      "earnings_release_time": -1,
+      "earnings_release_next_date": 1796277600,
+      "earnings_release_next_time": -1,
+      "exchange": "OMXSTO",
+      "sector": "Retail Trade",
+      "country": "Sweden",
+      "isin": "SE0000584948",
+      "tv_symbol": "OMXSTO:CLAS_B",
+      "scheduled_date": "2026-12-03",
+      "session": "bmo",
+      "session_unresolved": false,
+      "session_basis": "vendor flag -1",
+      "calendar_source": "vendor+inderes+yahoo",
+      "issuer_calendar": [
+        {
+          "source": "inderes",
+          "title": "Clas Ohlson 2027-Q2 INTERIM_REPORT",
+          "kind": "interim_report",
+          "source_url": "https://www.inderes.se",
+          "time_utc": "2026-12-03T08:00:00.000Z"
+        }
+      ],
+      "yahoo_date": {
+        "date": "2026-12-03",
+        "is_estimate": false,
+        "start": "2026-12-03",
+        "end": "2026-12-03"
+      },
+      "_market": "se",
+      "yahoo_symbol": "CLAS-B.ST",
+      "tape": {
+        "spot": 526.0,
+        "currency": "SEK",
+        "run_up_20d_pct": 2.94,
+        "run_up_5d_pct": 1.35,
+        "median_turnover_native_20d": 41155865,
+        "bars": 40
+      },
+      "median_turnover_usd_20d": 3984710
+    },
+    {
+      "name": "AJB",
+      "description": "AJ Bell Plc",
+      "close": 575,
+      "currency": "GBX",
+      "market_cap_basic": 2227711253,
+      "average_volume_10d_calc": 694051.6,
+      "earnings_release_date": 1779343200,
+      "earnings_release_time": -1,
+      "earnings_release_next_date": 1796281200,
+      "earnings_release_next_time": -1,
+      "exchange": "LSE",
+      "sector": "Finance",
+      "country": "United Kingdom",
+      "isin": "GB00BFZNLB60",
+      "tv_symbol": "LSE:AJB",
+      "scheduled_date": "2026-12-03",
+      "session": "bmo",
+      "session_unresolved": false,
+      "session_basis": "vendor flag -1",
+      "calendar_source": "vendor+rns+yahoo",
+      "rns_dated": {
+        "event_date": "2026-12-03",
+        "kind": "results",
+        "basis": "financial_calendar",
+        "quote": "full-year results for the year ended 30 September 2026 on 3 December 2026",
+        "source_url": "https://www.investegate.co.uk/announcement/rns/aj-bell--ajb/year-end-trading-update/9835250",
+        "source_headline": "Year-end Trading Update",
+        "source_ts_london": "2026-10-22T07:00"
+      },
+      "yahoo_date": {
+        "date": "2026-12-03",
+        "is_estimate": false,
+        "start": "2026-12-03",
+        "end": "2026-12-03"
+      },
+      "_market": "uk",
+      "yahoo_symbol": "AJB.L",
+      "tape": {
+        "spot": 573.5,
+        "currency": "GBp",
+        "run_up_20d_pct": -4.02,
+        "run_up_5d_pct": 7.1,
+        "median_turnover_native_20d": 278078321,
+        "bars": 40
+      },
+      "median_turnover_usd_20d": 3621052
+    },
+    {
+      "name": "BCG",
+      "description": "Baltic Classifieds Group Plc",
+      "close": 2.4,
+      "currency": "EUR",
+      "market_cap_basic": 794493707.98402,
+      "average_volume_10d_calc": 1084491.9,
+      "earnings_release_date": 1782993600,
+      "earnings_release_time": 0,
+      "earnings_release_next_date": 1796281200,
+      "earnings_release_next_time": -1,
+      "exchange": "LSE",
+      "sector": "Technology Services",
+      "country": "Lithuania",
+      "isin": "GB00BN44P254",
+      "tv_symbol": "LSE:BCG",
+      "scheduled_date": "2026-12-03",
+      "session": "bmo",
+      "session_unresolved": false,
+      "session_basis": "vendor flag -1",
+      "calendar_source": "vendor+rns+yahoo",
+      "rns_dated": {
+        "event_date": "2026-12-03",
+        "kind": "results",
+        "basis": "notice",
+        "quote": "Interim Financial Results for the six months ending 31 October 2026 on the morning of Thursday 3 December 2026",
+        "source_url": "https://www.investegate.co.uk/announcement/rns/baltic-classifieds-group--bcg/notice-of-half-year-results/9850034",
+        "source_headline": "Notice of Half Year Results",
+        "source_ts_london": "2026-10-30T07:47"
+      },
+      "yahoo_date": {
+        "date": "2026-12-03",
+        "is_estimate": false,
+        "start": "2026-12-03",
+        "end": "2026-12-03"
+      },
+      "_market": "uk",
+      "yahoo_symbol": "BCG.L",
+      "tape": {
+        "spot": 2.4,
+        "currency": "EUR",
+        "run_up_20d_pct": -0.66,
+        "run_up_5d_pct": 0.42,
+        "median_turnover_native_20d": 1511973,
+        "bars": 40
+      },
+      "median_turnover_usd_20d": 1642017
+    },
+    {
+      "name": "DUKE",
+      "description": "Duke Capital Limited",
+      "close": 21.2,
+      "currency": "GBX",
+      "market_cap_basic": 104734027,
+      "average_volume_10d_calc": 1374387,
+      "earnings_release_date": 1781784000,
+      "earnings_release_time": 0,
+      "earnings_release_next_date": 1796385600,
+      "earnings_release_next_time": 0,
+      "exchange": "LSE",
+      "sector": "Finance",
+      "country": "United Kingdom",
+      "isin": "GG00BYZSSY63",
+      "tv_symbol": "LSE:DUKE",
+      "scheduled_date": "2026-12-03",
+      "session": "bmo",
+      "session_unresolved": true,
+      "session_basis": "RNS-dated, time not stated; defaulted to bmo because 339 of 379 measured UK results announcements landed before 08:00 -- the resolver measures BOTH windows for this row",
+      "calendar_source": "rns",
+      "rns_dated": {
+        "event_date": "2026-12-03",
+        "kind": "results",
+        "basis": "notice",
+        "quote": "interim results for the six months ended 30 September 2026 (\"H1 FY27\") on Thursday 3 December 2026",
+        "source_url": "https://www.investegate.co.uk/announcement/rns/duke-royalty-limited--duke/notice-of-new-website-and-results-presentation/9901134",
+        "source_headline": "Notice of new website and results presentation",
+        "source_ts_london": "2026-12-01T07:00"
+      },
+      "event_kind": "results",
+      "_market": "uk",
+      "yahoo_symbol": "DUKE.L",
+      "tape": {
+        "spot": 21.15,
+        "currency": "GBp",
+        "run_up_20d_pct": 4.44,
+        "run_up_5d_pct": 14.32,
+        "median_turnover_native_20d": 21341713,
+        "bars": 40
+      },
+      "median_turnover_usd_20d": 277905
+    },
+    {
+      "name": "FRAS",
+      "description": "Frasers Group PLC",
+      "close": 911,
+      "currency": "GBX",
+      "market_cap_basic": 3794219084,
+      "average_volume_10d_calc": 448030.4,
+      "earnings_release_date": 1784203200,
+      "earnings_release_time": 0,
+      "earnings_release_next_date": 1796299200,
+      "earnings_release_next_time": 0,
+      "exchange": "LSE",
+      "sector": "Retail Trade",
+      "country": "United Kingdom",
+      "isin": "GB00B1QH8P22",
+      "tv_symbol": "LSE:FRAS",
+      "scheduled_date": "2026-12-03",
+      "session": "bmo",
+      "session_unresolved": true,
+      "session_basis": "vendor says unknown; defaulted to bmo because 339 of 379 measured UK results announcements landed before 08:00 -- the resolver measures BOTH windows for this row",
+      "calendar_source": "vendor",
+      "rns_redated_to": "2026-12-31",
+      "yahoo_date": {
+        "date": "2026-12-10",
+        "is_estimate": false,
+        "start": "2026-12-10",
+        "end": "2026-12-10"
+      },
+      "_market": "uk",
+      "yahoo_symbol": "FRAS.L",
+      "tape": {
+        "spot": 911.0,
+        "currency": "GBp",
+        "run_up_20d_pct": 0.11,
+        "run_up_5d_pct": -1.62,
+        "median_turnover_native_20d": 345018402,
+        "bars": 40
+      },
+      "median_turnover_usd_20d": 4492726
+    },
+    {
+      "name": "FUTR",
+      "description": "Future plc",
+      "close": 275,
+      "currency": "GBX",
+      "market_cap_basic": 220586475,
+      "average_volume_10d_calc": 372946.1,
+      "earnings_release_date": 1778742480,
+      "earnings_release_time": -1,
+      "earnings_release_next_date": 1796299200,
+      "earnings_release_next_time": 0,
+      "exchange": "LSE",
+      "sector": "Consumer Services",
+      "country": "United Kingdom",
+      "isin": "GB00BYZN9041",
+      "tv_symbol": "LSE:FUTR",
+      "scheduled_date": "2026-12-03",
+      "session": "bmo",
+      "session_unresolved": true,
+      "session_basis": "vendor says unknown; defaulted to bmo because 339 of 379 measured UK results announcements landed before 08:00 -- the resolver measures BOTH windows for this row",
+      "calendar_source": "vendor+rns+yahoo",
+      "rns_dated": {
+        "event_date": "2026-12-03",
+        "kind": "results",
+        "basis": "financial_calendar",
+        "quote": "full-year results on 3 December 2026",
+        "source_url": "https://www.investegate.co.uk/announcement/rns/future--futr/pre-close-trading-update/9797613",
+        "source_headline": "Pre-close trading update",
+        "source_ts_london": "2026-09-30T07:00"
+      },
+      "yahoo_date": {
+        "date": "2026-12-03",
+        "is_estimate": false,
+        "start": "2026-12-03",
+        "end": "2026-12-03"
+      },
+      "_market": "uk",
+      "yahoo_symbol": "FUTR.L",
+      "tape": {
+        "spot": 275.0,
+        "currency": "GBp",
+        "run_up_20d_pct": -9.06,
+        "run_up_5d_pct": 4.48,
+        "median_turnover_native_20d": 91029771,
+        "bars": 40
+      },
+      "median_turnover_usd_20d": 1185362
+    }
+  ],
+  "dropped": [
+    {
+      "name": "FVA",
+      "description": "Fevara PLC",
+      "close": 142.5,
+      "currency": "GBX",
+      "market_cap_basic": 74067736,
+      "average_volume_10d_calc": 20493.3,
+      "earnings_release_date": 1776841380,
+      "earnings_release_time": -1,
+      "earnings_release_next_date": 1796281200,
+      "earnings_release_next_time": -1,
+      "exchange": "LSE",
+      "sector": "Consumer Non-Durables",
+      "country": "United Kingdom",
+      "isin": "GB00BRK01058",
+      "tv_symbol": "LSE:FVA",
+      "scheduled_date": "2026-12-03",
+      "session": "bmo",
+      "session_unresolved": false,
+      "session_basis": "vendor flag -1",
+      "calendar_source": "vendor+rns",
+      "rns_dated": {
+        "event_date": "2026-12-03",
+        "kind": "results",
+        "basis": "notice",
+        "quote": "annual results for the year ended 31 August 2026 on Thursday 3 December 2026",
+        "source_url": "https://www.investegate.co.uk/announcement/rns/fevara-plc--fva/notice-of-annual-results/9875772",
+        "source_headline": "Notice of Annual Results",
+        "source_ts_london": "2026-11-16T07:00"
+      },
+      "_market": "uk",
+      "yahoo_symbol": "FVA.L",
+      "tape": {
+        "spot": 139.6156,
+        "currency": "GBp",
+        "run_up_20d_pct": -8.15,
+        "run_up_5d_pct": -3.04,
+        "median_turnover_native_20d": 3678675,
+        "bars": 40
+      },
+      "median_turnover_usd_20d": 47902,
+      "drop_reason": "below the turnover floor: $47,903 < $100,000 a day"
+    },
+    {
+      "name": "PMI",
+      "description": "Premier Miton Group Plc",
+      "close": 28.503,
+      "currency": "GBX",
+      "market_cap_basic": 44766793,
+      "average_volume_10d_calc": 161087.9,
+      "earnings_release_date": 1780552800,
+      "earnings_release_time": -1,
+      "earnings_release_next_date": 1796731200,
+      "earnings_release_next_time": 0,
+      "exchange": "LSE",
+      "sector": "Finance",
+      "country": "United Kingdom",
+      "isin": "GB00BZB2KR63",
+      "tv_symbol": "LSE:PMI",
+      "scheduled_date": "2026-12-03",
+      "session": "bmo",
+      "session_unresolved": true,
+      "session_basis": "RNS-dated, time not stated; defaulted to bmo because 339 of 379 measured UK results announcements landed before 08:00 -- the resolver measures BOTH windows for this row",
+      "calendar_source": "rns",
+      "rns_dated": {
+        "event_date": "2026-12-03",
+        "kind": "results",
+        "basis": "notice",
+        "quote": "results for the financial year ending 30 September 2026 on 3 December 2026",
+        "source_url": "https://www.investegate.co.uk/announcement/rns/premier-miton-group--pmi/q4-aum-update-and-notice-of-results/9823586",
+        "source_headline": "Q4 AuM update and Notice of results",
+        "source_ts_london": "2026-10-15T07:00"
+      },
+      "event_kind": "results",
+      "_market": "uk",
+      "yahoo_symbol": "PMI.L",
+      "tape": {
+        "spot": 28.503,
+        "currency": "GBp",
+        "run_up_20d_pct": -2.55,
+        "run_up_5d_pct": -0.86,
+        "median_turnover_native_20d": 6587746,
+        "bars": 40
+      },
+      "median_turnover_usd_20d": 85783,
+      "drop_reason": "below the turnover floor: $85,784 < $100,000 a day"
+    },
+    {
+      "name": "SBT",
+      "description": "Oeneo SA",
+      "close": 8.5,
+      "currency": "EUR",
+      "market_cap_basic": 540305443,
+      "average_volume_10d_calc": 1956.3,
+      "earnings_release_date": 1781179200,
+      "earnings_release_time": 0,
+      "earnings_release_next_date": 1796299200,
+      "earnings_release_next_time": 0,
+      "exchange": "EURONEXT",
+      "sector": "Process Industries",
+      "country": "France",
+      "isin": "FR0000052680",
+      "tv_symbol": "EURONEXT:SBT",
+      "scheduled_date": "2026-12-03",
+      "session": "bmo",
+      "session_unresolved": true,
+      "session_basis": "vendor says unknown; defaulted to bmo because 339 of 379 measured UK results announcements landed before 08:00 -- the resolver measures BOTH windows for this row",
+      "calendar_source": "vendor",
+      "_market": "fr",
+      "yahoo_symbol": "SBT.PA",
+      "tape": {
+        "spot": 8.5,
+        "currency": "EUR",
+        "run_up_20d_pct": -2.52,
+        "run_up_5d_pct": -1.16,
+        "median_turnover_native_20d": 6143,
+        "bars": 40
+      },
+      "median_turnover_usd_20d": 6671,
+      "drop_reason": "below the turnover floor: $6,671 < $100,000 a day"
+    },
+    {
+      "name": "INTEG_B",
+      "description": "Integrum AB Class B",
+      "close": 8.58,
+      "currency": "SEK",
+      "market_cap_basic": 252865113,
+      "average_volume_10d_calc": 34387.8,
+      "earnings_release_date": 1788436800,
+      "earnings_release_time": 0,
+      "earnings_release_next_date": 1796299200,
+      "earnings_release_next_time": 0,
+      "exchange": "OMXSTO",
+      "sector": "Health Technology",
+      "country": "Sweden",
+      "isin": "SE0009807266",
+      "tv_symbol": "OMXSTO:INTEG_B",
+      "scheduled_date": "2026-12-03",
+      "session": "bmo",
+      "session_unresolved": true,
+      "session_basis": "vendor says unknown; defaulted to bmo because 339 of 379 measured UK results announcements landed before 08:00 -- the resolver measures BOTH windows for this row",
+      "calendar_source": "vendor+inderes+yahoo",
+      "issuer_calendar": [
+        {
+          "source": "inderes",
+          "title": "Integrum 2026-Q2 INTERIM_REPORT",
+          "kind": "interim_report",
+          "source_url": "https://www.inderes.se"
+        }
+      ],
+      "yahoo_date": {
+        "date": "2026-12-03",
+        "is_estimate": false,
+        "start": "2026-12-03",
+        "end": "2026-12-03"
+      },
+      "_market": "se",
+      "yahoo_symbol": "INTEG-B.ST",
+      "tape": {
+        "spot": 8.9,
+        "currency": "SEK",
+        "run_up_20d_pct": 7.23,
+        "run_up_5d_pct": 10.7,
+        "median_turnover_native_20d": 263411,
+        "bars": 40
+      },
+      "median_turnover_usd_20d": 25503,
+      "drop_reason": "below the turnover floor: $25,503 < $100,000 a day"
+    }
+  ]
+}

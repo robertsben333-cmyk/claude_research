@@ -1,0 +1,10 @@
+# Run log — 2026-12-03
+
+## Stage EU — Europe researcher — STARTED
+- Logged at 2026-12-02 14:39 UTC
+- Fired 14:36 UTC 2026-12-02 (Wed); sealing for event date 2026-12-03 (Thu). RUN=research/2026/12/2026-12-03/europe.
+- 12 scheduled, 8 eligible, 8 hunted (all eligible, under cap 20, no draw): uk 5, fr 1, se 1, pl 1. market_concentration: uk 0.625, 4 markets. Calendar: UK RNS read (added PMI, DUKE); Yahoo read on all ten; DE EQS read; Inderes/Nasdaq fincal read; bankier (PL) HTTP 403.
+
+## Stage EU — IBKR
+- Logged at 2026-12-02 14:39 UTC
+- mode: auth tws, hand-over only; IBKR_ENVIRONMENT None in this session (expected: no gateway here). No broker call.
