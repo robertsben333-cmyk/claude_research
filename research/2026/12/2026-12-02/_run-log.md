@@ -37,3 +37,7 @@
 ## Edge hunt (panel v3b) — 2026-12-02 amc + 2026-12-03 bmo — STARTED
 - Logged at 2026-12-02 18:16 UTC
 - fired 18:12 UTC (13:12 ET); universe 34 names (11 amc, 23 bmo), baselines sealed in edge-panel-v3b/; plan: one edge-sweep, up to 20 unpriced-searcher-v3b (max 6 per turn), four panel-judge-v3b judges, no orders
+
+## Edge hunt (panel v3b) — sweep and waves
+- Logged at 2026-12-02 18:31 UTC
+- Sweep 18:29 UTC: 32 confirmed of 34; DDC phantom (semi-annual FPI); BF.A folded into BF.B; session unsettled (company hour not read) on AEO BLBD AI REX GCO TLYS DSC MNY. CAL baseline 'suspect' is wrong per sweep (11-19 was a pre-announcement): amend after searchers, before scoring. Hunt 20 by hunt_priority: CSIQ BBW AI LE BLBD HOV PHR TLYS AEO PVH GCO NTSK AOUT VSXY REX CAL FIVE BF.B SAIC DXLG. Shed (lowest priority): DG DSGX SNOW HRL DOO KR CRM DSC MNY TD CM RY. Wave 1 (amc, 18:32 UTC, 6 per turn): AI BLBD PHR TLYS AEO NTSK; wave 2: AOUT FIVE + 4 bmo; then bmo.
