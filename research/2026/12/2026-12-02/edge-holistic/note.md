@@ -44,3 +44,24 @@ Window: entry at today's close; amc out at the next open, bmo out at 13:00 ET on
 | CSIQ | control | ok | 47.0 | none | 53.0 |
 
 This is a forecasting exercise over public information, not investment advice.
+
+## Comparison with stage E-P (read after the recommendations were published)
+
+| ticker | H evolving p_up / action | H control p_up / action | E-P panel_pct_signed | E-P selected |
+| --- | --- | --- | --- | --- |
+| TLYS | 68 / long | 65 / long | +99.0 | True |
+| AOUT | 57 / none | 59 / none | +87.6 | True |
+| LE | 42 / none | 46 / none | -48.5 | False |
+| BBW | 58 / none | 56 / none | +7.0 | False |
+| PHR | 43 / none | 48 / none | -64.1 | False |
+| GCO | 59 / none | 48 / none | +7.6 | False |
+| HOV | 50 / none | 45 / none | -75.5 | False |
+| BLBD | 50 / none | 51 / none | +15.6 | False |
+| AI | 50 / none | 54 / none | +19.6 | False |
+| REX | 50 / none | 52 / none | +41.0 | False |
+| SAIC | 43 / none | 50 / none | -35.9 | False |
+| CSIQ | 44 / none | 47 / none | -54.0 | False |
+
+Names where H (evolving) and E-P disagree in sign:
+
+- none
