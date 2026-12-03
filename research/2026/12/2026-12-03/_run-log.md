@@ -76,3 +76,7 @@
 ## Edge hunt (panel v3b) — panel STARTED
 - Logged at 2026-12-03 18:49 UTC
 - 20 of 20 searchers returned search_complete true, all 20 with expectations, next_guide and evidence_type on every finding (no fallback, no v3b-fields-missing). Scored: 20 rankable, 3 above 2.8 (SWBI +2.90, JFIN -2.80, CMCM -3.10). Grounded V2 run. 20 packs, four v3b judges.
+
+## Edge hunt (panel v3b) — published
+- Logged at 2026-12-03 18:59 UTC
+- Panel: four judges ran on pinned models, 20 of 20 ids each, no fallback. Own-history scoring selects 6: ZUMZ S 97, CMCM S 92, S S 88, SWBI L 86, JFIN S 82, LX S 80 (E-P scale: the same six except LX at 79). Vs stage E-P (selected CHPT S SWBI TTAN ZUMZ): overlap 3 of 8 (S, SWBI, ZUMZ), Spearman rho +0.893 on panel_pct_signed over 18 common names. No orders, no alpaca_trade.py, no shadow ledger; V2 grounded written before the first print. panel-history-v3b.json appended (80 sizes).
