@@ -17,3 +17,7 @@
 ## Stage EU — panel STARTED
 - Logged at 2026-12-03 14:50 UTC
 - 2/2 hunted. DUKE phantom for 12-04 (interims 07:00 12-03, -29% that day; not ranked). SERE ranked, impact_sum +0.00, 0 above floor 2.8. 1 pack, four judges.
+
+## Stage EU — published
+- Logged at 2026-12-03 14:53 UTC
+- Note written. 1 ranked (SERE +0.00), 0 above floor 2.8, DUKE phantom (interims 12-03 07:00). Panel (4 of 4 members, no fallback) selects nothing; SERE panel_pct 5 short.
