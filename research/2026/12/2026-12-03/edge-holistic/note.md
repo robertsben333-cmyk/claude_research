@@ -40,3 +40,24 @@ Window: entry at today's close; amc out at the next open, bmo out at 13:00 ET on
 | COO | control | ok | 47.0 | none | 53.0 |
 
 This is a forecasting exercise over public information, not investment advice.
+
+## Comparison with stage E-P (read after the recommendations were published)
+
+| ticker | H evolving p_up / action | H control p_up / action | E-P panel_pct_signed | E-P selected |
+| --- | --- | --- | --- | --- |
+| WLTH | 59 / none | 54 / none | 36.1 | False |
+| CHPT | 60 / none | 55 / none | 88.1 | True |
+| AGX | 50 / none | 53 / none | -48.6 | False |
+| CURV | 55 / none | 46 / none | -77.4 | False |
+| PD | 57 / none | 56 / none | 51.0 | False |
+| ZUMZ | 37 / none | 45 / none | -94.2 | True |
+| PATH | 38 / none | 55 / none | -4.5 | False |
+| SWBI | 65 / long | 61 / none | 95.0 | True |
+| TTAN | 63 / none | 60 / none | 86.2 | True |
+| S | 37 / none | 44 / none | -85.4 | True |
+| IDT | 43 / none | 51 / none | -23.8 | False |
+| COO | 44 / none | 47 / none | -70.0 | False |
+
+Names where stage H (evolving) and E-P disagree in sign:
+
+- CURV: H evolving p_up 55 against E-P -77.4.
