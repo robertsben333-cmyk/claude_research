@@ -25,3 +25,7 @@
 ## Stage EU — published
 - Logged at 2026-12-02 14:54 UTC
 - Note written. 7 ranked, 0 above floor 2.8, FRAS phantom (interims 10 Dec). Panel selects LPP, CLAS_B, DUKE (4 of 4). Pushed to main with EARNINGS_DATA_BRANCH=main.
+
+## Stage E-P amc exit — 2026-12-03
+- Logged at 2026-12-03 14:08 UTC
+- 14:07 UTC (09:07 ET). Guards: live and paper both exit 0 (amc_open, matched on placement, amc -> open as market DAY). Verify --fix: live 14 exit legs all ok, paper 16 all ok; no UNFILLED, no rescue. Close --today-only (run 2026-12-02 edge-panel): LIVE TLYS amc day SENT 984a9c6d-21c9-406c-86fa-01442007e322, AOUT amc day SENT 67e451f1-f3cf-4365-b509-7eb22bc81396; PAPER TLYS amc day SENT df890609-53c5-4eff-9568-2eeb448c4ce0, AOUT amc day SENT e15bf526-95ff-4530-b1e7-a587bc3dc7e3. VSXY bmo not sent on both accounts (market placement, market closed: left for stage E-P's own run).
