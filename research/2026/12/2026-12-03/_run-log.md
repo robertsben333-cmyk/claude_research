@@ -41,3 +41,7 @@
 ## Edge hunt (panel v3b) — 2026-12-03 amc + 2026-12-04 bmo — STARTED
 - Logged at 2026-12-03 18:13 UTC
 - Fired 18:11 UTC (13:11 ET). Universe 22 rows (19 amc 12-03, 3 bmo 12-04); baselines sealed for all 22 in edge-panel-v3b/baselines before any agent (VEEV, ULTA, KNOP bars retried once after HTTPError). Plan: one edge-sweep, up to 20 unpriced-searcher-v3b (amc first, <=6 per turn), four v3b judges, two panel_score calls, note. No orders. SEC_USER_AGENT not set.
+
+## Edge hunt (panel v3b) — sweep and wave plan
+- Logged at 2026-12-03 18:20 UTC
+- Sweep: 22 of 22 confirmed, 0 phantom, sessions all company-sourced. Baselines GWRE and VEEV amended suspect -> unknown before any searcher (company releases; EDGAR missed GWRE's Sep print, VEEV's 11-05 item 2.02 was the investor day); no other hunted name reads suspect. Hunting 20 of 22 by hunt_priority; shed VEEV (36) and ULTA (34), both rankable:false 'shed at 20-name cap'. Waves of <=6 per turn, amc first: TPCS SWBI AGX CHPT WLTH ZUMZ | CURV IDT TTAN LX PATH PD | S COO GWRE IOT DOCU KNOP | JFIN CMCM. KNOP, LX, JFIN told history untrustworthy.
