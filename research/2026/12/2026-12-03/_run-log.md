@@ -29,3 +29,7 @@
 ## Stage E-P amc exit — 2026-12-03
 - Logged at 2026-12-03 14:08 UTC
 - 14:07 UTC (09:07 ET). Guards: live and paper both exit 0 (amc_open, matched on placement, amc -> open as market DAY). Verify --fix: live 14 exit legs all ok, paper 16 all ok; no UNFILLED, no rescue. Close --today-only (run 2026-12-02 edge-panel): LIVE TLYS amc day SENT 984a9c6d-21c9-406c-86fa-01442007e322, AOUT amc day SENT 67e451f1-f3cf-4365-b509-7eb22bc81396; PAPER TLYS amc day SENT df890609-53c5-4eff-9568-2eeb448c4ce0, AOUT amc day SENT e15bf526-95ff-4530-b1e7-a587bc3dc7e3. VSXY bmo not sent on both accounts (market placement, market closed: left for stage E-P's own run).
+
+## Edge hunt (panel) — 2026-12-03 amc + 2026-12-04 bmo — STARTED
+- Logged at 2026-12-03 18:08 UTC
+- Fired 18:07 UTC (13:07 ET). Universe 22 rows (19 amc 12-03, 3 bmo 12-04); baselines sealed for all 22 in edge-panel/baselines before any agent. Plan: one edge-sweep, up to 20 unpriced-searchers (amc first, <=8 per turn), step 3s flatten live then paper, four-judge panel, note, step 6b buy live then paper. SEC_USER_AGENT not set in this environment: www.sec.gov history reads may be empty (hist_n=0 on KNOP/CMCM/JFIN/LX).
