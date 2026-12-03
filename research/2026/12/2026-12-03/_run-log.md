@@ -49,3 +49,11 @@
 ## Edge hunt (panel) — baseline amendments
 - Logged at 2026-12-03 18:24 UTC
 - GWRE and VEEV sealed as event_plausibility 'suspect' (matcher defects: GWRE's history misses the 2026-09-03 print, VEEV's counts a 2026-11-05 item-2.02 8-K as a print). Both company-confirmed for 2026-12-03 amc. Amended suspect -> unknown with edge_baseline_amend.py at 18:25 UTC, after GWRE's searcher had returned and while VEEV's was running (late relative to the skill's 'before any hunter' rule; event-existence flag only, no priced-in field touched). No downgrades: no other name rests on the same defect.
+
+## Edge hunt (panel) — step 3s sell
+- Logged at 2026-12-03 18:29 UTC
+- 18:29 UTC: all 20 searchers returned; hunt_status check: 0 unfinished of 20, none retried. LIVE flatten: 1 position held, VSXY 8 sh at -24.92% unrealised, closed (account flat). PAPER flatten: 1 position held, VSXY 88 sh at -24.95%, closed (account flat). VSXY was still held at 13:29 ET on both accounts, i.e. not sold by an amc-open exit this morning (see below whether it was an amc leg).
+
+## Edge hunt (panel) — panel STARTED
+- Logged at 2026-12-03 18:29 UTC
+- 20 packs (one file), four judges: opus5, opus55, sonnet55, fable51. edge_score: 20 of 22 rankable (CMCM, LX shed), 1 clears the 2.8 floor (SWBI +2.80). V2 grounded written before the first print.
