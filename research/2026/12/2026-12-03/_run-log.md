@@ -57,3 +57,6 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-03 18:29 UTC
 - 20 packs (one file), four judges: opus5, opus55, sonnet55, fable51. edge_score: 20 of 22 rankable (CMCM, LX shed), 1 clears the 2.8 floor (SWBI +2.80). V2 grounded written before the first print.
+## Edge hunt (panel v3b) — wave 1
+- Logged at 2026-12-03 18:27 UTC
+- 6 launched 18:25 UTC (TPCS SWBI AGX CHPT WLTH ZUMZ); SWBI, WLTH back complete with v3b fields; CURV, IDT launched as replacements.
