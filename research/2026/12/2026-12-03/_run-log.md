@@ -68,3 +68,7 @@
 ## Edge hunt (panel) — panel and note
 - Logged at 2026-12-03 18:39 UTC
 - 18:38 UTC: four judges ran on their pinned models (opus5 claude-opus-5, opus55, sonnet55, fable51), 20/20 ids each, no retry, no fallback. panel_score: 5 selected (SWBI L 95, ZUMZ S 94, CHPT L 88, TTAN L 86, S S 85); 80 sizes appended to panel-history. Stage E has no edge-scores.json today (Routine stopped): no rho. Note written; step 6b next.
+
+## Edge hunt (panel) — step 6b buy
+- Logged at 2026-12-03 18:41 UTC
+- 18:41 UTC (13:41 ET). LIVE: 5 sent, 5 filled — SWBI L 41 @16.2435, ZUMZ S 50 @13.0411, CHPT L 64 @8.4465, TTAN L 6 @75.4864, S S 18 @26.665; gross $2,791 (96.5% of equity). PAPER: 5 sent, 5 filled — SWBI L 315 @16.25, ZUMZ S 382 @13.04, CHPT L 485 @8.45, TTAN L 50 @75.64, S S 139 @26.68 on $21,754 equity. Same names on both books; no unfilled entry; top-up not applied (5 strong names). Execution cost vs mid: ZUMZ ~1.47% both accounts (13.7% quoted spread), TTAN 7.95% on live is a 6-share fill against a wide quote. edge_context run (search half partly failed). All exits due 2026-12-04 (all amc except none bmo).
