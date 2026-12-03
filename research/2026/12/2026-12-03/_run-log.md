@@ -80,3 +80,7 @@
 ## Edge hunt (panel v3b) — published
 - Logged at 2026-12-03 18:59 UTC
 - Panel: four judges ran on pinned models, 20 of 20 ids each, no fallback. Own-history scoring selects 6: ZUMZ S 97, CMCM S 92, S S 88, SWBI L 86, JFIN S 82, LX S 80 (E-P scale: the same six except LX at 79). Vs stage E-P (selected CHPT S SWBI TTAN ZUMZ): overlap 3 of 8 (S, SWBI, ZUMZ), Spearman rho +0.893 on panel_pct_signed over 18 common names. No orders, no alpaca_trade.py, no shadow ledger; V2 grounded written before the first print. panel-history-v3b.json appended (80 sizes).
+
+## Holistic research — 2026-12-03 — STARTED
+- Logged at 2026-12-03 19:16 UTC
+- Fired 19:16 UTC (14:16 ET). Plan: pick up to 12 names from E-P's sweep, evolving (hp.v4) + control (hp.v1) arm per name, waves of <=8 launches, collect before 15:45 ET, then resolve/evaluate (gate 25/30 names, 3/3 days at status). No orders.
