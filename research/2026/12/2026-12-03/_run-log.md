@@ -72,3 +72,7 @@
 ## Edge hunt (panel) — step 6b buy
 - Logged at 2026-12-03 18:41 UTC
 - 18:41 UTC (13:41 ET). LIVE: 5 sent, 5 filled — SWBI L 41 @16.2435, ZUMZ S 50 @13.0411, CHPT L 64 @8.4465, TTAN L 6 @75.4864, S S 18 @26.665; gross $2,791 (96.5% of equity). PAPER: 5 sent, 5 filled — SWBI L 315 @16.25, ZUMZ S 382 @13.04, CHPT L 485 @8.45, TTAN L 50 @75.64, S S 139 @26.68 on $21,754 equity. Same names on both books; no unfilled entry; top-up not applied (5 strong names). Execution cost vs mid: ZUMZ ~1.47% both accounts (13.7% quoted spread), TTAN 7.95% on live is a 6-share fill against a wide quote. edge_context run (search half partly failed). All exits due 2026-12-04 (all amc except none bmo).
+
+## Edge hunt (panel v3b) — panel STARTED
+- Logged at 2026-12-03 18:49 UTC
+- 20 of 20 searchers returned search_complete true, all 20 with expectations, next_guide and evidence_type on every finding (no fallback, no v3b-fields-missing). Scored: 20 rankable, 3 above 2.8 (SWBI +2.90, JFIN -2.80, CMCM -3.10). Grounded V2 run. 20 packs, four v3b judges.
