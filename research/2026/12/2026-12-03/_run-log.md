@@ -84,3 +84,7 @@
 ## Holistic research — 2026-12-03 — STARTED
 - Logged at 2026-12-03 19:16 UTC
 - Fired 19:16 UTC (14:16 ET). Plan: pick up to 12 names from E-P's sweep, evolving (hp.v4) + control (hp.v1) arm per name, waves of <=8 launches, collect before 15:45 ET, then resolve/evaluate (gate 25/30 names, 3/3 days at status). No orders.
+
+## Holistic research — wave 1
+- Logged at 2026-12-03 19:17 UTC
+- 19:20 UTC: 12 names picked (WLTH CHPT AGX CURV PD ZUMZ PATH SWBI TTAN S IDT COO, all amc 12-03; 10 shed at cap), every name on both arms (hp.v4 evolving, hp.v1 control). Wave 1 launched: WLTH CHPT AGX CURV x2 arms, holistic-researcher definition (no fallback).
