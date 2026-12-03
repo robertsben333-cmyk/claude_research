@@ -13,3 +13,7 @@
 - Logged at 2026-12-03 14:46 UTC
 - Universe: 3 scheduled (uk), 2 eligible above $100k, 2 hunted: DUKE (vendor, session_unresolved, rns_redated_to 2026-12-03 -- likely already reported), SERE (vendor+rns notice, FY results 4 Dec, bmo). ROAD dropped below floor ($62k). Yahoo calendar unavailable in all ten markets; bankier (pl) 403. Market concentration: uk 100%.
 - Baselines sealed (FCA register covered, as_of 2026-12-02; both history observed_rns). Provenance stamped. 2 unpriced-hunter-uk dispatched in one wave.
+
+## Stage EU — panel STARTED
+- Logged at 2026-12-03 14:50 UTC
+- 2/2 hunted. DUKE phantom for 12-04 (interims 07:00 12-03, -29% that day; not ranked). SERE ranked, impact_sum +0.00, 0 above floor 2.8. 1 pack, four judges.
