@@ -49,3 +49,6 @@
 ## Edge hunt (panel) — baseline amendments
 - Logged at 2026-12-03 18:24 UTC
 - GWRE and VEEV sealed as event_plausibility 'suspect' (matcher defects: GWRE's history misses the 2026-09-03 print, VEEV's counts a 2026-11-05 item-2.02 8-K as a print). Both company-confirmed for 2026-12-03 amc. Amended suspect -> unknown with edge_baseline_amend.py at 18:25 UTC, after GWRE's searcher had returned and while VEEV's was running (late relative to the skill's 'before any hunter' rule; event-existence flag only, no priced-in field touched). No downgrades: no other name rests on the same defect.
+## Edge hunt (panel v3b) — wave 1
+- Logged at 2026-12-03 18:27 UTC
+- 6 launched 18:25 UTC (TPCS SWBI AGX CHPT WLTH ZUMZ); SWBI, WLTH back complete with v3b fields; CURV, IDT launched as replacements.
