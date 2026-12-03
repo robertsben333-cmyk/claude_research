@@ -37,3 +37,7 @@
 ## Edge hunt (panel) — sweep and wave plan
 - Logged at 2026-12-03 18:11 UTC
 - Sweep: 22 of 22 confirmed by company sources, 0 phantom, 0 session unsettled. Hunting 20 (cap edge_panel.hunted_names). Shed CMCM (priority 40) and LX (45): lowest priority with no option chain; VEEV (42) kept deliberately for its live chain (deviation from strict priority order). Wave 1 (18:13 UTC): WLTH CHPT AGX CURV PD ZUMZ PATH SWBI; later waves TTAN S IDT COO TPCS GWRE DOCU IOT ULTA VEEV (amc) then KNOP JFIN (bmo).
+
+## Edge hunt (panel v3b) — 2026-12-03 amc + 2026-12-04 bmo — STARTED
+- Logged at 2026-12-03 18:13 UTC
+- Fired 18:11 UTC (13:11 ET). Universe 22 rows (19 amc 12-03, 3 bmo 12-04); baselines sealed for all 22 in edge-panel-v3b/baselines before any agent (VEEV, ULTA, KNOP bars retried once after HTTPError). Plan: one edge-sweep, up to 20 unpriced-searcher-v3b (amc first, <=6 per turn), four v3b judges, two panel_score calls, note. No orders. SEC_USER_AGENT not set.
