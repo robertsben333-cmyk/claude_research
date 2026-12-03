@@ -60,3 +60,11 @@
 ## Edge hunt (panel v3b) — wave 1
 - Logged at 2026-12-03 18:27 UTC
 - 6 launched 18:25 UTC (TPCS SWBI AGX CHPT WLTH ZUMZ); SWBI, WLTH back complete with v3b fields; CURV, IDT launched as replacements.
+
+## Edge hunt (panel) — step 3s correction
+- Logged at 2026-12-03 18:31 UTC
+- VSXY was 2026-12-02's bmo leg (print 2026-12-03 before the open, entered at panel_pct 81.5, long). Its exit is this run's flatten by design, so it was not a missed amc exit; no amc leg was still held.
+
+## Edge hunt (panel) — panel and note
+- Logged at 2026-12-03 18:39 UTC
+- 18:38 UTC: four judges ran on their pinned models (opus5 claude-opus-5, opus55, sonnet55, fable51), 20/20 ids each, no retry, no fallback. panel_score: 5 selected (SWBI L 95, ZUMZ S 94, CHPT L 88, TTAN L 86, S S 85); 80 sizes appended to panel-history. Stage E has no edge-scores.json today (Routine stopped): no rho. Note written; step 6b next.
