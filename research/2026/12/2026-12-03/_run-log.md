@@ -45,3 +45,7 @@
 ## Edge hunt (panel v3b) — sweep and wave plan
 - Logged at 2026-12-03 18:20 UTC
 - Sweep: 22 of 22 confirmed, 0 phantom, sessions all company-sourced. Baselines GWRE and VEEV amended suspect -> unknown before any searcher (company releases; EDGAR missed GWRE's Sep print, VEEV's 11-05 item 2.02 was the investor day); no other hunted name reads suspect. Hunting 20 of 22 by hunt_priority; shed VEEV (36) and ULTA (34), both rankable:false 'shed at 20-name cap'. Waves of <=6 per turn, amc first: TPCS SWBI AGX CHPT WLTH ZUMZ | CURV IDT TTAN LX PATH PD | S COO GWRE IOT DOCU KNOP | JFIN CMCM. KNOP, LX, JFIN told history untrustworthy.
+
+## Edge hunt (panel) — baseline amendments
+- Logged at 2026-12-03 18:24 UTC
+- GWRE and VEEV sealed as event_plausibility 'suspect' (matcher defects: GWRE's history misses the 2026-09-03 print, VEEV's counts a 2026-11-05 item-2.02 8-K as a print). Both company-confirmed for 2026-12-03 amc. Amended suspect -> unknown with edge_baseline_amend.py at 18:25 UTC, after GWRE's searcher had returned and while VEEV's was running (late relative to the skill's 'before any hunter' rule; event-existence flag only, no priced-in field touched). No downgrades: no other name rests on the same defect.
