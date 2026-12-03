@@ -88,3 +88,7 @@
 ## Holistic research — wave 1
 - Logged at 2026-12-03 19:17 UTC
 - 19:20 UTC: 12 names picked (WLTH CHPT AGX CURV PD ZUMZ PATH SWBI TTAN S IDT COO, all amc 12-03; 10 shed at cap), every name on both arms (hp.v4 evolving, hp.v1 control). Wave 1 launched: WLTH CHPT AGX CURV x2 arms, holistic-researcher definition (no fallback).
+
+## Holistic research — all launched
+- Logged at 2026-12-03 19:29 UTC
+- All 24 researchers launched by 19:29Z (holistic-researcher definition, no fallback). ZUMZ control was launched one wave after its evolving arm (concurrent-subagent cap of 8 refused it); every other pair launched together or within one completion.
