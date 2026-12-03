@@ -92,3 +92,7 @@
 ## Holistic research — all launched
 - Logged at 2026-12-03 19:29 UTC
 - All 24 researchers launched by 19:29Z (holistic-researcher definition, no fallback). ZUMZ control was launched one wave after its evolving arm (concurrent-subagent cap of 8 refused it); every other pair launched together or within one completion.
+
+## Holistic research — learning step
+- Logged at 2026-12-03 19:38 UTC
+- 24/24 hunts ok, 1 recommendation (SWBI long 65, evolving hp.v4). resolve: 24 new name-arms, 32 pending. Gate OPEN on hp.v4 (37 names / 4 days), no drift alarm (60 pairs, diff +0.009, t 1.6). Reflector proposed revert_to hp.v3 (hp.v4 vs control +0.011 Brier, t 1.34; its 7+ point views 13/25 right); revise APPLIED hp.v4 -> hp.v5 (= hp.v3 text). Tomorrow uses hp.v5.
