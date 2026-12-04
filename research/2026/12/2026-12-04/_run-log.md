@@ -33,3 +33,7 @@
 ## Edge hunt (panel) — 2026-12-04 amc + 2026-12-07 bmo — STARTED
 - Logged at 2026-12-04 18:10 UTC
 - Fired 18:07 UTC (13:07 ET). --window gives 1 name (MOMO 12-07 bmo). Thin day, so the 17 time-not-supplied rows were checked with session_resolve.py: 0 killed, 0 confirmed, 17 carried as session_unresolved (SEC_USER_AGENT is not set in this environment, so www.sec.gov reads may be degraded). One edge-sweep over all 18 rows; only names it confirms with a sourced in-window session get a baseline and a searcher. MOMO baseline sealed (no option chain, hist_n=0).
+
+## Edge hunt (panel v3b) — 2026-12-04 amc + 2026-12-07 bmo — STARTED
+- Logged at 2026-12-04 18:18 UTC
+- Fired 18:13 UTC (13:13 ET). Own universe into edge-panel-v3b/: --window gives 1 name (MOMO 12-07 bmo). Thin day, so the time-not-supplied rows were checked with session_resolve.py --apply: 1 killed (ENLV), 16 carried session_unresolved (SEC_USER_AGENT not set; www.sec.gov reads degraded). One edge-sweep over all 17 rows; only names it confirms with a sourced in-window session get a baseline and an unpriced-searcher-v3b. MOMO baseline sealed (no option chain, hist_n=6). No orders, no shadow ledger.
