@@ -69,3 +69,7 @@
 ## Edge hunt (panel v3b) — panel and note
 - Logged at 2026-12-04 18:33 UTC
 - Four v3b judges ran on pinned models (opus5, opus55, sonnet55, fable51), 1/1 ids each, no retry, no fallback. panel_score dry-run on E-P scale: MOMO 52 short. Own history (panel-history-v3b.json, 4 sizes appended): MOMO 58 short, sd 7, not selected. Three-part: p_clears_real_bar mean 36, guide cut 4/4. E-P: MOMO 30 short, not selected; same side, overlap of selected sets empty, rho undefined (n=1). No orders, no shadow ledger. Note written.
+
+## Holistic research — 2026-12-04 — STARTED
+- Logged at 2026-12-04 19:16 UTC
+- 14:17 ET fire; pick from E-P sweep, evolving (hp.v5) + control (hp.v1) on every name, then learning step.
