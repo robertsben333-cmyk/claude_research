@@ -65,3 +65,7 @@
 ## Edge hunt (panel v3b) — panel STARTED
 - Logged at 2026-12-04 18:31 UTC
 - MOMO hunted (search_complete true; v3b fields present: expectations, next_guide, evidence_type on 9/9 findings). edge_score: impact_sum -1.40, below floor. V2 grounded written before the first print. 1 pack, four v3b judges.
+
+## Edge hunt (panel v3b) — panel and note
+- Logged at 2026-12-04 18:33 UTC
+- Four v3b judges ran on pinned models (opus5, opus55, sonnet55, fable51), 1/1 ids each, no retry, no fallback. panel_score dry-run on E-P scale: MOMO 52 short. Own history (panel-history-v3b.json, 4 sizes appended): MOMO 58 short, sd 7, not selected. Three-part: p_clears_real_bar mean 36, guide cut 4/4. E-P: MOMO 30 short, not selected; same side, overlap of selected sets empty, rho undefined (n=1). No orders, no shadow ledger. Note written.
