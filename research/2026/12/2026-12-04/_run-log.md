@@ -40,3 +40,11 @@
 ## Edge hunt (panel) — sweep and wave plan
 - Logged at 2026-12-04 18:13 UTC
 - Sweep: 1 of 18 confirmed by company source (MOMO 2026-12-07 bmo, PR 2026-11-05); 17 not confirmed (AIV, GDEV, PVL, TOUR established non-events; LOT near-certain phantom; 12 with the vendor row as the only evidence). Hunting 1: MOMO, one unpriced-searcher, launched 18:13 UTC. Nothing shed.
+
+## Edge hunt (panel) — step 3s sell
+- Logged at 2026-12-04 18:20 UTC
+- 18:20 UTC: 1 of 1 searcher returned, hunt_status 0 unfinished, none retried. LIVE flatten: 0 positions held, nothing to close. PAPER flatten: 0 positions held. No amc leg was still held (the 09:00 ET E-PX run sold 2026-12-03's five amc legs at the open).
+
+## Edge hunt (panel) — panel STARTED
+- Logged at 2026-12-04 18:20 UTC
+- 1 pack (MOMO), four judges: opus5, opus55, sonnet55, fable51. edge_score: 1 of 1 rankable, 0 clear 2.8 (MOMO -0.40). V2 grounded written before the first print (MOMO -0.60).
