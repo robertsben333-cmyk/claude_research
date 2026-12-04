@@ -61,3 +61,7 @@
 ## Edge hunt (panel) — step 6b buy
 - Logged at 2026-12-04 18:22 UTC
 - 18:23 UTC (13:23 ET). LIVE: plan empty (MOMO panel_pct 29.6, at or below the 60 zero point; no 80+ name, no 70-79 top-up), 0 orders sent; account all cash, equity $3,081.50. PAPER: same, 0 orders sent; equity $23,285.55 all cash. No positions carried over the weekend.
+
+## Edge hunt (panel v3b) — panel STARTED
+- Logged at 2026-12-04 18:31 UTC
+- MOMO hunted (search_complete true; v3b fields present: expectations, next_guide, evidence_type on 9/9 findings). edge_score: impact_sum -1.40, below floor. V2 grounded written before the first print. 1 pack, four v3b judges.

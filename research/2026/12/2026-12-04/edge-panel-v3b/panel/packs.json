@@ -1,0 +1,367 @@
+[
+ {
+  "id": "us/2026-12-04/MOMO",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "MOMO",
+   "event_date": "2026-12-07",
+   "session": "bmo",
+   "as_of_utc": "2026-12-04T18:18:09+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-12-04",
+    "spot": 3.955,
+    "run_up_5d_pct": -8.45,
+    "run_up_20d_pct": -13.46,
+    "pct_from_52w_high": -43.98,
+    "pct_from_52w_low": 0.0,
+    "realised_vol_20d_annualised_pct": 37.6,
+    "avg_volume_20d": 724309
+   },
+   "cik": "0001610601",
+   "history": {
+    "moves": [
+     {
+      "event_date": "2026-09-03",
+      "session": "bmo",
+      "move_pct": -7.02
+     },
+     {
+      "event_date": "2026-06-02",
+      "session": "bmo",
+      "move_pct": -6.04
+     },
+     {
+      "event_date": "2026-03-18",
+      "session": "bmo",
+      "move_pct": 4.0
+     },
+     {
+      "event_date": "2025-12-10",
+      "session": "bmo",
+      "move_pct": -6.16
+     },
+     {
+      "event_date": "2025-09-09",
+      "session": "bmo",
+      "move_pct": -2.96
+     },
+     {
+      "event_date": "2025-06-05",
+      "session": "bmo",
+      "move_pct": 12.96
+     }
+    ],
+    "n": 6,
+    "basis": "6-K exhibit text matched results language (15 filings opened). Heuristic, not an item code: a 6-K carrying results language is very likely an earnings release but this is weaker than the 8-K item 2.02 path",
+    "median_abs_move_pct": 6.1,
+    "max_abs_move_pct": 12.96,
+    "up_count": 2,
+    "session_conflicts": 0
+   },
+   "event_plausibility": {
+    "days_since_last_print": 95,
+    "median_gap_days": 93,
+    "ratio": 1.02,
+    "last_print": "2026-09-03",
+    "verdict": "fits_cadence",
+    "reason": "95 days since the last print against a 93-day cadence"
+   },
+   "options": {
+    "status": "unusable_chain",
+    "expiry": "2026-12-18",
+    "days_to_expiry": 14,
+    "atm_strike": 5.0,
+    "atm_iv_pct": null,
+    "straddle_implied_move_pct": null,
+    "event_implied_move_pct": null,
+    "event_implied_move_basis": "straddle taken as-is (no vol anchor to net off)",
+    "skew_25d_vol_points": null,
+    "skew_note": "IV(25d put) - IV(25d call). Positive = the market is paying more for downside protection than for upside.",
+    "put_call_open_interest_ratio": 1.57,
+    "total_open_interest": 95,
+    "atm_spread_frac_of_mid": null,
+    "warnings": [
+     "ATM legs not two-sided; no live bid/ask to price a straddle from"
+    ]
+   },
+   "deadband_pct": 3.05,
+   "deadband_basis": "half the median of 6 prior reactions, floored at 1.5%",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": 6.1,
+   "expected_move_basis": "median historical reaction (no usable option chain)",
+   "baseline_quality": {
+    "options_usable": false,
+    "history_events": 6,
+    "history_usable": 6,
+    "event_plausibility": "fits_cadence",
+    "priced_direction_available": false,
+    "tier": "partial",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "Revenue bar: the company's Q3 2026 guide of RMB2.4-2.5bn (-9.4% to -5.7% YoY), with mainland China down high-teens and overseas up high-thirties (https://finviz.com/news/388434/hello-group-inc-announces-unaudited-financial-results-for-the-second-quarter-of-2026, 2026-09-03). EPS bar: consensus $0.20 per ADS from one source only (TipRanks, https://www.tipranks.com/stocks/MOMO/earnings, read 2026-12-04), against $0.23 actual in Q2 and $0.31 in Q3 2025. The EPS bar has one source, so every EPS-dependent size is capped small. Street FY26 revenue RMB9.84bn and FY27 RMB10.12bn, 7 analysts, also one source (https://stockanalysis.com/stocks/momo/forecast/, page dated 2026-12-04).",
+   "positioning_check": "Short interest 2,604,376 ADS at the 2026-11-13 settlement, 4.78 days to cover, up from 2,212,798 / 4.07 DTC at 2026-10-30 and 3,208,596 at 2026-10-15 (https://equibles.com/stocks/momo/short-interest). Roughly 2% of float, not crowded. The 2026-11-30 settlement is not yet published (FINRA, Dec 9). Renaissance Technologies cut its holding below 5% to 4.66% (6.70M shares as of 2026-09-30, 13G/A filed 2026-11-12, https://www.sec.gov/Archives/edgar/data/1610601/000103738926000066/primary_doc.xml). No skew: the option chain is unusable (ATM legs not two-sided, total OI 95, put/call OI 1.57), so the market states no direction.",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null,
+   "expectations": {
+    "price_path": "Into the print: 5-day -8.45% (MOMO 4.32 on 2026-11-27 to 3.955 on 2026-12-04) against KWEB -4.6% (22.11 to 21.10 intraday), so about 4 points worse than the sector. 20-day -13.46% against KWEB -13.2% (24.32 on 2026-11-04 to 21.10), in line with the sector. Down 28% since the $5.49 close before the Q2 print. Sources: https://query1.finance.yahoo.com/v8/finance/chart/MOMO?range=3mo&interval=1d and https://query1.finance.yahoo.com/v8/finance/chart/KWEB?range=1mo&interval=1d (read 2026-12-04), plus the sealed baseline.",
+    "vs_targets": "Spot $3.96 against a mean target of $7.67, median $7.56, high $9.26 and low $6.75, from 7 analysts (6 Strong Buy, 1 Hold, Oct 2026). https://stockanalysis.com/stocks/momo/forecast/ (page dated 2026-12-04, last checked 2026-11-27).",
+    "whisper_or_buyside_bar": "not found",
+    "last_print": "Q2 2026 (2026-09-03): EPS $0.23 vs $0.22 consensus, a beat. Revenue RMB2,486.0m sat inside the RMB2.45-2.55bn guide. The FY26 outlook was cut from 'slight decline' to 'mid-single-digit decline' and the overseas target from RMB3bn to RMB2.8-2.9bn. Stock -7.02% the next day (https://www.tipranks.com/stocks/MOMO/earnings; https://quartr.com/events/hello-group-inc-momo-q2-2026_3ewf5jfk).",
+    "short_interest_trend": "2,212,798 ADS / 4.07 DTC (2026-10-30), then 2,604,376 / 4.78 DTC (2026-11-13). Rising but small. https://equibles.com/stocks/momo/short-interest",
+    "real_bar": "To rise, the release must guide Q4 at or above roughly RMB2.5bn (about -3% YoY), which the street's FY26 RMB9.84bn implies, and must keep the RMB2.8-2.9bn overseas target. Alternatively, a capital-return step large enough to matter against a market cap now below net cash would do it. A Q3 EPS beat alone has been sold three times in four prints.",
+    "real_bar_vs_consensus": "above"
+   },
+   "next_guide": {
+    "likely_direction": "cut",
+    "street_next_quarter": "No Q4 consensus was found directly. The implied Q4 is about RMB2.52bn: FY26 RMB9.84bn (https://stockanalysis.com/stocks/momo/forecast/) less Q1 2,386.0, Q2 2,486.0 and Q3 at the 2,450 guide midpoint.",
+    "street_full_year": "FY26 revenue RMB9.84bn (-5.1%), range 9.7-10.2bn; FY27 RMB10.12bn (+2.9%). https://stockanalysis.com/stocks/momo/forecast/",
+    "company_current_guide": "FY26 group revenue down mid-single digits; FY26 overseas revenue RMB2.8-2.9bn (cut from about RMB3bn); Q3 RMB2.4-2.5bn. No Q4 guide yet. https://quartr.com/events/hello-group-inc-momo-q2-2026_3ewf5jfk",
+    "basis": "Q4 built bottom-up: Q3's guided segment rates (mainland down high-teens, overseas up high-thirties) applied to Q4 2025's base (overseas 608.2, mainland 1,967.6), with Q3-to-Q4 seasonality from 2025. That gives about RMB2.40-2.48bn, below the street's implied RMB2.52bn. It is 'cut' relative to the street, not to any company figure; the FY wording of 'mid-single-digit decline' can still hold at about -6%."
+   }
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "MOMO.json",
+    "text": "The Q4 2026 revenue guide is likely to land at about RMB2.40-2.48bn (about -4% to -7% YoY), against a street-implied Q4 of about RMB2.52bn (-2%). That is about 3-4% below the street. Method: the company's own Q3 segment guidance (mainland down high-teens, overseas up high-thirties) applied to Q4 2025's base of overseas RMB608.2m and mainland RMB1,967.6m, with 2025's Q3-to-Q4 seasonality (overseas +14% QoQ, mainland -7%). Separately, the FY26 overseas target of RMB2.8-2.9bn needs Q4 overseas of about RMB790-890m, +30% to +47% YoY, after Q1-Q2 overseas of RMB1,270m and about RMB738m implied for Q3. The low end is reachable; the high end needs acceleration, so another trim of the target is possible.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-07",
+    "source": "https://finviz.com/news/250215/hello-group-inc-announces-unaudited-financial-results-for-the-third-quarter-of-2025",
+    "source_date": "2025-12-10",
+    "reaction_history_on_this_line": "The stock trades on the guide. On 2026-09-03 it fell 7.02% on the FY revenue-outlook cut despite an EPS beat. On 2025-12-10 it fell 6.16% on a print whose Q4 2025 guide was RMB2.52-2.62bn (-4.4% to -0.6%). (Baseline; https://www.tipranks.com/stocks/MOMO/earnings)",
+    "why_not_priced": "The street's FY26 average of RMB9.84bn still implies Q4 at about -2% YoY, an improvement on Q3's guided -5.7% to -9.4%, with nothing in the company's segment guidance to support it. If the market had priced a Q4 guide near RMB2.43bn, the FY consensus would sit nearer RMB9.75bn. The run-up does show some of this: the stock is down 28% since the Q2 print. But the 20-day decline matches KWEB, so the recent leg is sector, not this guide.",
+    "independence": "Built from three company releases: Q3 2025 (Q4 2025 base and seasonality), Q2 2026 (https://finviz.com/news/388434/hello-group-inc-announces-unaudited-financial-results-for-the-second-quarter-of-2026, Q3 guide) and Q1 2026 (https://quartr.com/events/hello-group-inc-momo-q1-2026_3ewf5DBr). The street figure comes from https://stockanalysis.com/stocks/momo/forecast/, a single source, so the size is capped. Partial cross-check: Tencent Music's social entertainment revenue fell 15.7% YoY in Q3 2026 (https://www.musicbusinessworldwide.com/tencent-music-generated-1-33b-in-q3-up-5-6-yoy-driven-by-ximalaya-acquisition-concerts-merch-and-super-vip-growth/), so the high-teens domestic decline is not easing industry-wide.",
+    "evidence_type": "next_guide",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "MOMO.json",
+    "text": "The stock has fallen after three of its last four EPS beats: -7.02% (Q2 2026, 0.23 vs 0.22), -6.04% (Q1 2026, 0.27 vs 0.23) and -6.16% (Q3 2025, 0.31 vs 0.28). The only rise was +4.00% on the March print that carried a special dividend. Q3 2026 EPS consensus is $0.20 (one source), down from $0.23 actual in Q2, so a beat is the base case and has not been rewarded.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-07",
+    "source": "https://www.tipranks.com/stocks/MOMO/earnings",
+    "source_date": "2026-12-04",
+    "reaction_history_on_this_line": "Same data: beats sold 3 of 4. Over the last 8 prints, 3 up and 5 down; median absolute move 6.1%.",
+    "why_not_priced": "This is a reaction pattern, not a fact the market lacks. It argues that a consensus beat will not lift the stock unless the guide or capital return surprises. If the market were set up for beats to be rewarded, the last three beats would not have fallen 6-7%.",
+    "independence": "The sealed baseline's history (moves -7.02, -6.04, +4.00, -6.16, -2.96, +12.96) is the same price data from a different collector. It is not independent evidence about this print.",
+    "evidence_type": "reaction_history",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "MOMO.json",
+    "text": "Expectations are depressed. The stock is at a 52-week low of $3.955, -44% from its 52-week high, against a mean analyst target of $7.67 (7 analysts, 6 Strong Buy). Cash and investments were RMB8,542.4m (US$1,259.0m) at 2026-06-30, against a market cap of roughly $0.6bn at spot. Over 5 days it fell 4 points more than KWEB (-8.45% vs about -4.6%). Over 20 days it matched KWEB (-13.5% vs -13.2%). The bar the market holds is low.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-07",
+    "source": "https://stockanalysis.com/stocks/momo/forecast/",
+    "source_date": "2026-12-04",
+    "reaction_history_on_this_line": "The one recent up-move (+4.0%, 2026-03-18) came at a low price with a capital-return announcement. The Q2 drop of -7.02% was followed by a +5.3% rebound the next day (sweep row), so the name has bounced from washed-out levels before.",
+    "why_not_priced": "This is about the setup, not unpriced information. The 20-day move is sector beta (KWEB moved the same), so the guide is not obviously priced in by name-specific selling. The extra 4 points in 5 days has no cause I could find, and per [sizing note removed].",
+    "independence": "Prices: https://query1.finance.yahoo.com/v8/finance/chart/MOMO?range=3mo&interval=1d and https://query1.finance.yahoo.com/v8/finance/chart/KWEB?range=1mo&interval=1d. Cash: https://finviz.com/news/388434/hello-group-inc-announces-unaudited-financial-results-for-the-second-quarter-of-2026.",
+    "evidence_type": "expectations",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "MOMO.json",
+    "text": "The buyback has US$62.0m left as of 2026-09-03: 68.0M ADS bought for US$424.1M at an average of $6.22. That is about 10% of the current market cap. The pace was about 4.3M ADS (US$24.6m) between 2026-06-02 and 2026-09-03. With the ADS at $3.96, well below the $6.22 average cost, and cash above twice the market cap, a top-up or extension, or a faster pace, is possible. The program was last amended at Q4 prints (2024-03-14, 2025-03-12), and the US$0.28 special dividend came with the March print, so a Q3-print announcement would break the pattern.",
+    "lands_on": "capital_return",
+    "leg": null,
+    "resolves_by": "2026-12-07",
+    "source": "https://finviz.com/news/388434/hello-group-inc-announces-unaudited-financial-results-for-the-second-quarter-of-2026",
+    "source_date": "2026-09-03",
+    "reaction_history_on_this_line": "+4.00% on 2026-03-18, the print that declared the US$0.28 per ADS special dividend (https://www.barchart.com/story/news/810889/hello-group-inc-announces-unaudited-financial-results-for-the-fourth-quarter-and-fiscal-year-2025).",
+    "why_not_priced": "A new authorization has not been announced, and the stock trading at about half of net cash means the market gives the cash pile little credit. If a capital-return step were expected, the stock would not be making new lows into the print. Capital steps have historically come in March, which is why this is sized small.",
+    "independence": "Program history from the Q1 2026 release (https://tirto.id/hello-group-inc-announces-unaudited-financial-results-for-the-first-quarter-of-2026-hw9n, as summarized in search); no independent confirmation of any plan.",
+    "evidence_type": "capital",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "MOMO.json",
+    "text": "JOYY reported Q3 2026 on 2026-11-19, after Hello Group last spoke. Its Middle East revenue was up about 19% YoY, live streaming revenue grew in all four regions (+8.1% total, core paying users +8.1%), and it raised its quarterly outlook (Q4 guide US$650-669m). That points to healthy MENA spending on live and social entertainment in Q3, supporting Hello Group's guided high-thirties overseas growth.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-07",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001530238/000110465926129888/tm2630249d1_ex99-1.htm",
+    "source_date": "2026-11-19",
+    "reaction_history_on_this_line": "Hello Group's overseas line has grown 44-70% YoY for five quarters. The stock still fell on 3 of the last 4 prints, so overseas strength has not carried the reaction.",
+    "why_not_priced": "Peer read-across into a thinly covered ADR is rarely revised into estimates. But this only supports the overseas guide; it does not beat it, so it is sized small.",
+    "independence": "This is a proxy, and it cuts against the Yalla finding below. The two are filed separately because they are different companies with different products in the same region.",
+    "evidence_type": "peer",
+    "link": "Same product category and region: JOYY's BIGO Live sells virtual gifts in live and social rooms in the Middle East, the same monetization model and region as Hello Group's SoulChill, Yaahlan and Amar. Overseas was 27% of Hello Group revenue in Q2 2026, mostly MENA. No shared customers stated.",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "MOMO.json",
+    "text": "Yalla Group reported Q3 2026 on 2026-11-16: revenue +0.9% YoY to $90.4m, mostly from games (+13.7%), so its chatting revenue ($50.3m) was soft. Operating income fell 24% on selling and marketing up 73%. The Q4 guide of $83-90m is below Q3's $90.4m. That reads as tougher competition and more user-acquisition spending in MENA voice chat, the segment where SoulChill already missed expectations (Turkey removal, geopolitics).",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-07",
+    "source": "https://www.panabee.com/news/yalla-earnings-q3-2026",
+    "source_date": "2026-11-16",
+    "reaction_history_on_this_line": "Overseas-target cuts preceded two of the down reactions (2026-09-03 -7.02%).",
+    "why_not_priced": "The read-across into Hello Group's Q4 overseas guide has not appeared in any coverage I found. Yalla's own revenue held up because of games, which Hello Group's MENA apps do not carry in the same way.",
+    "independence": "Offsets the JOYY finding (MENA spending healthy at the market level), so the net MENA read-across is about zero. Primary release: https://finviz.com/news/423609/yalla-group-limited-announces-unaudited-third-quarter-2026-financial-results",
+    "evidence_type": "peer",
+    "link": "Direct competitor in the same product and region: Yalla's chatting apps (Yalla, voice chat rooms in MENA and the Gulf) compete with Hello Group's SoulChill, Yaahlan and Amar voice and video social apps in MENA.",
+    "i": 5
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "MOMO.json",
+    "text": "Tencent Music's social entertainment (live streaming and karaoke) revenue fell 15.7% YoY in Q3 2026 to RMB1.26bn (reported 2026-11-17). That matches Hello Group's guided high-teens decline in mainland revenue, so China's live and social gifting market was still contracting at that rate in Q3, with no sign of the recovery that management said in June it expected by Q3.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-07",
+    "source": "https://www.musicbusinessworldwide.com/tencent-music-generated-1-33b-in-q3-up-5-6-yoy-driven-by-ximalaya-acquisition-concerts-merch-and-super-vip-growth/",
+    "source_date": "2026-11-17",
+    "reaction_history_on_this_line": "Domestic declines are already in the company's own Q3 guide; the stock moved on the guide, not on the reported domestic line.",
+    "why_not_priced": "Most of it is priced: it sits inside Hello Group's own guide, so it is sized near zero. What is left is that it gives no basis for the Q4 improvement the street's FY number implies.",
+    "independence": "Supports the next_guide finding and shares its logic, so sized small to avoid double counting. CAC tipping rules: https://digitalpolicyalert.org/change/19107-regulation-on-management-of-online-live-streaming-tipping",
+    "evidence_type": "peer",
+    "link": "Same product: virtual-gift live streaming to Chinese mainland users under the same CAC tipping rules (in force April 2026). Mainland China was 73% of Hello Group revenue in Q2 2026.",
+    "i": 6
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "MOMO.json",
+    "text": "The Q3 2026 EPS bar of $0.20 per ADS (one source) is below Q2's $0.23 actual and Q3 2025's $0.31. Q2's non-GAAP operating margin was 11.1% (13.4% excluding film-related costs). A Q3 beat at guided revenue of RMB2.4-2.5bn is the base case if film costs do not recur.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-07",
+    "source": "https://www.tipranks.com/stocks/MOMO/earnings",
+    "source_date": "2026-12-04",
+    "reaction_history_on_this_line": "Beat EPS on 4 of the last 4 prints and fell on 3 of them (see the reaction-history finding).",
+    "why_not_priced": "A beat is the base case and is priced. Capped small because the EPS bar has one source.",
+    "independence": "Margin detail from Q2 call summaries (search snippets citing https://www.benzinga.com/node/62237380, which returned 403 to a direct fetch).",
+    "evidence_type": "consensus_bar",
+    "i": 7
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "MOMO.json",
+    "text": "Short interest rose from 2.21M ADS (4.07 DTC, 2026-10-30) to 2.60M ADS (4.78 DTC, 2026-11-13), and Renaissance Technologies cut its stake below 5% (4.66% as of 2026-09-30, filed 2026-11-12). That is modest bearish drift in positioning, but not crowded at about 2% of float.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-07",
+    "source": "https://equibles.com/stocks/momo/short-interest",
+    "source_date": "2026-11-13",
+    "reaction_history_on_this_line": "None measurable.",
+    "why_not_priced": "This is a positioning reading, not new information. It is too small to cause a squeeze or a cascade.",
+    "independence": "https://www.sec.gov/Archives/edgar/data/1610601/000103738926000066/primary_doc.xml (13G/A, a different filer and source)",
+    "evidence_type": "positioning",
+    "i": 8
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "MOMO.json",
+    "text": "Capital-return decisions have historically come with the Q4 print in March (special dividend of US$0.28 per ADS declared 2026-03-18; buyback amendments 2024-03-14 and 2025-03-12). If the Q3 print says nothing, the next natural date is March 2027.",
+    "resolves_by": "2027-03-31",
+    "source": "https://www.barchart.com/story/news/810889/hello-group-inc-announces-unaudited-financial-results-for-the-fourth-quarter-and-fiscal-year-2025",
+    "evidence_type": "capital",
+    "i": 9
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "MOMO.json",
+    "text": "Q1 2026 call (2026-06-02): CEO Tang Yan expected agency performance to return to normal by Q3 after the tax-authority tightening, and the Alipay-related impact to improve in H2.",
+    "source": "https://www.fool.com/earnings/call-transcripts/2026/06/02/hello-group-momo-q1-2026-earnings-transcript/",
+    "first_hunter_reason": "contradicted_by_document",
+    "evidence_type": "guidance_mgmt",
+    "i": 10
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "MOMO.json",
+    "text": "Overseas FY26 target cut from RMB3bn to RMB2.8-2.9bn and the risk of a further trim.",
+    "source": "https://quartr.com/events/hello-group-inc-momo-q2-2026_3ewf5jfk",
+    "first_hunter_reason": "duplicate",
+    "evidence_type": "next_guide",
+    "i": 11
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "MOMO.json",
+    "text": "CAC notice regulating livestream tipping, in force 2026-04-04 (limits on minors and ranking lists).",
+    "source": "https://digitalpolicyalert.org/change/19107-regulation-on-management-of-online-live-streaming-tipping",
+    "first_hunter_reason": "duplicate",
+    "evidence_type": "regulatory",
+    "i": 12
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "MOMO.json",
+    "text": "Grindr +22%, Match -3% and Bumble -16% Q3 2026 revenue (western dating).",
+    "source": "https://www.globaldatinginsights.com/featured/bumble-q3-2026-results/",
+    "first_hunter_reason": "duplicate",
+    "evidence_type": "peer",
+    "i": 13
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "MOMO.json",
+    "text": "mid-quarter statements: none found after 2026-09-03 (date of the last call). No conference remarks, reaffirmation 6-K or interview found; the only 6-K since is the 2026-09-03 results (EDGAR browse, https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001610601&type=&dateb=&owner=include&count=40)",
+    "i": 14
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "MOMO.json",
+    "text": "Insider Form 4s on 2026-10-08 (director Benson Tam): RSU conversions (code M) only, no purchases or sales (https://www.sec.gov/Archives/edgar/data/1610601/000110465926114506/tm2626670-2_4seq1.xml)",
+    "i": 15
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "MOMO.json",
+    "text": "New buyback authorization or dividend since 2026-09-03: none found",
+    "i": 16
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "MOMO.json",
+    "text": "App-store grossing ranks for Yaahlan, Amar or SoulChill in Saudi Arabia and the UAE: no indexed rank data found",
+    "i": 17
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "MOMO.json",
+    "text": "Whether the SoulChill block in Turkey (BTK, 2026-02-14) was lifted: no 2026 source either way",
+    "i": 18
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "MOMO.json",
+    "text": "Q4 or full-year consensus breakdown from a second estimate source: Benzinga and Seeking Alpha estimate pages blocked (403)",
+    "i": 19
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "MOMO.json",
+    "text": "Momo Pictures film releases in Q3 2026 (possible recurrence of the Q2 film costs): nothing found",
+    "i": 20
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "MOMO.json",
+    "text": "Chinese-language news on Hello Group (挚文集团) for Oct-Nov 2026: nothing new beyond Q2 coverage",
+    "i": 21
+   }
+  ]
+ }
+]
