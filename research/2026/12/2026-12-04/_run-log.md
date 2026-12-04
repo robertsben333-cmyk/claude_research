@@ -29,3 +29,7 @@
 ## Stage E-P amc exit — 2026-12-04
 - Logged at 2026-12-04 14:07 UTC
 - Fired 14:06 UTC / 09:06 ET. Guards: live exit 0, paper exit 0 (amc -> open as market DAY, matched on placement). verify --fix: live 16 legs all ok, paper 18 legs all ok, no UNFILLED, no rescues. close --today-only (2026-12-03 edge-panel, amc, market DAY queued for the open). LIVE: SWBI d183b784-30eb-47cb-b231-3701edbbaac3, ZUMZ 5a5852dd-59c1-4206-9bc2-adbb654d4b00, CHPT aaf70b32-782b-4858-8471-bd3a43433eae, TTAN 736e4e84-9900-45b4-81d5-662b3d6641aa, S 273baa7f-5913-4ae6-8946-860962117450. PAPER: SWBI dc630a8a-176d-4198-b43b-10b0a5c07bb4, ZUMZ 2e9d57cd-505e-46ac-a13d-c2329a82fd50, CHPT fcee1463-8533-46c1-91fa-7f646fdc2618, TTAN 8f9fdfad-e345-48cd-9c9a-950d704ed959, S 4fa9f381-6fed-4d09-87b8-de6ffdaf59ae. No refusals on either account (no bmo legs due today).
+
+## Edge hunt (panel) — 2026-12-04 amc + 2026-12-07 bmo — STARTED
+- Logged at 2026-12-04 18:10 UTC
+- Fired 18:07 UTC (13:07 ET). --window gives 1 name (MOMO 12-07 bmo). Thin day, so the 17 time-not-supplied rows were checked with session_resolve.py: 0 killed, 0 confirmed, 17 carried as session_unresolved (SEC_USER_AGENT is not set in this environment, so www.sec.gov reads may be degraded). One edge-sweep over all 18 rows; only names it confirms with a sourced in-window session get a baseline and a searcher. MOMO baseline sealed (no option chain, hist_n=0).
