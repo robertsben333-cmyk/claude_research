@@ -20,3 +20,7 @@
 ## Stage EU — published
 - Logged at 2026-12-04 14:57 UTC
 - Panel: four -intl- judges on pinned models, 4/4 ids each, no fallback. Selected 1: STM short (panel_pct 80, 3 of 4). 16 sizes appended to researcher_europe/analysis/panel-history.json. Ranking SDI +0.65, TUN +0.20, TKMS -1.20, STM -1.40; 0 above floor. DUKE/IPX not ranked (investor webinars, no print). Note written.
+
+## Stage EU — IBKR handoff
+- Logged at 2026-12-04 14:58 UTC
+- ibkr-handoff.json written (no broker call): 1 name at or above panel_pct 70 with four judges — STM short (de, pct 79.5). Offline plan: SELL STM 402 @ 12.42 EUR (sealed spot) = 4,992.84 (49.9%, at the 50% cap) on a 10,000 EUR placeholder equity. The executor server buys; fills go to branch eu-ibkr-log. Published to main.
