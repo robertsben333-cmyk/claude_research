@@ -16,3 +16,11 @@ None today: no name cleared the playbook's bar.
 | MOMO | control | ok | 45.0 | none | 55.0 |
 
 This is a forecasting exercise over public information, not investment advice.
+
+## Comparison with stage E-P (read after the publish)
+
+| ticker | H evolving p_up / action | H control p_up / action | E-P panel_pct_signed | E-P selected |
+| --- | --- | --- | --- | --- |
+| MOMO | 42 / none | 45 / none | −29.6 | no |
+
+No sign disagreement: both H arms and E-P lean down on MOMO, and none of the three acts on it.
