@@ -40,3 +40,7 @@
 ## Edge hunt (panel) — sweep and wave plan
 - Logged at 2026-12-04 18:13 UTC
 - Sweep: 1 of 18 confirmed by company source (MOMO 2026-12-07 bmo, PR 2026-11-05); 17 not confirmed (AIV, GDEV, PVL, TOUR established non-events; LOT near-certain phantom; 12 with the vendor row as the only evidence). Hunting 1: MOMO, one unpriced-searcher, launched 18:13 UTC. Nothing shed.
+
+## Edge hunt (panel v3b) — sweep and wave plan
+- Logged at 2026-12-04 18:23 UTC
+- Own sweep: 1 of 17 confirmed by company source (MOMO 2026-12-07 bmo, PR 2026-11-05); 16 dropped (phantoms: HTT, AIV, AREC, LOT, GDEV, SIDU, PVL, AAME, SCLX, IPST, CBAT; TOUR dated 12-16 outside window; unconfirmed rather than proven absent: TORO, CURR, CELU, GDC). Hunting 1: MOMO, one unpriced-searcher-v3b (agent form, not fallback), launched ~18:22 UTC. Nothing shed.
