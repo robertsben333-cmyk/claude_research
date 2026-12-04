@@ -16,3 +16,7 @@
 ## Stage EU — panel STARTED
 - Logged at 2026-12-04 14:55 UTC
 - All 6 hunters returned (wave 1, no retry, no fallback). edge_score: 4 of 6 rankable (DUKE and IPX: hunter found no results event on 2026-12-07, only investor webinars on already-published results), 0 above the 2.8 floor. 4 packs, four -intl- judges.
+
+## Stage EU — published
+- Logged at 2026-12-04 14:57 UTC
+- Panel: four -intl- judges on pinned models, 4/4 ids each, no fallback. Selected 1: STM short (panel_pct 80, 3 of 4). 16 sizes appended to researcher_europe/analysis/panel-history.json. Ranking SDI +0.65, TUN +0.20, TKMS -1.20, STM -1.40; 0 above floor. DUKE/IPX not ranked (investor webinars, no print). Note written.
