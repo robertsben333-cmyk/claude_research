@@ -48,3 +48,7 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-04 18:20 UTC
 - 1 pack (MOMO), four judges: opus5, opus55, sonnet55, fable51. edge_score: 1 of 1 rankable, 0 clear 2.8 (MOMO -0.40). V2 grounded written before the first print (MOMO -0.60).
+
+## Edge hunt (panel) — panel and note
+- Logged at 2026-12-04 18:22 UTC
+- 18:22 UTC: four judges ran on pinned models (opus5, opus55, sonnet55, fable51), 1/1 ids each, no retry, no fallback. panel_score: MOMO panel_pct 30 short (sd 2.3), not selected, no 70-79 name, so the book is empty. 4 sizes appended to panel-history. Stage E has no edge-scores.json today: no rho. Note written.
