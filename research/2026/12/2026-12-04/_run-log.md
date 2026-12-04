@@ -73,3 +73,7 @@
 ## Holistic research — 2026-12-04 — STARTED
 - Logged at 2026-12-04 19:16 UTC
 - 14:17 ET fire; pick from E-P sweep, evolving (hp.v5) + control (hp.v1) on every name, then learning step.
+
+## Holistic research — learning step
+- Logged at 2026-12-04 19:23 UTC
+- 1 name (MOMO), both arms ok, 0 recs. Resolved 24 new name-arms (10 pending). Gate closed: 0/30 names, 0/3 days on hp.v5; drift alarm off (60 pairs, diff +0.006, t 0.87). Reflector not launched; tomorrow runs hp.v5.
