@@ -37,6 +37,7 @@
 ## Edge hunt (panel v3b) — 2026-12-04 amc + 2026-12-07 bmo — STARTED
 - Logged at 2026-12-04 18:18 UTC
 - Fired 18:13 UTC (13:13 ET). Own universe into edge-panel-v3b/: --window gives 1 name (MOMO 12-07 bmo). Thin day, so the time-not-supplied rows were checked with session_resolve.py --apply: 1 killed (ENLV), 16 carried session_unresolved (SEC_USER_AGENT not set; www.sec.gov reads degraded). One edge-sweep over all 17 rows; only names it confirms with a sourced in-window session get a baseline and an unpriced-searcher-v3b. MOMO baseline sealed (no option chain, hist_n=6). No orders, no shadow ledger.
+
 ## Edge hunt (panel) — sweep and wave plan
 - Logged at 2026-12-04 18:13 UTC
 - Sweep: 1 of 18 confirmed by company source (MOMO 2026-12-07 bmo, PR 2026-11-05); 17 not confirmed (AIV, GDEV, PVL, TOUR established non-events; LOT near-certain phantom; 12 with the vendor row as the only evidence). Hunting 1: MOMO, one unpriced-searcher, launched 18:13 UTC. Nothing shed.
@@ -44,3 +45,19 @@
 ## Edge hunt (panel v3b) — sweep and wave plan
 - Logged at 2026-12-04 18:23 UTC
 - Own sweep: 1 of 17 confirmed by company source (MOMO 2026-12-07 bmo, PR 2026-11-05); 16 dropped (phantoms: HTT, AIV, AREC, LOT, GDEV, SIDU, PVL, AAME, SCLX, IPST, CBAT; TOUR dated 12-16 outside window; unconfirmed rather than proven absent: TORO, CURR, CELU, GDC). Hunting 1: MOMO, one unpriced-searcher-v3b (agent form, not fallback), launched ~18:22 UTC. Nothing shed.
+
+## Edge hunt (panel) — step 3s sell
+- Logged at 2026-12-04 18:20 UTC
+- 18:20 UTC: 1 of 1 searcher returned, hunt_status 0 unfinished, none retried. LIVE flatten: 0 positions held, nothing to close. PAPER flatten: 0 positions held. No amc leg was still held (the 09:00 ET E-PX run sold 2026-12-03's five amc legs at the open).
+
+## Edge hunt (panel) — panel STARTED
+- Logged at 2026-12-04 18:20 UTC
+- 1 pack (MOMO), four judges: opus5, opus55, sonnet55, fable51. edge_score: 1 of 1 rankable, 0 clear 2.8 (MOMO -0.40). V2 grounded written before the first print (MOMO -0.60).
+
+## Edge hunt (panel) — panel and note
+- Logged at 2026-12-04 18:22 UTC
+- 18:22 UTC: four judges ran on pinned models (opus5, opus55, sonnet55, fable51), 1/1 ids each, no retry, no fallback. panel_score: MOMO panel_pct 30 short (sd 2.3), not selected, no 70-79 name, so the book is empty. 4 sizes appended to panel-history. Stage E has no edge-scores.json today: no rho. Note written.
+
+## Edge hunt (panel) — step 6b buy
+- Logged at 2026-12-04 18:22 UTC
+- 18:23 UTC (13:23 ET). LIVE: plan empty (MOMO panel_pct 29.6, at or below the 60 zero point; no 80+ name, no 70-79 top-up), 0 orders sent; account all cash, equity $3,081.50. PAPER: same, 0 orders sent; equity $23,285.55 all cash. No positions carried over the weekend.
