@@ -107,3 +107,7 @@
 ## Holistic research — 2026-12-07 — STARTED
 - Logged at 2026-12-07 19:16 UTC
 - 14:17 ET: 12 names from E-P sweep (shed 6), evolving hp.v5 + control hp.v1 on all 12, 24 holistic-researchers in 3 waves of 8 (amc first)
+
+## Holistic research — learning step
+- Logged at 2026-12-07 19:35 UTC
+- 24/24 hunts ok, 0 recommendations. Gate closed: 1/30 names, 1/3 days on hp.v5; drift alarm off (60 pairs, diff 0.007, t 0.97). Reflector not launched. Tomorrow runs hp.v5.
