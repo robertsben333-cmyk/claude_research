@@ -32,3 +32,12 @@
 ## Stage EU — Europe researcher — STARTED
 - Logged at 2026-12-07 14:36 UTC
 - Fired 2026-12-07 ~14:36 UTC (15:36 Amsterdam, markets open). Sealing for EVENT DATE 2026-12-08 (next European session). Plan: universe -> seal -> provenance -> hunters in waves of 5 -> score -> 4-judge panel -> note -> IBKR handoff.
+
+## Stage EU — IBKR
+- Logged at 2026-12-07 14:48 UTC
+- ibkr_trade.py mode: broker=IB Gateway on the executor's server (auth tws); this session only hands over. Last line: 'would refuse: IBKR_ENVIRONMENT is None but execution_eu.environment is live' — expected here, no gateway in this session; no broker call made.
+- Universe for EVENT DATE 2026-12-08: 17 scheduled, 9 eligible, 9 hunted (uk 6, de 1, fr 1, se 1); all eligible, no draw. 9 baselines sealed; provenance stamped.
+
+## Stage EU — wave 1 launched
+- Logged at 2026-12-07 14:49 UTC
+- Event 2026-12-08: wave 1 = BTG CHG KETL MOON SSPG (unpriced-hunter-uk). Wave 2 = VIC (uk), TKA (de), FGA (fr), RUSTA (nordic, se).
