@@ -103,3 +103,7 @@
 ## Edge hunt (panel v3b) — panel and note
 - Logged at 2026-12-07 18:50 UTC
 - Four v3b judges on pinned models (opus5, opus55, sonnet55, fable51), 17/17 ids each, every row with parts, no fallback. Scored twice: dry-run on E-P scale (edge-scores-panel-epscale.json) and own history (panel-history-v3b.json appended; panel-history.json untouched). Selected: DBI 96 long, SAIL 92 short (same two on E-P scale). Stage E-P selected none on the same day; rho(panel_pct_signed) v3b vs E-P +0.681 over 17 common names. No orders, no alpaca_trade.py, no shadow ledger. Note written.
+
+## Holistic research — 2026-12-07 — STARTED
+- Logged at 2026-12-07 19:16 UTC
+- 14:17 ET: 12 names from E-P sweep (shed 6), evolving hp.v5 + control hp.v1 on all 12, 24 holistic-researchers in 3 waves of 8 (amc first)
