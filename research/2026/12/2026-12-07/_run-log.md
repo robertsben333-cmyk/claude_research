@@ -69,3 +69,7 @@
 ## Edge hunt (panel) — 2026-12-07 amc + 2026-12-08 bmo — STARTED
 - Logged at 2026-12-07 18:09 UTC
 - Fired 18:07 UTC (13:07 ET). Universe 20 rows; WLYB not folded by share_class.py, dropped by hand as WLY's second class (one issuer one event) -> 19 names. Baselines sealed for 19; AZO bars_failed (HTTPError x3, no spot). Sweep next, then up to 19 searchers, amc first (TOL, ODC, SGU).
+
+## Edge hunt (panel v3b) — 2026-12-07 amc + 2026-12-08 bmo — STARTED
+- Logged at 2026-12-07 18:12 UTC
+- Fired 18:11 UTC (13:11 ET). Universe 20 names (3 amc 12-07, 17 bmo 12-08); 20 baselines sealed into edge-panel-v3b/baselines before any agent. WLY/WLYB not folded by share_class.py: WLYB treated as the folded class and not hunted (one issuer, one event). Plan: one edge-sweep, up to 19 v3b searchers (<=6 a turn), four v3b judges in one message. No orders.
