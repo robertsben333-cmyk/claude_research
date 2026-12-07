@@ -53,3 +53,7 @@
 ## Stage EU — panel STARTED
 - Logged at 2026-12-07 15:03 UTC
 - 9 of 9 hunts returned, 9 rankable, 0 above the 2.8 floor (largest |impact_sum| SSPG -1.20). 9 packs; four intl judges: opus5, opus55, sonnet55, fable51.
+
+## Stage EU — panel and note
+- Logged at 2026-12-07 15:07 UTC
+- Four intl judges ran (opus5, opus55, sonnet55, fable51), 9/9 ids each, no fallback. Selected (3 of 4): SSPG 91 short (4/4), FGA 78 short (3/4). 0 names above the 2.8 floor. Note written.
