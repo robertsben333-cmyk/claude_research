@@ -24,3 +24,7 @@
 ## Stage EU — IBKR handoff
 - Logged at 2026-12-04 14:58 UTC
 - ibkr-handoff.json written (no broker call): 1 name at or above panel_pct 70 with four judges — STM short (de, pct 79.5). Offline plan: SELL STM 402 @ 12.42 EUR (sealed spot) = 4,992.84 (49.9%, at the 50% cap) on a 10,000 EUR placeholder equity. The executor server buys; fills go to branch eu-ibkr-log. Published to main.
+
+## Stage E-P amc exit — 2026-12-07
+- Logged at 2026-12-07 14:07 UTC
+- 14:07 UTC (09:07 ET). Guards: live and paper both exit 0 (amc -> open as market DAY, matched on placement). verify --fix --submit: LIVE 21 exit legs over 16 runs all ok, 0 UNFILLED, 0 rescues; PAPER 23 legs over 35 runs all ok, 0 UNFILLED, 0 rescues. close --today-only --submit: LIVE 0 legs due, 0 orders sent; PAPER 0 legs due, 0 orders sent; no refusals. Expected: 2026-12-04 step 6b bought nothing (MOMO panel_pct 29.6), both accounts all cash over the weekend.
