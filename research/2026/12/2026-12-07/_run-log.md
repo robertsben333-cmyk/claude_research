@@ -41,3 +41,7 @@
 ## Stage EU — wave 1 launched
 - Logged at 2026-12-07 14:49 UTC
 - Event 2026-12-08: wave 1 = BTG CHG KETL MOON SSPG (unpriced-hunter-uk). Wave 2 = VIC (uk), TKA (de), FGA (fr), RUSTA (nordic, se).
+
+## Stage EU — wave 2 launched
+- Logged at 2026-12-07 14:54 UTC
+- Wave 1: BTG 0.0, CHG +0.8, KETL -0.6, MOON +0.1 returned; SSPG still running. Wave 2 launched early (VIC uk, TKA de, FGA fr, RUSTA nordic/se) while SSPG finishes, to save time before the handoff.
