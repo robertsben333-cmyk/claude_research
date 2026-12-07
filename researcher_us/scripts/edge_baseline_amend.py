@@ -73,20 +73,18 @@ from pathlib import Path
 # is where they can actually affect a number. Rewriting this table to {} rather than
 # leaving the 2026-09-10 entries in place is the point of the staleness guard below.
 AMENDMENTS: dict[str, tuple[str, str, str]] = {
-    # 2026-12-03, stage E-P (edge-panel). Applied after the searchers, before scoring,
-    # as on 2026-12-01/02. Symmetry: of the 22 sealed names only GWRE and VEEV read
-    # 'suspect'; every other reads fits_cadence or unknown. Both go to 'unknown', not
-    # fits_cadence, because their histories carry the matcher defect.
-    "GWRE": ("unknown",
-             "Off 'suspect' to 'unknown'. The matcher missed the 2026-09-03 Q4 FY26 print "
-             "(hence '182 days since the last print'); the company's own 2026-11-19 release "
-             "sets Q1 FY27 results for 2026-12-03 after the close, call 5pm ET.",
-             "https://www.guidewire.com/about/press-center/press-releases/20261119/guidewire-to-announce-first-quarter-fiscal-year-2027-financial-results"),
-    "VEEV": ("unknown",
-             "Off 'suspect' to 'unknown'. The matcher read a 2026-11-05 item-2.02 8-K as a "
-             "print (28 days before this event); the company's own release sets fiscal Q3 2027 "
-             "results for 2026-12-03 after the close.",
-             "https://finviz.com/news/422121/veeva-to-release-fiscal-2027-third-quarter-results-on-december-3-2026"),
+    # 2026-12-07, stage E-P (edge-panel). Applied after the searchers, before scoring.
+    # Symmetry: of the 19 sealed names only CNM reads 'suspect'; ANTA reads 'unknown'
+    # (no prior prints, left alone: 'unknown' does not bar ranking) and every other name
+    # reads fits_cadence. CNM goes to 'unknown', not fits_cadence: the 28-day gap is real
+    # (the quarter was pre-announced on 2026-11-10), so the cadence does not characterise
+    # this event; the event itself is company-confirmed.
+    "CNM": ("unknown",
+            "Off 'suspect' to 'unknown'. The matcher read the 2026-11-10 pre-announcement "
+            "item-2.02 as the last print (28 days before this event); the company's own "
+            "2026-11-23 release sets full fiscal Q3 2026 results for 2026-12-08 before the "
+            "open, call 8:30 ET.",
+            "https://www.morningstar.com/news/business-wire/20261123645216/core-main-to-announce-fiscal-2026-third-quarter-results"),
 }
 
 # SYMMETRY, 2026-09-22: one upgrade and no downgrades, which needs stating rather
