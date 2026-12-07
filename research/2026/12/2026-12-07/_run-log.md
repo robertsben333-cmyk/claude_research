@@ -88,3 +88,7 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-07 18:30 UTC
 - 18 packs, four judges (opus5, opus55, sonnet55, fable51)
+
+## Edge hunt (panel v3b) — panel STARTED
+- Logged at 2026-12-07 18:39 UTC
+- 17 searchers returned, all search_complete, all 17 carry expectations, next_guide and evidence_type on every item. CNM baseline amended suspect->unknown from the sweep's company source (after the hunts, event-existence only). 17 rankable; SAIL alone clears the 2.8 floor. V2 written. 17 packs, four v3b judges.
