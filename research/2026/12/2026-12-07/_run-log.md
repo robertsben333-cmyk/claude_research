@@ -92,3 +92,7 @@
 ## Edge hunt (panel) — panel and note
 - Logged at 2026-12-07 18:37 UTC
 - Four judges ran on pinned models (opus5, opus55, sonnet55, fable51), 18/18 ids each, no fallback. Selected: none (max panel_pct DBI 69.8 long; next SAIL 66.9 S, ODC 65.9 S). 0 of 18 above the 2.8 floor. Note written. Stage E dir absent (Routine stopped).
+
+## Edge hunt (panel) — step 6b book
+- Logged at 2026-12-07 18:38 UTC
+- 18:38 UTC. Live: plan equity $3,082, no name at panel_pct >= 80, top-up not applied (no 70-79 name with four judges; DBI 69.8 just under), open sent nothing; status cash $3,081.50, flat. Paper: equity $23,285, same empty book, nothing sent; status flat. Both accounts stay in cash today.
