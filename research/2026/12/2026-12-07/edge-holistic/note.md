@@ -38,3 +38,29 @@ None today: no name cleared the playbook's bar.
 | THO | control | ok | 45.0 | none | 55.0 |
 
 This is a forecasting exercise over public information, not investment advice.
+
+## Comparison with stage E-P (read after the recommendations were published)
+
+| ticker | H evolving p_up | H control p_up | H action | E-P panel_pct_signed | E-P selected |
+| --- | --- | --- | --- | --- | --- |
+| DBI | 56 | 54 | none | +69.8 | no |
+| SAIL | 45 | 39 | none | -66.9 | no |
+| ODC | 52 | 45 | none | -66.5 | no |
+| WLY | 45 | 52 | none | +60.4 | no |
+| YEXT | 46 | 37 | none | -56.0 | no |
+| GIII | 57 | 43 | none | -54.2 | no |
+| SUNB | 57 | 57 | none | +54.2 | no |
+| THO | 45 | 45 | none | -45.6 | no |
+| ASO | 55 | 54 | none | +38.5 | no |
+| KFY | 56 | 45 | none | +18.8 | no |
+| UNFI | 55 | 45 | none | -15.6 | no |
+| OLLI | 48 | 45 | none | +3.2 | no |
+
+Where the evolving arm and E-P disagree in sign:
+- ODC: evolving leans up (52), E-P down (-66.5); the control (45) sides with E-P.
+- WLY: evolving leans down (45), E-P up (+60.4); the control (52) sides with E-P.
+- GIII: evolving leans up (57), E-P down (-54.2); the control (43) sides with E-P.
+- UNFI: evolving leans up (55), E-P down (-15.6); the control (45) sides with E-P.
+- OLLI: evolving leans down (48), E-P barely up (+3.2); the control (45) also leans down.
+
+E-P selected none of these twelve names; stage H recommended none.
