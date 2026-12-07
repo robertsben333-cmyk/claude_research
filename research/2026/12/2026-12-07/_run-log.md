@@ -88,3 +88,7 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-07 18:30 UTC
 - 18 packs, four judges (opus5, opus55, sonnet55, fable51)
+
+## Edge hunt (panel) — panel and note
+- Logged at 2026-12-07 18:37 UTC
+- Four judges ran on pinned models (opus5, opus55, sonnet55, fable51), 18/18 ids each, no fallback. Selected: none (max panel_pct DBI 69.8 long; next SAIL 66.9 S, ODC 65.9 S). 0 of 18 above the 2.8 floor. Note written. Stage E dir absent (Routine stopped).
