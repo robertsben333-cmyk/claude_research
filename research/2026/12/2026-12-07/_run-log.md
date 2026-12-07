@@ -61,3 +61,7 @@
 ## Stage EU — IBKR handoff
 - Logged at 2026-12-07 15:07 UTC
 - ibkr-handoff.json written for 2026-12-08: 1 name, SSPG short (panel_pct 91.2), 2338 sh @ 1.789 GBP sealed spot, ~4,999 EUR = 50% cap of the offline 10,000 EUR equity. FGA skipped on turnover ($0.18m < $0.20m execution floor); CHG 67.9 and KETL 65.4 below 70. No broker call from this session.
+
+## Stage EU — published
+- Logged at 2026-12-07 15:08 UTC
+- All work for event 2026-12-08 pushed to origin/main (EARNINGS_DATA_BRANCH=main pinned); handoff commit ba60c20d2, panel history 623f67adf.
