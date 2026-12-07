@@ -57,3 +57,7 @@
 ## Stage EU — panel and note
 - Logged at 2026-12-07 15:07 UTC
 - Four intl judges ran (opus5, opus55, sonnet55, fable51), 9/9 ids each, no fallback. Selected (3 of 4): SSPG 91 short (4/4), FGA 78 short (3/4). 0 names above the 2.8 floor. Note written.
+
+## Stage EU — IBKR handoff
+- Logged at 2026-12-07 15:07 UTC
+- ibkr-handoff.json written for 2026-12-08: 1 name, SSPG short (panel_pct 91.2), 2338 sh @ 1.789 GBP sealed spot, ~4,999 EUR = 50% cap of the offline 10,000 EUR equity. FGA skipped on turnover ($0.18m < $0.20m execution floor); CHG 67.9 and KETL 65.4 below 70. No broker call from this session.
