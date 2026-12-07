@@ -76,3 +76,7 @@
 ## Edge hunt (panel v3b) — 2026-12-07 amc + 2026-12-08 bmo — STARTED
 - Logged at 2026-12-07 18:12 UTC
 - Fired 18:11 UTC (13:11 ET). Universe 20 names (3 amc 12-07, 17 bmo 12-08); 20 baselines sealed into edge-panel-v3b/baselines before any agent. WLY/WLYB not folded by share_class.py: WLYB treated as the folded class and not hunted (one issuer, one event). Plan: one edge-sweep, up to 19 v3b searchers (<=6 a turn), four v3b judges in one message. No orders.
+
+## Edge hunt (panel v3b) — sweep
+- Logged at 2026-12-07 18:17 UTC
+- Sweep: 17 of 19 confirmed; WLY unconfirmed (no scheduling release), VERU phantom for window (after-close 12-08). SUNB session unconfirmed (bmo from third-party preview), hunted. WLYB folded. Hunting 17, none shed; amc first, <=6 searchers a turn.
