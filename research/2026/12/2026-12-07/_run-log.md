@@ -65,3 +65,7 @@
 ## Stage EU — published
 - Logged at 2026-12-07 15:08 UTC
 - All work for event 2026-12-08 pushed to origin/main (EARNINGS_DATA_BRANCH=main pinned); handoff commit ba60c20d2, panel history 623f67adf.
+
+## Edge hunt (panel) — 2026-12-07 amc + 2026-12-08 bmo — STARTED
+- Logged at 2026-12-07 18:09 UTC
+- Fired 18:07 UTC (13:07 ET). Universe 20 rows; WLYB not folded by share_class.py, dropped by hand as WLY's second class (one issuer one event) -> 19 names. Baselines sealed for 19; AZO bars_failed (HTTPError x3, no spot). Sweep next, then up to 19 searchers, amc first (TOL, ODC, SGU).
