@@ -45,3 +45,7 @@
 ## Stage EU — wave 2 launched
 - Logged at 2026-12-07 14:54 UTC
 - Wave 1: BTG 0.0, CHG +0.8, KETL -0.6, MOON +0.1 returned; SSPG still running. Wave 2 launched early (VIC uk, TKA de, FGA fr, RUSTA nordic/se) while SSPG finishes, to save time before the handoff.
+
+## Stage EU — FGA session
+- Logged at 2026-12-07 14:59 UTC
+- FGA hunter found the release is AMC (issuer calendar: all disclosures after the Euronext Paris close; H1 last year 17:44 Paris). Baseline was sealed bmo/session_unresolved and is NOT revised; the correct window is close(12-08)->close(12-09). eu_resolve.py measures both windows for an unresolved session.
