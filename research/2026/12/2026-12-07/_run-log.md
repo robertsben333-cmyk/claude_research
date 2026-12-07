@@ -99,3 +99,7 @@
 ## Edge hunt (panel) — step 6b book
 - Logged at 2026-12-07 18:38 UTC
 - 18:38 UTC. Live: plan equity $3,082, no name at panel_pct >= 80, top-up not applied (no 70-79 name with four judges; DBI 69.8 just under), open sent nothing; status cash $3,081.50, flat. Paper: equity $23,285, same empty book, nothing sent; status flat. Both accounts stay in cash today.
+
+## Edge hunt (panel v3b) — panel and note
+- Logged at 2026-12-07 18:50 UTC
+- Four v3b judges on pinned models (opus5, opus55, sonnet55, fable51), 17/17 ids each, every row with parts, no fallback. Scored twice: dry-run on E-P scale (edge-scores-panel-epscale.json) and own history (panel-history-v3b.json appended; panel-history.json untouched). Selected: DBI 96 long, SAIL 92 short (same two on E-P scale). Stage E-P selected none on the same day; rho(panel_pct_signed) v3b vs E-P +0.681 over 17 common names. No orders, no alpaca_trade.py, no shadow ledger. Note written.
