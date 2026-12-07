@@ -28,3 +28,7 @@
 ## Stage E-P amc exit — 2026-12-07
 - Logged at 2026-12-07 14:07 UTC
 - 14:07 UTC (09:07 ET). Guards: live and paper both exit 0 (amc -> open as market DAY, matched on placement). verify --fix --submit: LIVE 21 exit legs over 16 runs all ok, 0 UNFILLED, 0 rescues; PAPER 23 legs over 35 runs all ok, 0 UNFILLED, 0 rescues. close --today-only --submit: LIVE 0 legs due, 0 orders sent; PAPER 0 legs due, 0 orders sent; no refusals. Expected: 2026-12-04 step 6b bought nothing (MOMO panel_pct 29.6), both accounts all cash over the weekend.
+
+## Stage EU — Europe researcher — STARTED
+- Logged at 2026-12-07 14:36 UTC
+- Fired 2026-12-07 ~14:36 UTC (15:36 Amsterdam, markets open). Sealing for EVENT DATE 2026-12-08 (next European session). Plan: universe -> seal -> provenance -> hunters in waves of 5 -> score -> 4-judge panel -> note -> IBKR handoff.
