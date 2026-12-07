@@ -49,3 +49,7 @@
 ## Stage EU — FGA session
 - Logged at 2026-12-07 14:59 UTC
 - FGA hunter found the release is AMC (issuer calendar: all disclosures after the Euronext Paris close; H1 last year 17:44 Paris). Baseline was sealed bmo/session_unresolved and is NOT revised; the correct window is close(12-08)->close(12-09). eu_resolve.py measures both windows for an unresolved session.
+
+## Stage EU — panel STARTED
+- Logged at 2026-12-07 15:03 UTC
+- 9 of 9 hunts returned, 9 rankable, 0 above the 2.8 floor (largest |impact_sum| SSPG -1.20). 9 packs; four intl judges: opus5, opus55, sonnet55, fable51.
