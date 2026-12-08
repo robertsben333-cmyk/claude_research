@@ -11,3 +11,7 @@
 ## Stage EU — wave 2 launched
 - Logged at 2026-12-08 14:54 UTC
 - BKG CHRT CREI landed (published). Wave 2 launched while IHP and TUI1 still run, keeping concurrency at 5: MEDCL VAC (unpriced-hunter-fr), PCO (unpriced-hunter-pl).
+
+## Stage EU — panel STARTED
+- Logged at 2026-12-08 15:01 UTC
+- 8 hunts landed, 8 rankable, none above the 2.8 floor. 8 packs, four judges (-intl-).
