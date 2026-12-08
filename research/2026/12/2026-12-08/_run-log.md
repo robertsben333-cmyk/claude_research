@@ -15,3 +15,7 @@
 ## Edge hunt (panel) — 2026-12-08 amc + 2026-12-09 bmo — STARTED
 - Logged at 2026-12-08 18:08 UTC
 - Fired 18:07 UTC (13:07 ET). 17 names in window (11 amc, 6 bmo), baselines sealed. Plan: 1 edge-sweep, up to 17 unpriced-searchers (cap 20), 4 judges. Sell at step 3s, buy at step 6b, live then paper.
+
+## Edge hunt (panel v3b) — 2026-12-08 amc + 2026-12-09 bmo — STARTED
+- Logged at 2026-12-08 18:14 UTC
+- Fired 18:10 UTC (13:10 ET). 17 names in window (11 amc, 6 bmo). Baselines sealed into edge-panel-v3b/baselines (SNPS, CASY bars_failed on Yahoo 429, retrying). Plan: 1 edge-sweep, up to 17 unpriced-searcher-v3b (cap 20, max 6 per turn), 4 panel-judge-v3b-* judges. No orders.
