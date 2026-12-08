@@ -7,3 +7,7 @@
 ## Stage EU — wave 1 launched
 - Logged at 2026-12-08 14:50 UTC
 - Universe: 13 scheduled, 8 eligible, all 8 hunted (uk 4, fr 2, de 1, pl 1); largest market uk 50%. Wave 1: BKG CHRT CREI IHP (unpriced-hunter-uk), TUI1 (unpriced-hunter-de). Wave 2 to follow: MEDCL VAC (fr), PCO (pl).
+
+## Stage EU — wave 2 launched
+- Logged at 2026-12-08 14:54 UTC
+- BKG CHRT CREI landed (published). Wave 2 launched while IHP and TUI1 still run, keeping concurrency at 5: MEDCL VAC (unpriced-hunter-fr), PCO (unpriced-hunter-pl).
