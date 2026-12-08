@@ -15,3 +15,7 @@
 ## Edge hunt (panel) — 2026-12-08 amc + 2026-12-09 bmo — STARTED
 - Logged at 2026-12-08 18:08 UTC
 - Fired 18:07 UTC (13:07 ET). 17 names in window (11 amc, 6 bmo), baselines sealed. Plan: 1 edge-sweep, up to 17 unpriced-searchers (cap 20), 4 judges. Sell at step 3s, buy at step 6b, live then paper.
+
+## Edge hunt (panel) — wave 1
+- Logged at 2026-12-08 18:11 UTC
+- Sweep: 17 confirmed, 0 phantom, 1 session unsettled (BRZE: pending Salesforce cash takeover at $47.50, no calls/guidance; amc from Nasdaq calendar only; history untrustworthy). GLOO history untrustworthy (cadence_implausible). Hunting all 17 (cap 20), none shed. Wave 1 (amc, 8): NAVN LULU MAMA GLOO WOOF AVAV BNED MIND. Wave 2 next turn: CASY SNPS BRZE + PPIH JILL CGNT PLAB CHWY CPB.
