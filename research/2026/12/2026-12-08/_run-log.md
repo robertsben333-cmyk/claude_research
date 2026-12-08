@@ -58,3 +58,7 @@
 ## Holistic research — waves
 - Logged at 2026-12-08 19:17 UTC
 - Wave 1 launched 19:2x UTC: NAVN LULU MAMA GLOO x2 arms (holistic-researcher definition found). Waves 2 (WOOF AVAV BNED MIND) and 3 (PPIH JILL CGNT PLAB) follow; shed by cap: CHWY CASY CPB SNPS BRZE.
+
+## Holistic research — all names launched
+- Logged at 2026-12-08 19:29 UTC
+- All 12 names launched on both arms by ~19:29 UTC (8-concurrent limit, pairs launched as slots freed). MIND control returned search_complete:false (Yahoo 429); one relaunch pending a free slot.
