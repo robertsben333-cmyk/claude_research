@@ -34,3 +34,7 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-08 18:27 UTC
 - 17 packs, four judges (opus5, opus55, sonnet55, fable51)
+
+## Edge hunt (panel) — panel and note
+- Logged at 2026-12-08 18:37 UTC
+- Four judges on pinned models (opus5, opus55, sonnet55, fable51), no fallback; opus5 missed WOOF on its first pass, re-launched once for that id, merged. Selected at 80: none. WOOF 78.8 long (3 of 4 in own top 20%) is the only 70-79 name -> top-up no-strong mode. 0 of 17 above the 2.8 floor. Stage E dir absent (Routine stopped). Note written.
