@@ -3,3 +3,7 @@
 ## Stage E-P amc exit — 2026-12-08
 - Logged at 2026-12-08 14:07 UTC
 - Fired 14:06 UTC (09:06 ET). Guard mode --require-exit-tif opg: live exit 0, paper exit 0 (matched on placement, amc -> day). verify --fix --submit: live 21 exit legs over 17 runs all ok, nothing UNFILLED, no rescue; paper 23 exit legs over 36 runs all ok, nothing UNFILLED, no rescue. close --today-only --submit: live and paper sent nothing and refused nothing — no leg has exit date 2026-12-08, because the 2026-12-07 edge-panel run bought no entries on either account (alpaca-orders.json and alpaca-orders-live.json carry 0 entries).
+
+## Stage EU — Europe researcher — STARTED
+- Logged at 2026-12-08 14:37 UTC
+- Fired 14:36 UTC 2026-12-08 (15:36 Amsterdam). Sealing for event date 2026-12-09 (Wed). Plan: universe -> baselines -> provenance -> hunters in waves of 5 -> score -> 4-model panel -> note -> IBKR handoff. Note: origin/main had been force-pushed and the container's local main had diverged (58 local-only commits whose content is on the remote under rewritten history); switched local main to origin/main, old tip kept as local branch backup/local-main-before-1208 (not pushed).
