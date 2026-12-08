@@ -38,3 +38,28 @@ None today: no name cleared the playbook's bar.
 | MIND | control | ok | 45.0 | none | 55.0 |
 
 This is a forecasting exercise over public information, not investment advice.
+
+## Comparison with stage E-P (read after the recommendations were published)
+
+| ticker | H evolving p_up / action | H control p_up / action | E-P panel_pct_signed | E-P selected |
+| --- | --- | --- | --- | --- |
+| NAVN | 51 / none | 47 / none | -56.6 | False |
+| PPIH | 51 / none | 50 / none | -32.8 | False |
+| LULU | 43 / none | 40 / none | -65.5 | False |
+| MAMA | 63 / none | 58 / none | 41.1 | False |
+| GLOO | 52 / none | 43 / none | -27.4 | False |
+| WOOF | 54 / none | 59 / none | 78.8 | False |
+| JILL | 55 / none | 53 / none | 67.9 | False |
+| AVAV | 53 / none | 56 / none | -6.1 | False |
+| CGNT | 55 / none | 56 / none | 67.8 | False |
+| BNED | 50 / none | 56 / none | 61.4 | False |
+| PLAB | 44 / none | 46 / none | -39.6 | False |
+| MIND | 45 / none | 45 / none | -63.9 | False |
+
+Sign disagreements (evolving arm vs E-P):
+- NAVN: H evolving leans up (p_up 51), E-P leans down (-56.6).
+- PPIH: H evolving leans up (p_up 51), E-P leans down (-32.8).
+- GLOO: H evolving leans up (p_up 52), E-P leans down (-27.4).
+- AVAV: H evolving leans up (p_up 53), E-P leans down (-6.1).
+
+Every disagreement is an H lean of 1-3 points off 50, i.e. no view; E-P selected none of these twelve names today (its top-20% rule).
