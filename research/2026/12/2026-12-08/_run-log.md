@@ -22,3 +22,7 @@
 ## Edge hunt (panel) — wave 1
 - Logged at 2026-12-08 18:11 UTC
 - Sweep: 17 confirmed, 0 phantom, 1 session unsettled (BRZE: pending Salesforce cash takeover at $47.50, no calls/guidance; amc from Nasdaq calendar only; history untrustworthy). GLOO history untrustworthy (cadence_implausible). Hunting all 17 (cap 20), none shed. Wave 1 (amc, 8): NAVN LULU MAMA GLOO WOOF AVAV BNED MIND. Wave 2 next turn: CASY SNPS BRZE + PPIH JILL CGNT PLAB CHWY CPB.
+
+## Edge hunt (panel v3b) — wave 1
+- Logged at 2026-12-08 18:20 UTC
+- Sweep: 17 confirmed, 0 phantom, 0 session unsettled. BRZE pinned to the Salesforce $47.50 cash deal (priority 4). History untrustworthy: GLOO, BNED, CGNT, BRZE. Hunting all 17, none shed. Wave 1 (amc, 6): MAMA GLOO WOOF NAVN AVAV BNED; then CASY LULU MIND SNPS BRZE JILL; then PLAB PPIH CHWY CGNT CPB.
