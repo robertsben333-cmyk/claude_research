@@ -50,3 +50,7 @@
 ## Edge hunt (panel v3b) — done
 - Logged at 2026-12-08 18:53 UTC
 - Four judges ran on pinned models (opus5, opus55, sonnet55, fable51), 17/17 coverage each, no fallback. Own history: LULU short 86 and MAMA long 82 selected; AVAV long 76 next. E-P scale (dry run): LULU 86, MAMA 80. Stage E-P same day selected none; rho(panel_pct_signed) v3b vs E-P +0.67 over 17 names; opposite sides on AVAV, BNED, CGNT. 68 sizes appended to panel-history-v3b.json. No orders, no alpaca_trade.py, no shadow ledger. V2 grounded written before the first print.
+
+## Holistic research — 2026-12-08 — STARTED
+- Logged at 2026-12-08 19:16 UTC
+- Stage H fired 19:16 UTC (14:16 ET); picking names from E-P's sweep, two arms per name (hp.v5 evolving, hp.v1 control).
