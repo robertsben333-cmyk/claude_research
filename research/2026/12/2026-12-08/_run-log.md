@@ -54,3 +54,7 @@
 ## Holistic research — 2026-12-08 — STARTED
 - Logged at 2026-12-08 19:16 UTC
 - Stage H fired 19:16 UTC (14:16 ET); picking names from E-P's sweep, two arms per name (hp.v5 evolving, hp.v1 control).
+
+## Holistic research — waves
+- Logged at 2026-12-08 19:17 UTC
+- Wave 1 launched 19:2x UTC: NAVN LULU MAMA GLOO x2 arms (holistic-researcher definition found). Waves 2 (WOOF AVAV BNED MIND) and 3 (PPIH JILL CGNT PLAB) follow; shed by cap: CHWY CASY CPB SNPS BRZE.
