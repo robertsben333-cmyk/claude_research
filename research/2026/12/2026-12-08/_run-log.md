@@ -42,3 +42,7 @@
 ## Edge hunt (panel) — step 6b book
 - Logged at 2026-12-08 18:39 UTC
 - 18:40 UTC. No name at panel_pct >= 80; top-up APPLIED in no-strong mode on WOOF (78.8 long, four judges), 33% cap. LIVE: equity $3,082, WOOF long 445 sh filled @ 2.2879 ($1,018, 33.0%). PAPER: equity $23,285, WOOF long 3362 sh filled @ 2.29 ($7,699, 33.0%). No unfilled entries; no refusals. Exit 2026-12-09 (amc leg, E-PX at the open).
+
+## Edge hunt (panel v3b) — panel STARTED
+- Logged at 2026-12-08 18:43 UTC
+- 17 searchers finished (search_complete true on all 17, v3b fields on all 17, unpriced-searcher-v3b agent, no fallback, none unfinished or retried). edge_score: 17 rankable, MAMA and LULU clear the 2.8 floor. 17 packs, four panel-judge-v3b-* judges.
