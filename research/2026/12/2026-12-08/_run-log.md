@@ -62,3 +62,7 @@
 ## Holistic research — all names launched
 - Logged at 2026-12-08 19:29 UTC
 - All 12 names launched on both arms by ~19:29 UTC (8-concurrent limit, pairs launched as slots freed). MIND control returned search_complete:false (Yahoo 429); one relaunch pending a free slot.
+
+## Holistic research — learning step
+- Logged at 2026-12-08 19:36 UTC
+- 24/24 hunts ok (MIND control relaunched once after a Yahoo 429; second run complete), 0 recommendations, published 19:36 UTC. Resolved 24 name-arms. Gate closed: 13/30 names, 2/3 days on hp.v5; drift alarm off (60 pairs, diff -0.001). Reflector not launched; tomorrow runs hp.v5.
