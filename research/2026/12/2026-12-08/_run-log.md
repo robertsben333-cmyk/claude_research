@@ -7,3 +7,7 @@
 ## Stage EU — Europe researcher — STARTED
 - Logged at 2026-12-08 14:37 UTC
 - Fired 14:36 UTC 2026-12-08 (15:36 Amsterdam). Sealing for event date 2026-12-09 (Wed). Plan: universe -> baselines -> provenance -> hunters in waves of 5 -> score -> 4-model panel -> note -> IBKR handoff. Note: origin/main had been force-pushed and the container's local main had diverged (58 local-only commits whose content is on the remote under rewritten history); switched local main to origin/main, old tip kept as local branch backup/local-main-before-1208 (not pushed).
+
+## Stage EU — IBKR
+- Logged at 2026-12-08 14:37 UTC
+- mode: broker=IB Gateway on the executor's server (execution_eu.auth tws); would refuse: IBKR_ENVIRONMENT is None but execution_eu.environment is 'live' (expected here: no broker env in this session).
