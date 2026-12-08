@@ -11,3 +11,7 @@
 ## Stage EU — IBKR
 - Logged at 2026-12-08 14:37 UTC
 - mode: broker=IB Gateway on the executor's server (execution_eu.auth tws); would refuse: IBKR_ENVIRONMENT is None but execution_eu.environment is 'live' (expected here: no broker env in this session).
+
+## Edge hunt (panel) — 2026-12-08 amc + 2026-12-09 bmo — STARTED
+- Logged at 2026-12-08 18:08 UTC
+- Fired 18:07 UTC (13:07 ET). 17 names in window (11 amc, 6 bmo), baselines sealed. Plan: 1 edge-sweep, up to 17 unpriced-searchers (cap 20), 4 judges. Sell at step 3s, buy at step 6b, live then paper.
