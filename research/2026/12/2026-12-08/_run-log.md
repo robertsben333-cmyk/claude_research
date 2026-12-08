@@ -26,3 +26,11 @@
 ## Edge hunt (panel v3b) — wave 1
 - Logged at 2026-12-08 18:20 UTC
 - Sweep: 17 confirmed, 0 phantom, 0 session unsettled. BRZE pinned to the Salesforce $47.50 cash deal (priority 4). History untrustworthy: GLOO, BNED, CGNT, BRZE. Hunting all 17, none shed. Wave 1 (amc, 6): MAMA GLOO WOOF NAVN AVAV BNED; then CASY LULU MIND SNPS BRZE JILL; then PLAB PPIH CHWY CGNT CPB.
+
+## Edge hunt (panel) — step 3u/3s
+- Logged at 2026-12-08 18:27 UTC
+- 17 of 17 searchers returned by 18:28 UTC (one wave of 8, then relaunched as slots freed; no relaunch needed), hunt_status: 0 unfinished. 3s flatten: live account 0 positions held (closed); paper account 0 positions held (closed). No amc leg was still held.
+
+## Edge hunt (panel) — panel STARTED
+- Logged at 2026-12-08 18:27 UTC
+- 17 packs, four judges (opus5, opus55, sonnet55, fable51)
