@@ -23,3 +23,11 @@
 ## Stage EU — panel STARTED
 - Logged at 2026-12-09 14:58 UTC
 - 9 hunted, 8 rankable (SREI no event), none above the 2.8 floor. 8 packs, four judges (-intl-).
+
+## Stage EU — IBKR handoff
+- Logged at 2026-12-09 15:03 UTC
+- ibkr-handoff.json written 15:03Z: 3 names, all short: AFX (de) pct 94.8 ~44%, DOU (de) 90.2 ~38%, PUUILO (fi) 74.1 ~18%; offline plan at sealed spots on EUR 10,000 offline equity.
+
+## Stage EU — published
+- Logged at 2026-12-09 15:03 UTC
+- 9 hunted, 8 rankable (SREI: no release, interims were 26 Nov), none above the 2.8 floor; panel 4/4 members, AFX and DOU selected 4 of 4 (short). Note, scores, panel and handoff pushed to main (EARNINGS_DATA_BRANCH=main).
