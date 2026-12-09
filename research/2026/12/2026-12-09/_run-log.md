@@ -81,3 +81,7 @@
 ## Holistic research — researchers
 - Logged at 2026-12-09 19:36 UTC
 - 23 of 24 hunts in by 19:38 UTC. LOVE control came back search_complete:false (Google Trends 429, a site limit); relaunched once at ~19:39 UTC.
+
+## Holistic research — recommendations
+- Logged at 2026-12-09 19:40 UTC
+- 24 of 24 hunts ok after LOVE control relaunch (p_up 45, search complete). 0 recommendations on hp.v5. E-P comparison appended to note.md.

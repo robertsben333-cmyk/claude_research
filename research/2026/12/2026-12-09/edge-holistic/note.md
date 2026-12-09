@@ -13,7 +13,7 @@ None today: no name cleared the playbook's bar.
 | ticker | arm | status | p_up | action | confidence |
 | --- | --- | --- | --- | --- | --- |
 | LOVE | evolving | ok | 54.0 | none | 54.0 |
-| LOVE | control | unfinished |  |  |  |
+| LOVE | control | ok | 45.0 | none | 55.0 |
 | JACK | evolving | ok | 47.0 | none | 53.0 |
 | JACK | control | ok | 44.0 | none | 56.0 |
 | OXM | evolving | ok | 46.0 | none | 54.0 |
@@ -37,8 +37,26 @@ None today: no name cleared the playbook's bar.
 | UEC | evolving | ok | 46.0 | none | 54.0 |
 | UEC | control | ok | 49.0 | none | 51.0 |
 
-## Problems
+## Comparison with stage E-P (read after the publish)
 
-- LOVE (control): unfinished; Google Trends answered HTTP 429 Too Many Requests at about 19:34 UTC on 2026-12-09, both to curl (trends.google.com/trends/api/explore) and to WebFetch (trends.google.com/trends/explore). It is a rate-limit refusal by the site, so it is reported under rule 7. My own WebSearch/WebFetch budget was never refused, and no other route was refused for a limit. The view below does not depend on search-interest data and nothing was guessed in its place. Only the search-interest series is missing. The caller decides whether that counts as unfinished.
+| ticker | H evolving p_up / action | H control p_up / action | E-P panel_pct_signed | E-P selected |
+|---|---|---|---|---|
+| LOVE | 54 / none | 45 / none | -29.9 | False |
+| JACK | 47 / none | 44 / none | -25.2 | False |
+| OXM | 46 / none | 47 / none | -81.2 | True |
+| FEIM | 57 / none | 56 / none | 98.2 | True |
+| DAKT | 53 / none | 52 / none | 56.5 | False |
+| ASYS | 56 / none | 56 / none | 52.5 | False |
+| MTN | 63 / none | 62 / none | 58.4 | False |
+| RENT | 47 / none | 47 / none | 30.4 | False |
+| VRA | 60 / none | 56 / none | 97.5 | True |
+| DLTH | 40 / none | 42 / none | -97.9 | True |
+| HOFT | 50 / none | 47 / none | 80.9 | True |
+| UEC | 46 / none | 49 / none | -2.1 | False |
+
+Where H (evolving) and E-P disagree in sign:
+
+- LOVE: H evolving leans up (p_up 54), E-P down (-29.9).
+- RENT: H evolving leans down (p_up 47), E-P up (30.4).
 
 This is a forecasting exercise over public information, not investment advice.
