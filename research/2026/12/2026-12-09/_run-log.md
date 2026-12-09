@@ -23,3 +23,7 @@
 ## Stage EU — published
 - Logged at 2026-12-08 15:06 UTC
 - 8/8 hunted and rankable, none above the 2.8 floor; panel 4/4 members, no name selected 3-of-4 (PCO 2/4, panel_pct 81 short). Note, scores, panel and handoff pushed to main (EARNINGS_DATA_BRANCH=main).
+
+## Stage E-P amc exit — 2026-12-09
+- Logged at 2026-12-09 14:07 UTC
+- Fired 14:06 UTC (09:06 ET). Guards: live exit 0, paper exit 0 (amc -> open as market DAY, matched on placement). Verify: live 21 legs all ok, paper 23 legs all ok, nothing UNFILLED, no rescues. Close --today-only: LIVE WOOF amc market DAY SENT 66802a2d-42e8-4739-83ff-b7277af0cdb9; PAPER WOOF amc market DAY SENT 96b20fb0-993f-4b66-875c-253e83b1ed6d (both from research/2026/12/2026-12-08/edge-panel). No bmo legs due today, no refusals.
