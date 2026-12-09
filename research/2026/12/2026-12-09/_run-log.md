@@ -73,3 +73,7 @@
 ## Holistic research — 2026-12-09 — STARTED
 - Logged at 2026-12-09 19:16 UTC
 - Stage H fired 19:16 UTC (14:16 ET). Plan: pick from E-P sweep, evolving hp.v5 + control hp.v1 per name, collect before 15:45 ET, then learning step. No orders.
+
+## Holistic research — names
+- Logged at 2026-12-09 19:17 UTC
+- 12 names from E-P sweep (shed 14), all on evolving hp.v5 + control hp.v1; 24 researchers in 3 waves of 8 (holistic-researcher found). Wave 1 (JACK OXM FEIM DAKT x2) launched ~19:19 UTC.
