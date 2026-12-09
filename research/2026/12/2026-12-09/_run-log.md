@@ -58,3 +58,7 @@
 ## Edge hunt (panel) — panel and note
 - Logged at 2026-12-09 18:47 UTC
 - Four judges on pinned models (opus5, opus55, sonnet55, fable51), no fallback, 20/20 coverage each on first pass. Selected at 80: FEIM L 98, DLTH S 98, VRA L 98, SKIL S 95 (not lendable at Alpaca), OXM S 81, HOFT L 81. Stage E dir absent (Routine stopped). Note written.
+
+## Edge hunt (panel) — step 6b book
+- Logged at 2026-12-09 18:49 UTC
+- 18:49 UTC (13:49 ET). Selected 6, SKIL dropped (not shortable at Alpaca), 5 sent on each account as 1% marketable DAY limits. LIVE: equity $2,892, FEIM L 12 @58.3975, VRA L 135 @5.1299, OXM S 17 @22.14, HOFT L 27 @13.9259 filled; DLTH S 178 working, 0 filled at status. PAPER: equity $22,008, FEIM L 110 @58.52, VRA L 1233 @5.13, OXM S 162 @22.11, HOFT L 254 @13.93 filled; DLTH S 540 (capacity-capped) working, 0 filled. DLTH unfilled at status on both: thin, short limit expires at the close if not filled. Books differ only in size. No refusals.
