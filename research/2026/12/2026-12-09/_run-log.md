@@ -42,3 +42,7 @@
 ## Edge hunt (panel) — wave 1
 - Logged at 2026-12-09 18:15 UTC
 - Sweep: 26 confirmed, 0 phantom, 1 unconfirmed (MEI: no company date; shed). Cap 20: shed by hunt_priority MEI (unconfirmed), AVGO 17, ADBE 21, LIVE 24, IMPP 27, COE 30, LITB 33 (option-chain exception not used: 14 of the 20 hunted carry chains). Hunting 20: amc JACK OXM FEIM DAKT ASYS MTN KEQU SPWH SKIL CULP DLHC; bmo LOVE RENT VRA DLTH HOFT UEC BIRK CIEN LEE. Wave 1 (8 amc): JACK OXM FEIM DAKT ASYS MTN KEQU SPWH. Sweep rows split into sweep-rows/<T>.json per name.
+
+## Edge hunt (panel v3b) — sweep and waves
+- Logged at 2026-12-09 18:22 UTC
+- Sweep: 27/27 confirmed, 0 phantom, MEI session unsettled (reaction lands Dec 10 either way). AVGO and CIEN baselines had bars_failed: HTTPError at the first seal and were re-sealed at ~18:30 UTC, after the sweep and BEFORE any searcher launched (AVGO impl 7.89%, CIEN 11.25%). Cap 20: shed 7 by hunt_priority — LITB, LIVE, COE, IMPP, KEQU, CULP, LEE — keeping ADBE, AVGO, CIEN (lowest priority but live option chains, per the skill's judgement rule). Hunting 12 amc (JACK OXM FEIM ASYS SKIL DAKT MEI SPWH MTN DLHC ADBE AVGO) then 8 bmo (LOVE VRA DLTH RENT HOFT BIRK UEC CIEN), max 6 searchers per turn, agent unpriced-searcher-v3b.
