@@ -39,3 +39,6 @@
 ## Edge hunt (panel v3b) — 2026-12-09 amc + 2026-12-10 bmo — STARTED
 - Logged at 2026-12-09 18:12 UTC
 - Fired 18:10 UTC (13:10 ET). 27 names in window (14 amc, 13 bmo), 27 baselines sealed in edge-panel-v3b/baselines. Plan: one edge-sweep, up to 20 unpriced-searcher-v3b (cap), amc first, max 6 per turn; 4 v3b judges; two panel_score calls; NO orders.
+## Edge hunt (panel) — wave 1
+- Logged at 2026-12-09 18:15 UTC
+- Sweep: 26 confirmed, 0 phantom, 1 unconfirmed (MEI: no company date; shed). Cap 20: shed by hunt_priority MEI (unconfirmed), AVGO 17, ADBE 21, LIVE 24, IMPP 27, COE 30, LITB 33 (option-chain exception not used: 14 of the 20 hunted carry chains). Hunting 20: amc JACK OXM FEIM DAKT ASYS MTN KEQU SPWH SKIL CULP DLHC; bmo LOVE RENT VRA DLTH HOFT UEC BIRK CIEN LEE. Wave 1 (8 amc): JACK OXM FEIM DAKT ASYS MTN KEQU SPWH. Sweep rows split into sweep-rows/<T>.json per name.
