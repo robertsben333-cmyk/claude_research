@@ -27,3 +27,7 @@
 ## Stage E-P amc exit — 2026-12-09
 - Logged at 2026-12-09 14:07 UTC
 - Fired 14:06 UTC (09:06 ET). Guards: live exit 0, paper exit 0 (amc -> open as market DAY, matched on placement). Verify: live 21 legs all ok, paper 23 legs all ok, nothing UNFILLED, no rescues. Close --today-only: LIVE WOOF amc market DAY SENT 66802a2d-42e8-4739-83ff-b7277af0cdb9; PAPER WOOF amc market DAY SENT 96b20fb0-993f-4b66-875c-253e83b1ed6d (both from research/2026/12/2026-12-08/edge-panel). No bmo legs due today, no refusals.
+
+## Stage EU — Europe researcher — STARTED
+- Logged at 2026-12-09 14:37 UTC
+- Fired 14:36 UTC 2026-12-09, sealing for event date 2026-12-10 (Thu). mode: IBKR via executor server, no broker call from this session. (Run dir: 2026-12-10/europe.)
