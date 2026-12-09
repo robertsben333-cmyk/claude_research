@@ -15,3 +15,7 @@
 ## Stage EU — wave 2 started
 - Logged at 2026-12-09 14:49 UTC
 - SREI landed: event_confirmed false (interims were 2026-11-26; 10 Dec is only an investor presentation). AFX launched while 4 wave-1 hunters run.
+
+## Stage EU — wave 1 landed
+- Logged at 2026-12-09 14:53 UTC
+- HDD -0.7, NCC -0.3, WOSG +0.7, 1SXP 0.0 (ad-hoc pre-released FY26 and FY27 guide on 12-08, -13.4%), SREI not an event. Wave 2 running: AFX DOU SYSR PUUILO.
