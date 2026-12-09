@@ -69,3 +69,7 @@
 ## Edge hunt (panel v3b) — published
 - Logged at 2026-12-09 19:04 UTC
 - Panel 4/4 judges (pinned models, 20/20 ids each). Own-history scoring selected 5: SKIL short 95, FEIM long 95, VRA long 94, ASYS long 86, CIEN long 82 (E-P scale: same five). vs stage E-P (its score file 18:45 UTC): 17 common names, selected overlap 3 (FEIM, SKIL, VRA), Spearman of panel_pct_signed +0.603. v3b fields present on 20/20 hunts. V2 and context written. No orders (none placed, no alpaca_trade.py call). Note at edge-panel-v3b/edge-note.md.
+
+## Holistic research — 2026-12-09 — STARTED
+- Logged at 2026-12-09 19:16 UTC
+- Stage H fired 19:16 UTC (14:16 ET). Plan: pick from E-P sweep, evolving hp.v5 + control hp.v1 per name, collect before 15:45 ET, then learning step. No orders.
