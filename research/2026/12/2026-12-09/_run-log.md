@@ -46,3 +46,7 @@
 ## Edge hunt (panel v3b) — sweep and waves
 - Logged at 2026-12-09 18:22 UTC
 - Sweep: 27/27 confirmed, 0 phantom, MEI session unsettled (reaction lands Dec 10 either way). AVGO and CIEN baselines had bars_failed: HTTPError at the first seal and were re-sealed at ~18:30 UTC, after the sweep and BEFORE any searcher launched (AVGO impl 7.89%, CIEN 11.25%). Cap 20: shed 7 by hunt_priority — LITB, LIVE, COE, IMPP, KEQU, CULP, LEE — keeping ADBE, AVGO, CIEN (lowest priority but live option chains, per the skill's judgement rule). Hunting 12 amc (JACK OXM FEIM ASYS SKIL DAKT MEI SPWH MTN DLHC ADBE AVGO) then 8 bmo (LOVE VRA DLTH RENT HOFT BIRK UEC CIEN), max 6 searchers per turn, agent unpriced-searcher-v3b.
+
+## Edge hunt (panel) — step 3u/3s
+- Logged at 2026-12-09 18:37 UTC
+- 20 of 20 searchers returned by 18:36 UTC (amc first; relaunched as slots freed, max 8 concurrent), hunt_status: 0 unfinished, none retried. 3s flatten: live account 0 positions held (closed); paper account 0 positions held (closed). No amc leg still held (WOOF left at the open via E-PX).
