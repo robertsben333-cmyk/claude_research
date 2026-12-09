@@ -50,3 +50,7 @@
 ## Edge hunt (panel) — step 3u/3s
 - Logged at 2026-12-09 18:37 UTC
 - 20 of 20 searchers returned by 18:36 UTC (amc first; relaunched as slots freed, max 8 concurrent), hunt_status: 0 unfinished, none retried. 3s flatten: live account 0 positions held (closed); paper account 0 positions held (closed). No amc leg still held (WOOF left at the open via E-PX).
+
+## Edge hunt (panel) — panel STARTED
+- Logged at 2026-12-09 18:37 UTC
+- 20 packs, four judges (opus5, opus55, sonnet55, fable51)
