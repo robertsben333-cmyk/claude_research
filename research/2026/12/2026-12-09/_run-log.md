@@ -85,3 +85,7 @@
 ## Holistic research — recommendations
 - Logged at 2026-12-09 19:40 UTC
 - 24 of 24 hunts ok after LOVE control relaunch (p_up 45, search complete). 0 recommendations on hp.v5. E-P comparison appended to note.md.
+
+## Holistic research — learning step
+- Logged at 2026-12-09 19:41 UTC
+- gate closed: hp.v5 has 25/30 resolved names, 3/3 run days; drift alarm off (60 recent pairs, diff -0.005, t -0.73). Reflector not launched. Tomorrow runs hp.v5.
