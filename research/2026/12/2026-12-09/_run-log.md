@@ -54,3 +54,7 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-09 18:37 UTC
 - 20 packs, four judges (opus5, opus55, sonnet55, fable51)
+
+## Edge hunt (panel) — panel and note
+- Logged at 2026-12-09 18:47 UTC
+- Four judges on pinned models (opus5, opus55, sonnet55, fable51), no fallback, 20/20 coverage each on first pass. Selected at 80: FEIM L 98, DLTH S 98, VRA L 98, SKIL S 95 (not lendable at Alpaca), OXM S 81, HOFT L 81. Stage E dir absent (Routine stopped). Note written.
