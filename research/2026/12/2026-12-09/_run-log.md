@@ -62,3 +62,6 @@
 ## Edge hunt (panel) — step 6b book
 - Logged at 2026-12-09 18:49 UTC
 - 18:49 UTC (13:49 ET). Selected 6, SKIL dropped (not shortable at Alpaca), 5 sent on each account as 1% marketable DAY limits. LIVE: equity $2,892, FEIM L 12 @58.3975, VRA L 135 @5.1299, OXM S 17 @22.14, HOFT L 27 @13.9259 filled; DLTH S 178 working, 0 filled at status. PAPER: equity $22,008, FEIM L 110 @58.52, VRA L 1233 @5.13, OXM S 162 @22.11, HOFT L 254 @13.93 filled; DLTH S 540 (capacity-capped) working, 0 filled. DLTH unfilled at status on both: thin, short limit expires at the close if not filled. Books differ only in size. No refusals.
+## Edge hunt (panel v3b) — panel STARTED
+- Logged at 2026-12-09 18:54 UTC
+- 20 hunts in, all search_complete, all 20 carry expectations, next_guide and evidence_type on every item (no fallback used, no relaunch). edge_score: 20 rankable, 4 clear the 2.8 floor (VRA, FEIM, ASYS, SKIL). Packs built; four v3b judges next.
