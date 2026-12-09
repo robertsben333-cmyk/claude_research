@@ -65,3 +65,7 @@
 ## Edge hunt (panel v3b) — panel STARTED
 - Logged at 2026-12-09 18:54 UTC
 - 20 hunts in, all search_complete, all 20 carry expectations, next_guide and evidence_type on every item (no fallback used, no relaunch). edge_score: 20 rankable, 4 clear the 2.8 floor (VRA, FEIM, ASYS, SKIL). Packs built; four v3b judges next.
+
+## Edge hunt (panel v3b) — published
+- Logged at 2026-12-09 19:04 UTC
+- Panel 4/4 judges (pinned models, 20/20 ids each). Own-history scoring selected 5: SKIL short 95, FEIM long 95, VRA long 94, ASYS long 86, CIEN long 82 (E-P scale: same five). vs stage E-P (its score file 18:45 UTC): 17 common names, selected overlap 3 (FEIM, SKIL, VRA), Spearman of panel_pct_signed +0.603. v3b fields present on 20/20 hunts. V2 and context written. No orders (none placed, no alpaca_trade.py call). Note at edge-panel-v3b/edge-note.md.
