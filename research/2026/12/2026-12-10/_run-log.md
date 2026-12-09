@@ -19,3 +19,7 @@
 ## Stage EU — wave 1 landed
 - Logged at 2026-12-09 14:53 UTC
 - HDD -0.7, NCC -0.3, WOSG +0.7, 1SXP 0.0 (ad-hoc pre-released FY26 and FY27 guide on 12-08, -13.4%), SREI not an event. Wave 2 running: AFX DOU SYSR PUUILO.
+
+## Stage EU — panel STARTED
+- Logged at 2026-12-09 14:58 UTC
+- 9 hunted, 8 rankable (SREI no event), none above the 2.8 floor. 8 packs, four judges (-intl-).
