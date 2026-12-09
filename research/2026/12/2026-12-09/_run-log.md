@@ -77,3 +77,7 @@
 ## Holistic research — names
 - Logged at 2026-12-09 19:17 UTC
 - 12 names from E-P sweep (shed 14), all on evolving hp.v5 + control hp.v1; 24 researchers in 3 waves of 8 (holistic-researcher found). Wave 1 (JACK OXM FEIM DAKT x2) launched ~19:19 UTC.
+
+## Holistic research — researchers
+- Logged at 2026-12-09 19:36 UTC
+- 23 of 24 hunts in by 19:38 UTC. LOVE control came back search_complete:false (Google Trends 429, a site limit); relaunched once at ~19:39 UTC.
