@@ -65,3 +65,7 @@
 ## Edge hunt (panel) — step 6b buy
 - Logged at 2026-12-10 18:31 UTC
 - 18:31 UTC, 149 min to the close. LIVE: equity $3,315, plan: no name at panel_pct >= 80 and none at 70-79 (top RH 55.5), nothing sent; account all cash. PAPER: equity $25,037, same plan, nothing sent; all cash. No orders, no unfilled entries. Note: the priced_in.py chart-without-crumb patch used to seal today's baselines was lost in a rebase and is NOT on main; re-apply if getcrumb keeps returning 429.
+
+## Edge hunt (panel v3b) — panel STARTED
+- Logged at 2026-12-10 18:43 UTC
+- 8 of 8 searchers returned complete (search_complete true, 0 unfinished, 0 retried), all 8 hunts carry expectations, next_guide and evidence_type on every finding. edge_score: 8 rankable, 0 clear the 2.8 floor. V2 run before the first print. 8 packs, four v3b judges.
