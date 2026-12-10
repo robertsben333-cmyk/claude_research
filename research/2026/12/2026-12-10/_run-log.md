@@ -57,3 +57,7 @@
 ## Edge hunt (panel v3b) — sweep
 - Logged at 2026-12-10 18:26 UTC
 - Baselines sealed for all 8 after Yahoo 429 retries (COST/PL/RH resealed 18:2x UTC; the sweep read COST/PL/RH while still bars_failed, so its baseline_history_trustworthy=false on those three reflects the missing file, not a bad history). Sweep: 8 of 8 confirmed, 0 phantom, MITK and CMTL session unsettled (both read amc on balance). Hunting all 8: wave 1 LAKE SFIX MITK RH CMTL PL, wave 2 COST JOUT (max 6 searchers a turn). None shed.
+
+## Edge hunt (panel) — panel and note
+- Logged at 2026-12-10 18:29 UTC
+- Panel 4/4 members on pinned models (opus5, opus55, sonnet55, fable51), 7 of 7 ids each. Top panel_pct RH 56 long; none >= 80, none 70-79: no book, top-up not applicable. Stage E edge/ absent (Routine stopped): no comparison. Note published.
