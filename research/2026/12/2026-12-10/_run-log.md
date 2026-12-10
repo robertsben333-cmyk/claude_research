@@ -69,3 +69,7 @@
 ## Edge hunt (panel v3b) — panel STARTED
 - Logged at 2026-12-10 18:43 UTC
 - 8 of 8 searchers returned complete (search_complete true, 0 unfinished, 0 retried), all 8 hunts carry expectations, next_guide and evidence_type on every finding. edge_score: 8 rankable, 0 clear the 2.8 floor. V2 run before the first print. 8 packs, four v3b judges.
+
+## Edge hunt (panel v3b) — done
+- Logged at 2026-12-10 18:49 UTC
+- Four v3b judges ran on pinned models (opus5, opus55, sonnet55, fable51), 8 of 8 ids each. panel_score dry-run on E-P scale -> edge-scores-panel-epscale.json; own history (panel-history-v3b.json, 32 sizes appended) -> edge-scores-panel.json. Selected: PL short (panel_pct 82). E-P (same day) selected none; 7 names both ranked (CMTL not hunted by E-P), Spearman rho of panel_pct_signed 0.286; sides differ on SFIX and COST. V2 and edge_context run. No orders, no alpaca_trade.py call.
