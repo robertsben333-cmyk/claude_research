@@ -35,3 +35,7 @@
 ## Stage E-P amc exit — 2026-12-10
 - Logged at 2026-12-10 14:07 UTC
 - Fired 14:06 UTC / 09:06 ET. Guards: live and paper both exit 0 (amc -> open as market DAY, matched on placement). verify --fix: live 22 exit legs all filled, paper 24 exit legs all filled; nothing UNFILLED, no rescues. close --today-only, LIVE: FEIM amc SELL market DAY SENT 4f283482-10a1-407a-927e-5108e2ed9228; OXM amc SELL market DAY SENT 31ab661c-4320-4131-9c6a-16454adaf4f6. PAPER: FEIM amc DAY SENT 68b46416-36c3-4a58-8a39-e245ca239c92; OXM amc DAY SENT af385b53-b301-4d16-bc34-ba13e6220b4c. Refused on both accounts (correct): DLTH, VRA, HOFT (bmo, 2026-12-09 run) — market placement while the market is closed; they exit on stage E-P's own run. All orders queued for the 09:30 ET open; fills not awaited.
+
+## Edge hunt (panel) — 2026-12-10 amc + 2026-12-11 bmo — STARTED
+- Logged at 2026-12-10 18:13 UTC
+- Fired 18:07 UTC / 13:07 ET. Window: 8 names (COST PL RH MITK SFIX LAKE CMTL amc 12-10; JOUT bmo 12-11). Thin day (<10): session_resolve.py on 30 time-not-supplied rows killed 0, announced 0, carried 30 — none added (no company announcement; withholding --include-unknown per skill). Baselines sealed 18:15 UTC. Yahoo getcrumb answered 429 all run while the chart endpoint answered 200: priced_in.py patched to read chart bars without the crumb, so every baseline has spot/history but NO option chain (implied move unavailable, lean falls back to -0.05 x run-up). Plan: 1 edge-sweep, then up to 8 searchers in one wave (amc first), 4 judges.
