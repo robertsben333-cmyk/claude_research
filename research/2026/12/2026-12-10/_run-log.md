@@ -85,3 +85,7 @@
 ## Holistic research — wave 2
 - Logged at 2026-12-10 19:21 UTC
 - 19:21Z 5 of 8 wave-1 back (MITK x2, PL x2, SFIX evolving). Launched RH x2, COST x2, JOUT evolving; JOUT control waits on the 8-subagent concurrency limit.
+
+## Holistic research — research done
+- Logged at 2026-12-10 19:30 UTC
+- 19:30Z 14/14 hunts ok, 0 recommendations; published 14:28 ET. resolve: 24 new name-arms. Gate OPEN (hp.v5 37 names/4 days), no drift alarm; holistic-reflector launched.
