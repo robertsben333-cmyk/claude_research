@@ -46,3 +46,11 @@
 ## Edge hunt (panel v3b) — 2026-12-10 amc + 2026-12-11 bmo — STARTED
 - Logged at 2026-12-10 18:18 UTC
 - Fired 18:11 UTC (13:11 ET). Window: 8 names (COST PL RH MITK SFIX LAKE CMTL amc 12-10, JOUT bmo 12-11). session_resolve on the 30 time-not-supplied rows: 1 killed, 29 carried, 0 confirmed by press release; not hunted (thin day checked). Baselines: Yahoo chart answered 429 for COST/PL/RH on three tries (stages E-P/E-PF fetching the same afternoon); retrying. Plan: 1 edge-sweep, up to 8 unpriced-searcher-v3b, 4 panel-judge-v3b-*. No orders.
+
+## Edge hunt (panel) — step 3s sell
+- Logged at 2026-12-10 18:23 UTC
+- All 7 searchers returned by 18:22 UTC, all search_complete (hunt_status: 0 unfinished of 7). LIVE flatten: held DLTH -178 (+13.92%), HOFT 27 (-13.47%), VRA 135 (+16.57%) — all bmo legs of the 12-09 run, closed; account flat. PAPER flatten: held DLTH -540 (+13.80%), HOFT 254 (-13.50%), VRA 1233 (+16.64%), closed; account flat. No amc leg still held (FEIM, OXM went at the open via E-PX).
+
+## Edge hunt (panel) — panel STARTED
+- Logged at 2026-12-10 18:23 UTC
+- 7 packs, four judges
