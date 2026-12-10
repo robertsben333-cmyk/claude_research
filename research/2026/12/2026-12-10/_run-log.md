@@ -73,3 +73,7 @@
 ## Edge hunt (panel v3b) — done
 - Logged at 2026-12-10 18:49 UTC
 - Four v3b judges ran on pinned models (opus5, opus55, sonnet55, fable51), 8 of 8 ids each. panel_score dry-run on E-P scale -> edge-scores-panel-epscale.json; own history (panel-history-v3b.json, 32 sizes appended) -> edge-scores-panel.json. Selected: PL short (panel_pct 82). E-P (same day) selected none; 7 names both ranked (CMTL not hunted by E-P), Spearman rho of panel_pct_signed 0.286; sides differ on SFIX and COST. V2 and edge_context run. No orders, no alpaca_trade.py call.
+
+## Holistic research — 2026-12-10 — STARTED
+- Logged at 2026-12-10 19:16 UTC
+- 14:17 ET. Pick from E-P sweep, two arms (hp.v5 evolving, hp.v1 control) per name, collect by 15:45 ET, then learning step (gate 25/30 names, 3/3 days).
