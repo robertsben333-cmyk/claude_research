@@ -81,3 +81,7 @@
 ## Holistic research — wave 1
 - Logged at 2026-12-10 19:17 UTC
 - 19:17Z launched 8 holistic-researcher (native agent): LAKE SFIX MITK PL x evolving/control. Wave 2 (RH COST JOUT x2) next turn.
+
+## Holistic research — wave 2
+- Logged at 2026-12-10 19:21 UTC
+- 19:21Z 5 of 8 wave-1 back (MITK x2, PL x2, SFIX evolving). Launched RH x2, COST x2, JOUT evolving; JOUT control waits on the 8-subagent concurrency limit.
