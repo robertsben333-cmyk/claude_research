@@ -89,3 +89,7 @@
 ## Holistic research — research done
 - Logged at 2026-12-10 19:30 UTC
 - 19:30Z 14/14 hunts ok, 0 recommendations; published 14:28 ET. resolve: 24 new name-arms. Gate OPEN (hp.v5 37 names/4 days), no drift alarm; holistic-reflector launched.
+
+## Holistic research — learning step
+- Logged at 2026-12-10 19:30 UTC
+- gate open (hp.v5 37/30 names, 4/3 days), no drift alarm; reflector: keep (no ops); revise logged; tomorrow runs hp.v5.
