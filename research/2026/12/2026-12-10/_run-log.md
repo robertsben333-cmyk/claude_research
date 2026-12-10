@@ -39,3 +39,7 @@
 ## Edge hunt (panel) — 2026-12-10 amc + 2026-12-11 bmo — STARTED
 - Logged at 2026-12-10 18:13 UTC
 - Fired 18:07 UTC / 13:07 ET. Window: 8 names (COST PL RH MITK SFIX LAKE CMTL amc 12-10; JOUT bmo 12-11). Thin day (<10): session_resolve.py on 30 time-not-supplied rows killed 0, announced 0, carried 30 — none added (no company announcement; withholding --include-unknown per skill). Baselines sealed 18:15 UTC. Yahoo getcrumb answered 429 all run while the chart endpoint answered 200: priced_in.py patched to read chart bars without the crumb, so every baseline has spot/history but NO option chain (implied move unavailable, lean falls back to -0.05 x run-up). Plan: 1 edge-sweep, then up to 8 searchers in one wave (amc first), 4 judges.
+
+## Edge hunt (panel) — wave 1
+- Logged at 2026-12-10 18:16 UTC
+- Sweep 18:16 UTC: 7 of 8 confirmed (LAKE SFIX MITK PL RH JOUT COST; MITK session unsettled, amc likely), CMTL not confirmed (calendar row likely a vendor projection) and not hunted. 7 searchers launched in one wave (amc first, then JOUT bmo); none shed.
