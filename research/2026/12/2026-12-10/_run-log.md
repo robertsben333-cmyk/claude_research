@@ -54,3 +54,6 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-10 18:23 UTC
 - 7 packs, four judges
+## Edge hunt (panel v3b) — sweep
+- Logged at 2026-12-10 18:26 UTC
+- Baselines sealed for all 8 after Yahoo 429 retries (COST/PL/RH resealed 18:2x UTC; the sweep read COST/PL/RH while still bars_failed, so its baseline_history_trustworthy=false on those three reflects the missing file, not a bad history). Sweep: 8 of 8 confirmed, 0 phantom, MITK and CMTL session unsettled (both read amc on balance). Hunting all 8: wave 1 LAKE SFIX MITK RH CMTL PL, wave 2 COST JOUT (max 6 searchers a turn). None shed.
