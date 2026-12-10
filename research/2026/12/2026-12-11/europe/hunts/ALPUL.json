@@ -1,0 +1,49 @@
+{
+  "ticker": "ALPUL",
+  "market": "FR",
+  "expected_move_pct": 0.0,
+  "conviction_note": "Phantom date. The issuer's own Q2 2026/27 revenue release (AMF flux, 2026-10-22) schedules H1 2026/27 results for 16 December 2026 after the close. Nothing is scheduled for 2026-12-11, and the AMF flux (current to 2026-12-10 10:42 UTC) holds no Pullup filing after 22 October. So there is no print in the close(12-10) -> close(12-11) window: findings are empty, expected 0, p_up 50, and abs_move is an ordinary-session scale (20d realised vol of 43.4% annualised, about 2.7% a day).",
+  "print_vs_bar_pct": 0.0,
+  "abs_move_pct": 2.7,
+  "p_up": 50,
+  "already_public": [
+    {"what": "Q2 2026/27 revenue EUR 57.0m (+7.0%) and H1 2026/27 revenue EUR 101.5m (-23.5%; deferred revenue EUR 2.7m vs 16.1m a year earlier), unaudited. Results date given in the same release: 16 Dec 2026, after the close", "date": "2026-10-22", "source": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ACT/2026/10/FCACT081956_20261022.pdf"},
+    {"what": "English version of the same release: 'Upcoming event: 2026/27 first-half earnings on December 16, 2026 (after market close)'", "date": "2026-10-22", "source": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ACT/2026/10/FCACT081955_20261022.pdf"}
+  ],
+  "new_in_release": [
+    {"line": "other", "expect": "No release in this window. The H1 2026/27 results land 2026-12-16 after the close, outside the window"}
+  ],
+  "bar": "no event in window, so no bar applies",
+  "event_confirmed": false,
+  "session_check": "amc. The issuer files after the Paris close: every recent AMF filing is stamped 15:40-16:45 UTC (17:45 Paris), including H1 2025/26 results (2025-12-09 16:45 UTC) and Q2 2026/27 revenue (2026-10-22 15:45 UTC). The next results are announced as '16 décembre 2026 (après bourse)'. That puts the reaction on 2026-12-17, not inside the 2026-12-11 window. Sources: https://fr.ftp.opendatasoft.com/datadila/INFOFI/ACT/2026/10/FCACT081956_20261022.pdf ; https://www.info-financiere.gouv.fr/api/explore/v2.1/catalog/datasets/flux-amf-new-prod/records?where=identificationsociete_iso_cd_isi%3D%22FR0012419307%22&order_by=uin_dat_amf%20desc",
+  "positioning_check": "The AMF positions courtes nettes register was read as of 2026-12-08 (covered: true) and does not name Pullup, so short_ratio_pct 0.0 with change 0.0. That zero is the 0.5% truncation floor, not a measurement (anchor_covered: false). There is no positioning anchor, and priced_lean_pct +0.70 comes entirely from the run-up term (20d -14.1%, 60d -32.2%).",
+  "findings": [],
+  "outside_window": [
+    {"finding": "H1 2026/27 results (comptes semestriels) scheduled 16 Dec 2026 after the close, reaction 17 Dec. Revenue for the half is already public (EUR 101.5m, -23.5%), so the new lines will be margins/EBITA, cash and any FY 2026/27 outlook statement. CEO already flagged that 'le lancement de Resonance : A Plague Tale Legacy n'a pas été aussi dynamique qu'espéré'. Not hunted, because it is outside this window", "expected_impact_pct": 0.0, "resolves_by": "2026-12-17", "source": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ACT/2026/10/FCACT081956_20261022.pdf"}
+  ],
+  "searched_and_found_nothing": [
+    "AMF regulated-information flux (info-financiere.gouv.fr) by ISIN FR0012419307: the last Pullup filing is 2026-10-22, with nothing dated 2026-11 or 2026-12 although the flux is current to 2026-12-10 10:42 UTC",
+    "Company site pullupent.com: 301 redirect, and no agenda text retrieved",
+    "WebSearch 'Pullup Entertainment résultats semestriels 2026/27 16 décembre 2026' and 'Pullup Entertainment décembre 2026': both confirm 16 Dec after the close (ABC Bourse relay of the Q2 release), and neither shows a date change or any 10-11 Dec item",
+    "Les Echos, Investir, Boursier.com, Zonebourse, actusnews: known 403, not retried"
+  ],
+  "rejected_candidates": [
+    {"candidate": "H1 revenue -23.5% and Q2 +7.0%, plus the CEO's remark that the Resonance: A Plague Tale Legacy launch underperformed", "source": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ACT/2026/10/FCACT081956_20261022.pdf", "reason": "outside_window", "detail": "It bears on the H1 results print of 2026-12-16 after the close. There is no print in the 2026-12-11 window, and the figures have been public since 2026-10-22"}
+  ],
+  "baseline_tension": "None to resolve: with no event in the window there is nothing to set against the lean (+0.70, run-up driven) or the -14% 20-day run-up.",
+  "language_note": [
+    "The French original of the issuer's release carries the CEO's admission that the new A Plague Tale opus launch was 'pas été aussi dynamique qu'espéré'. It decides nothing here, because the event is outside the window",
+    "On the event-date question itself, the English and French releases carry the same 16 Dec after-close date: nothing the English sources did not already carry"
+  ],
+  "pre_lessons": {
+    "impact_sum_pct": 0.0,
+    "expected_move_pct": 0.0,
+    "print_vs_bar_pct": 0.0,
+    "abs_move_pct": 2.7,
+    "p_up": 50,
+    "findings_count": 0,
+    "sizes_pct": []
+  },
+  "lessons_applied": ["nothing changed: the event is not in the window, so there was nothing for the file to resize or reselect. Its session rule is applied by opening session_check with the verdict and a timestamped URL"],
+  "sources_used": 5
+}
