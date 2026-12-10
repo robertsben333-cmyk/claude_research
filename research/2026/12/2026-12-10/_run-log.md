@@ -31,3 +31,7 @@
 ## Stage EU — published
 - Logged at 2026-12-09 15:03 UTC
 - 9 hunted, 8 rankable (SREI: no release, interims were 26 Nov), none above the 2.8 floor; panel 4/4 members, AFX and DOU selected 4 of 4 (short). Note, scores, panel and handoff pushed to main (EARNINGS_DATA_BRANCH=main).
+
+## Stage E-P amc exit — 2026-12-10
+- Logged at 2026-12-10 14:07 UTC
+- Fired 14:06 UTC / 09:06 ET. Guards: live and paper both exit 0 (amc -> open as market DAY, matched on placement). verify --fix: live 22 exit legs all filled, paper 24 exit legs all filled; nothing UNFILLED, no rescues. close --today-only, LIVE: FEIM amc SELL market DAY SENT 4f283482-10a1-407a-927e-5108e2ed9228; OXM amc SELL market DAY SENT 31ab661c-4320-4131-9c6a-16454adaf4f6. PAPER: FEIM amc DAY SENT 68b46416-36c3-4a58-8a39-e245ca239c92; OXM amc DAY SENT af385b53-b301-4d16-bc34-ba13e6220b4c. Refused on both accounts (correct): DLTH, VRA, HOFT (bmo, 2026-12-09 run) — market placement while the market is closed; they exit on stage E-P's own run. All orders queued for the 09:30 ET open; fills not awaited.
