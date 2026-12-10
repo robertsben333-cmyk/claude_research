@@ -77,3 +77,7 @@
 ## Holistic research — 2026-12-10 — STARTED
 - Logged at 2026-12-10 19:16 UTC
 - 14:17 ET. Pick from E-P sweep, two arms (hp.v5 evolving, hp.v1 control) per name, collect by 15:45 ET, then learning step (gate 25/30 names, 3/3 days).
+
+## Holistic research — wave 1
+- Logged at 2026-12-10 19:17 UTC
+- 19:17Z launched 8 holistic-researcher (native agent): LAKE SFIX MITK PL x evolving/control. Wave 2 (RH COST JOUT x2) next turn.
