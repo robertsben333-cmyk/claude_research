@@ -43,3 +43,6 @@
 ## Edge hunt (panel) — wave 1
 - Logged at 2026-12-10 18:16 UTC
 - Sweep 18:16 UTC: 7 of 8 confirmed (LAKE SFIX MITK PL RH JOUT COST; MITK session unsettled, amc likely), CMTL not confirmed (calendar row likely a vendor projection) and not hunted. 7 searchers launched in one wave (amc first, then JOUT bmo); none shed.
+## Edge hunt (panel v3b) — 2026-12-10 amc + 2026-12-11 bmo — STARTED
+- Logged at 2026-12-10 18:18 UTC
+- Fired 18:11 UTC (13:11 ET). Window: 8 names (COST PL RH MITK SFIX LAKE CMTL amc 12-10, JOUT bmo 12-11). session_resolve on the 30 time-not-supplied rows: 1 killed, 29 carried, 0 confirmed by press release; not hunted (thin day checked). Baselines: Yahoo chart answered 429 for COST/PL/RH on three tries (stages E-P/E-PF fetching the same afternoon); retrying. Plan: 1 edge-sweep, up to 8 unpriced-searcher-v3b, 4 panel-judge-v3b-*. No orders.
