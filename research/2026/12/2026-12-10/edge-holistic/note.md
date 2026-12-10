@@ -28,3 +28,23 @@ None today: no name cleared the playbook's bar.
 | COST | control | ok | 51.0 | none | 51.0 |
 
 This is a forecasting exercise over public information, not investment advice.
+
+## Comparison with stage E-P (read after the publish)
+
+| ticker | H evolving p_up / action | H control p_up / action | E-P panel_pct_signed | E-P selected |
+| --- | --- | --- | --- | --- |
+| LAKE | 38 / none | 45 / none | 42.6 | False |
+| SFIX | 56 / none | 48 / none | 43.9 | False |
+| MITK | 46 / none | 50 / none | 29.1 | False |
+| PL | 55 / none | 53 / none | -7.5 | False |
+| RH | 48 / none | 57 / none | 55.5 | False |
+| JOUT | 42 / none | 45 / none | 25.1 | False |
+| COST | 52 / none | 51 / none | 2.4 | False |
+
+Sign disagreements (evolving arm vs E-P):
+
+- LAKE: H evolving leans down (p_up 38), E-P up (panel_pct_signed 42.6).
+- MITK: H evolving leans down (p_up 46), E-P up (panel_pct_signed 29.1).
+- PL: H evolving leans up (p_up 55), E-P down (panel_pct_signed -7.5).
+- RH: H evolving leans down (p_up 48), E-P up (panel_pct_signed 55.5).
+- JOUT: H evolving leans down (p_up 42), E-P up (panel_pct_signed 25.1).
