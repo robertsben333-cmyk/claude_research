@@ -71,3 +71,7 @@
 ## Edge hunt (panel v3b) — panel and note
 - Logged at 2026-12-11 18:28 UTC
 - Panel 4/4 v3b judges on pinned models. ZDGE panel_pct 37 short (E-P scale 37), not selected; opus5 52S opus55 60S sonnet55 32L fable51 66S. Stage E-P: 58 short, not selected. Overlap of selected sets: both empty; rho undefined on 1 name. No orders (stage places none). Note published.
+
+## Holistic research — 2026-12-11 — STARTED
+- Logged at 2026-12-11 19:16 UTC
+- 14:17 ET fire. 1 name from E-P sweep (ZDGE bmo 2026-12-14), playbook hp.v5 + control hp.v1; 2 holistic-researchers, then learning step (gate open 37/30, 4/3).
