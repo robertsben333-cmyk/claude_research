@@ -55,3 +55,11 @@
 ## Edge hunt (panel) — step 6b buy
 - Logged at 2026-12-11 18:18 UTC
 - 18:19 UTC, 161 min to the close. LIVE: equity $3,315, plan: ZDGE 58.2 at or below the 60 zero point, no name >= 80 or 70-79, nothing sent; all cash. PAPER: equity $25,037, same plan, nothing sent; all cash. No orders, no unfilled entries. DONE.
+
+## Edge hunt (panel v3b) — 2026-12-11 amc + 2026-12-14 bmo — STARTED
+- Logged at 2026-12-11 18:17 UTC
+- Window has 1 timed name (ZDGE bmo 12-14, baseline sealed after two Yahoo crumb 429s). Thin day, so the 20 time-not-supplied rows were checked with session_resolve.py: 2 killed (CBAT, PFX already reported), 0 confirmed by press release, 18 carried. None of the 18 carried rows is confirmed by any source (cadence priors only; the TRT rule), so they stay out, as in stage E-P: the sweep runs on the one timed name. No orders, no shadow ledger.
+
+## Edge hunt (panel v3b) — sweep
+- Logged at 2026-12-11 18:20 UTC
+- Sweep: 1 of 1 confirmed (ZDGE bmo 2026-12-14, company release 2026-12-03, session confirmed). 1 searcher (unpriced-searcher-v3b) launched; none shed.
