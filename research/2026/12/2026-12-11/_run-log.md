@@ -47,3 +47,7 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-11 18:16 UTC
 - 1 pack, four judges
+
+## Edge hunt (panel) — panel and note
+- Logged at 2026-12-11 18:18 UTC
+- Panel 4/4 members on pinned models (opus5, opus55, sonnet55, fable51), 1 of 1 ids each. ZDGE panel_pct 58 short: none >= 80, none 70-79: no book, top-up not applicable. Stage E edge/ absent (Routine stopped): no comparison. Note published.
