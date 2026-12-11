@@ -27,3 +27,7 @@
 ## Stage EU — Europe researcher — DONE
 - Logged at 2026-12-10 14:50 UTC
 - 1 name hunted, 0 ranked. Yahoo calendar unavailable all ten markets; bankier 403. Publishing to main with EARNINGS_DATA_BRANCH=main.
+
+## Stage E-P amc exit — 2026-12-11
+- Logged at 2026-12-11 14:07 UTC
+- Fired 14:06 UTC (09:06 ET). Guards: live and paper both exit 0 (amc_open, amc -> open as day, matched on placement). verify --fix --submit: live 24 exit legs all ok, paper 26 all ok; nothing UNFILLED, no rescues. close --today-only --submit: live (20 runs) and paper (39 runs) sent nothing and refused nothing, because no edge-panel leg has an exit date of 2026-12-11. The 2026-12-10 E-P run bought nothing on either account (entries empty; its step 3s flattened DLTH, HOFT and VRA).
