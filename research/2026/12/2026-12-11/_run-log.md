@@ -31,3 +31,7 @@
 ## Stage E-P amc exit — 2026-12-11
 - Logged at 2026-12-11 14:07 UTC
 - Fired 14:06 UTC (09:06 ET). Guards: live and paper both exit 0 (amc_open, amc -> open as day, matched on placement). verify --fix --submit: live 24 exit legs all ok, paper 26 all ok; nothing UNFILLED, no rescues. close --today-only --submit: live (20 runs) and paper (39 runs) sent nothing and refused nothing, because no edge-panel leg has an exit date of 2026-12-11. The 2026-12-10 E-P run bought nothing on either account (entries empty; its step 3s flattened DLTH, HOFT and VRA).
+
+## Edge hunt (panel) — 2026-12-11 amc + 2026-12-14 bmo — STARTED
+- Logged at 2026-12-11 18:08 UTC
+- Fired 18:07 UTC / 13:07 ET (Fri). Window: 1 name (ZDGE bmo 12-14) of 30 calendar rows. Thin day (<10): session_resolve.py on 20 time-not-supplied rows killed 1, announced 0, carried 19 — none added (no company announcement; withholding --include-unknown per skill, as on 12-10). Baseline sealed 18:12 UTC (no option chain; expected move historical). Plan: 1 edge-sweep, then at most 1 searcher, 4 judges.
