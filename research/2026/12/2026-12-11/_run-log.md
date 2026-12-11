@@ -35,3 +35,7 @@
 ## Edge hunt (panel) — 2026-12-11 amc + 2026-12-14 bmo — STARTED
 - Logged at 2026-12-11 18:08 UTC
 - Fired 18:07 UTC / 13:07 ET (Fri). Window: 1 name (ZDGE bmo 12-14) of 30 calendar rows. Thin day (<10): session_resolve.py on 20 time-not-supplied rows killed 1, announced 0, carried 19 — none added (no company announcement; withholding --include-unknown per skill, as on 12-10). Baseline sealed 18:12 UTC (no option chain; expected move historical). Plan: 1 edge-sweep, then at most 1 searcher, 4 judges.
+
+## Edge hunt (panel) — wave 1
+- Logged at 2026-12-11 18:10 UTC
+- Sweep 18:14 UTC: 1 of 1 confirmed (ZDGE bmo 2026-12-14, company release of 2026-12-03, session confirmed). 1 searcher launched; none shed.
