@@ -75,3 +75,7 @@
 ## Holistic research — 2026-12-11 — STARTED
 - Logged at 2026-12-11 19:16 UTC
 - 14:17 ET fire. 1 name from E-P sweep (ZDGE bmo 2026-12-14), playbook hp.v5 + control hp.v1; 2 holistic-researchers, then learning step (gate open 37/30, 4/3).
+
+## Holistic research — learning step
+- Logged at 2026-12-11 19:24 UTC
+- Resolved 14 new name-arms (10 pending). Gate OPEN: hp.v5 44/30 names, 5/3 days; no drift alarm (60 pairs, diff -0.003, t -0.45). Reflector: keep, no ops (one new day, paired Brier vs control -0.006, t -0.77). Tomorrow's run uses hp.v5.
