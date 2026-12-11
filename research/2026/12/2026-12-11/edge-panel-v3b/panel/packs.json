@@ -1,0 +1,400 @@
+[
+ {
+  "id": "us/2026-12-11/ZDGE",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "ZDGE",
+   "event_date": "2026-12-14",
+   "session": "bmo",
+   "as_of_utc": "2026-12-11T18:17:20+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-12-11",
+    "spot": 2.31,
+    "run_up_5d_pct": -4.94,
+    "run_up_20d_pct": -17.5,
+    "pct_from_52w_high": -44.47,
+    "pct_from_52w_low": 4.05,
+    "realised_vol_20d_annualised_pct": 50.4,
+    "avg_volume_20d": 108639
+   },
+   "cik": "0001667313",
+   "history": {
+    "moves": [
+     {
+      "event_date": "2026-10-26",
+      "session": "amc",
+      "move_pct": -7.25
+     },
+     {
+      "event_date": "2026-06-11",
+      "session": "amc",
+      "move_pct": 25.68
+     },
+     {
+      "event_date": "2026-03-12",
+      "session": "amc",
+      "move_pct": -14.47
+     },
+     {
+      "event_date": "2025-12-12",
+      "session": "bmo",
+      "move_pct": 14.4,
+      "session_conflict": {
+       "tagged_session": "bmo",
+       "volume_says": "bmo",
+       "event_day_volume": 51163100,
+       "next_day_volume": 1432200,
+       "median_20d_before": 46800,
+       "move_as_tagged_pct": 14.4,
+       "move_if_bmo_pct": 14.4,
+       "note": "the event date carries the volume spike, so the market reacted on that date and the print was bmo. If tagged amc, the recorded move is the day-after give-back and may carry the wrong sign."
+      }
+     },
+     {
+      "event_date": "2025-10-28",
+      "session": "bmo",
+      "move_pct": -24.27
+     },
+     {
+      "event_date": "2025-06-12",
+      "session": "amc",
+      "move_pct": -0.71,
+      "session_conflict": {
+       "tagged_session": "amc",
+       "volume_says": "bmo",
+       "event_day_volume": 3505100,
+       "next_day_volume": 919100,
+       "median_20d_before": 38650,
+       "move_as_tagged_pct": -0.71,
+       "move_if_bmo_pct": 4.09,
+       "note": "the event date carries the volume spike, so the market reacted on that date and the print was bmo. If tagged amc, the recorded move is the day-after give-back and may carry the wrong sign."
+      }
+     },
+     {
+      "event_date": "2025-03-12",
+      "session": "amc",
+      "move_pct": -1.87
+     }
+    ],
+    "n": 7,
+    "basis": "8-K item 2.02 acceptance times (exact)",
+    "median_abs_move_pct": 14.4,
+    "max_abs_move_pct": 25.68,
+    "up_count": 2,
+    "session_conflicts": 2
+   },
+   "event_plausibility": {
+    "days_since_last_print": 49,
+    "median_gap_days": 91.5,
+    "ratio": 0.54,
+    "last_print": "2026-10-26",
+    "verdict": "fits_cadence",
+    "reason": "49 days since the last print against a 92-day cadence"
+   },
+   "options": {
+    "status": "unusable_chain",
+    "expiry": "2026-12-18",
+    "days_to_expiry": 7,
+    "atm_strike": 3.0,
+    "atm_iv_pct": null,
+    "straddle_implied_move_pct": null,
+    "event_implied_move_pct": null,
+    "event_implied_move_basis": "straddle taken as-is (no vol anchor to net off)",
+    "skew_25d_vol_points": null,
+    "skew_note": "IV(25d put) - IV(25d call). Positive = the market is paying more for downside protection than for upside.",
+    "put_call_open_interest_ratio": 1.73,
+    "total_open_interest": 333,
+    "atm_spread_frac_of_mid": null,
+    "warnings": [
+     "ATM legs not two-sided; no live bid/ask to price a straddle from"
+    ]
+   },
+   "deadband_pct": 7.2,
+   "deadband_basis": "half the median of 7 prior reactions, floored at 1.5%",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": 14.4,
+   "expected_move_basis": "median historical reaction (no usable option chain)",
+   "baseline_quality": {
+    "options_usable": false,
+    "history_events": 7,
+    "history_usable": 7,
+    "event_plausibility": "fits_cadence",
+    "priced_direction_available": false,
+    "tier": "partial",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "Single-analyst consensus for Q1 FY2027 (quarter ended 2026-10-31): revenue about $7.7M and non-GAAP EPS $0.02 (against $7.6M and $0.07 a year ago), per Earnings Whispers preview 2026-12-08 (https://finviz.com/news/431358/zedges-dataseeds-pivot-faces-first-test-as-spending-climbs-and-core-growth-fades), with the same $0.02 / $7.7M on Benzinga per a search snippet. Both are aggregations of what looks like one estimate, and the company gives no numerical guidance (FY26 release https://finviz.com/news/408088/zedge-reports-fourth-quarter-and-full-year-fiscal-2026-results), so every reported-quarter finding is capped small.",
+   "positioning_check": "Short interest: no current figure reached. The last sourced settlements are 38.0K shares (2026-06-30) and 24.8K shares (2026-07-15, about 1.0 days to cover), which is about 0.2% of a 15.5M-share count (https://curvedtrading.com/stocks/zdge/short-interest/, from the sweep and a search snippet; the page returned 403 to a direct fetch; the Benzinga, MarketBeat and Nasdaq short-interest pages were 403, stale or 503). Nothing points to a crowded short. Options: the chain is unusable (no two-sided ATM quotes), so there is no skew. Put/call OI is 1.73 on a total OI of 333 contracts, which is too small to read as positioning (baseline). Float and holders: insiders are heavy. Howard Jonas's Chartwell bought 2,218,430 Class B shares in the September placement at about $2.93 a share (7.675M / 2.616M shares, https://www.webull.com/news/15666884673094656). Shares outstanding were 15,522,789 at the 2026-11-17 record date (DEF 14A, https://www.sec.gov/Archives/edgar/data/1667313/000121390026124748/ea0312460-03.htm). Average volume is about 109K shares, or $250K a day (baseline).",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null,
+   "expectations": {
+    "price_path": "Baseline: 5-day -4.94%, 20-day -17.5%, -44.5% from the 52-week high and +4.1% above the 52-week low, spot $2.31 on 2026-12-11. Earnings Whispers on 2026-12-08: down about 8.6% since the October report and underperforming the S&P 500 by about 2.6 points; $2.45 then, against a 200-day average of about $2.96, near the bottom of the post-earnings range of $2.13-3.75 (https://finviz.com/news/431358/zedges-dataseeds-pivot-faces-first-test-as-spending-climbs-and-core-growth-fades). A search snippet put the 52-week low at $2.22 on 2026-11-02. Sector ETF comparison: not found.",
+    "vs_targets": "One covering analyst. Aggregators (Yahoo, Fox Business) show a $6.00 1-year target with Buy, undated. TipRanks shows a $3.50 target reiterated on 2026-06-18. Spot $2.31 is below both. Source: search snippets of https://finance.yahoo.com/quote/ZDGE and https://www.tipranks.com/stocks/zdge/forecast; the two disagree.",
+    "whisper_or_buyside_bar": "No whisper number found. Earnings Whispers 2026-12-08 says the market 'is bracing for margin compression' and that stable revenue is the realistic goal. A second model-evaluation customer or a repeat robotics order would be proof of commercial progress. Bearish sentiment rose to 43.5% from 29.7% (https://finviz.com/news/431358/zedges-dataseeds-pivot-faces-first-test-as-spending-climbs-and-core-growth-fades).",
+    "last_print": "Q4 FY2026 (2026-10-26): revenue $7.77M against a $7.25M consensus (+7.2%), non-GAAP EPS $0.04 in line. Adjusted EBITDA fell to $0.5M from $1.3M in Q3, and MAU was down 16.8%. The stock went -7.25% (baseline) (https://finviz.com/news/408305/zedge-matches-on-eps-and-tops-revenue-views-but-softer-q4-profitability-and-a-costly-dataseeds-pivot-reshape-the-story).",
+    "short_interest_trend": "38.0K shares (2026-06-30) and then 24.8K (2026-07-15), about 1.0 day to cover (curvedtrading, via the sweep and a search snippet). Nothing current found; both are stale and predate the September placement.",
+    "real_bar": "Revenue at least flat year on year (about $7.6-7.7M) with advertising not falling faster than Q4's -1.9%, EPS at or above breakeven despite the DataSeeds hiring, and one concrete DataSeeds signal (a named customer or a sized order) showing that the new spending buys revenue.",
+    "real_bar_vs_consensus": "at"
+   },
+   "next_guide": {
+    "likely_direction": "no_guide",
+    "street_next_quarter": "not found",
+    "street_full_year": "not found",
+    "company_current_guide": "none. FY2027 outlook is qualitative only: DataSeeds revenue 'uneven', heavier investment in sales, marketing and engineering, a cash cushion of about $20M, and UA spend calibrated to ROAS (https://www.tradingkey.com/news/transcripts/262240599-tradingkey)",
+    "basis": "Zedge has never given numerical guidance and said on the 2026-10-26 call only that DataSeeds will be lumpy and that spending will rise over multiple quarters. The forward read on 12-14 will therefore be qualitative: the DataSeeds pipeline, the MAU-stabilisation claim, and the 'clarity in about three months' promised on two innovation products."
+   }
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "ZDGE.json",
+    "text": "The stock goes into the print at $2.31, down 17.5% in 20 days and within 4% of its 52-week low. Market cap is about $36M (15.52M shares at the 2026-11-17 record date), against pro forma cash of about $27.4M and no debt (company LD Micro deck, 2026-10-21), so the operating business, which produced $4.2M of FY26 free cash flow, is valued at roughly $9M. The insiders' September placement price was about $2.93, 27% above spot. The market is already pricing a poor quarter, which lowers the real bar.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-14",
+    "source": "https://www.sec.gov/Archives/edgar/data/1667313/000121390026111195/ea030927101ex99-1.htm",
+    "source_date": "2026-10-21",
+    "reaction_history_on_this_line": "After the 2026-03-12 print (-14.5%) the stock rallied 25.7% on the next print (2026-06-11), which came with operating income up. A depressed setup has paid on this name before when profitability showed, but the one-day reaction to the Q4 print still fell 7.25% from about $2.9.",
+    "why_not_priced": "It is priced in the sense that it is the price. What would differ is the reaction asymmetry: at an EV of about $9M with $27M of cash, a flat-revenue, breakeven quarter does not need to fall far, so a miss is partly absorbed. If the market were not already pricing a bad quarter, the stock would sit near the $2.93 placement price or the 200-day average ($2.96), not 22% below it.",
+    "independence": "Share count from the DEF 14A of 2026-11-30 (https://www.sec.gov/Archives/edgar/data/1667313/000121390026124748/ea0312460-03.htm); price path and sentiment from Earnings Whispers 2026-12-08 (https://finviz.com/news/431358/zedges-dataseeds-pivot-faces-first-test-as-spending-climbs-and-core-growth-fades); placement terms from https://www.webull.com/news/15666884673094656.",
+    "evidence_type": "expectations",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "ZDGE.json",
+    "text": "A line-by-line build from the company's own figures puts Q1 revenue at about $7.7-7.9M against the $7.7M consensus. Advertising is about $5.0-5.1M: Q1 FY26 was $5.2M, and Q4 FY26 ran -1.9% with MAU -16.8% offset by ARPMAU +30.5%. Subscriptions are about $1.85-1.9M: $1.5M a year ago, growing 25.6% in Q4, with active subscriptions +35% at 1.33M. Digital goods add about $0.4-0.5M and other/DataSeeds about $0.3-0.5M. Revenue is roughly at or 1-2% above the bar, and the company beat revenue consensus by 7.2% last quarter.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-14",
+    "source": "https://finviz.com/news/408088/zedge-reports-fourth-quarter-and-full-year-fiscal-2026-results",
+    "source_date": "2026-10-26",
+    "reaction_history_on_this_line": "Q4 FY26: a 7.2% revenue beat with EPS in line, and the stock went -7.25%. Q1 FY26 (2025-12-12): revenue +5.8% and EPS $0.07, with the stock +14.4% on about 1000x normal volume, a retail spike rather than a clean earnings reaction. Revenue beats have not reliably paid on this name.",
+    "why_not_priced": "The single estimate ($7.7M) sits just above last year's $7.6M and below Q4's $7.8M, so it already assumes roughly flat revenue. A small beat is the likely base case and only partly unpriced. If the market expected a beat, the stock would not be at its lows with bearish sentiment rising to 43.5%.",
+    "independence": "The Q1 FY26 comparison base comes from the 2025-12-12 release (https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/zedge-reports-first-quarter-fiscal-2026-results-1116685), a separate document. The build is my own inference from those two releases.",
+    "evidence_type": "consensus_bar",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "ZDGE.json",
+    "text": "On the 2026-10-26 call, which fell inside the reported quarter (Aug-Oct), management said FY27 will carry hiring of 'industry veterans' in sales and marketing plus engineering, and that paid user acquisition will be 'more tightly calibrated' to ROAS, which 'may result in a more measured rate of marketplace growth'. The new CEO's contract adds a $450K salary plus 465,684 options granted 2026-10-28. Consensus EPS of $0.02 against $0.07 a year ago already embeds about $0.8M of quarterly profit compression.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-14",
+    "source": "https://www.tradingkey.com/news/transcripts/262240599-tradingkey",
+    "source_date": "2026-10-26",
+    "reaction_history_on_this_line": "The Q4 print, where adjusted EBITDA fell to $0.5M from $1.3M sequentially and SG&A stepped up, went -7.25% despite a revenue beat. The profit line has decided the last two reactions: +25.7% when operating income rose in Q3, -7.25% when EBITDA fell in Q4.",
+    "why_not_priced": "Mostly priced: the consensus EPS cut and Earnings Whispers' 'bracing for margin compression' show the market expects it. What remains unpriced is the size of the hiring ramp in the first full quarter under the new CEO; the call gave no SG&A run rate (the analyst's question on it got a garbled or no answer). If the market had a number it would be in the preview, and none is.",
+    "independence": "CEO pay and options from the DEF 14A (https://www.sec.gov/Archives/edgar/data/1667313/000121390026124748/ea0312460-03.htm); the 'heavier expense base' reading also appears in the Earnings Whispers post-Q4 review (https://finviz.com/news/408305/zedge-matches-on-eps-and-tops-revenue-views-but-softer-q4-profitability-and-a-costly-dataseeds-pivot-reshape-the-story).",
+    "evidence_type": "mid_quarter_statement",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "ZDGE.json",
+    "text": "DataSeeds faces a tough comparison and lumpy revenue. Earnings Whispers notes that Q1 laps a large repeat order a year ago, and management said on 10-26 and in the 10-21 deck that revenue 'will remain uneven' and 'lumpy over upcoming quarters'. Against that, the call reported 'a couple of prospects... speaking to us about 6-digit plus orders' and said 'order sizes increasing'. A Q1 DataSeeds line below last year's is the base case; a named new customer or order is the upside.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-14",
+    "source": "https://finviz.com/news/431358/zedges-dataseeds-pivot-faces-first-test-as-spending-climbs-and-core-growth-fades",
+    "source_date": "2026-12-08",
+    "reaction_history_on_this_line": "No clean history: DataSeeds has never been broken out as a line. The Q4 release's first six-figure order coincided with a -7.25% reaction.",
+    "why_not_priced": "The lumpiness is disclosed, but the size of last year's Q1 order is not in any preview number. The single estimate may not net out a DataSeeds year-on-year decline inside 'other revenue', since its $7.7M is above last year's total. Net of the rest of the company: DataSeeds sits inside 'other revenue' of about $0.4-0.5M a quarter, about 6% of revenue, so even a halving costs about $0.2-0.3M, which subscription growth (+$0.35-0.4M year on year) covers.",
+    "independence": "Management's own 'uneven/lumpy' wording in the LD Micro deck (https://www.sec.gov/Archives/edgar/data/1667313/000121390026111195/ea030927101ex99-1.htm) and the call (https://www.tradingkey.com/news/transcripts/262240599-tradingkey), which share the source company.",
+    "evidence_type": "mid_quarter_statement",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "ZDGE.json",
+    "text": "Alphabet's Google Network revenue, which covers AdMob, AdSense and Ad Manager, rose about 1.4% year on year to $7.46B in Jul-Sep 2026, the first gain after -3%, -4% and -1% in earlier quarters. That suggests the programmatic display and in-app ad market Zedge sells into stabilised during the first two months of Zedge's Aug-Oct quarter.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-14",
+    "source": "https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/",
+    "source_date": "2026-10-28",
+    "reaction_history_on_this_line": "The ad line has not been isolated as a reaction driver. Q4 ad revenue was -1.9%, inside a -7.25% reaction driven by profitability.",
+    "why_not_priced": "Macro-to-company transmission that Zedge has not confirmed. The preview frames ads as declining (it cites ads and digital goods falling in Q4), so a stable ad line would be slightly better than the narrative.",
+    "independence": "Proxy only. The growth figure is from search snippets of seroundtable (https://seroundtable.com/google-earnings-q326-42403.html) and 9to5google, the same Alphabet print.",
+    "evidence_type": "peer",
+    "link": "Zedge's advertising revenue (about 65% of the total) is programmatic in-app ads, mostly on emerging-market Android users. Google AdMob/Ad Manager is one of the mediation and demand sources in that market, but Zedge does not disclose its share, so the link is the same channel with no figure.",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "ZDGE.json",
+    "text": "Digital Turbine reported its Jul-Sep 2026 quarter on 2026-11-09: App Growth Platform (its programmatic mobile ad business) revenue +42% to $63.5M and total revenue +27%, and it raised FY27 revenue guidance by $20M. Demand for mobile in-app ads was firm in the period.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-14",
+    "source": "https://finviz.com/news/419425/digital-turbine-reports-strong-fiscal-2027-second-quarter-financial-results",
+    "source_date": "2026-11-09",
+    "reaction_history_on_this_line": "None for this line.",
+    "why_not_priced": "A peer read-through few Zedge holders follow. It is small because the peer's growth is its own share gain, not market CPMs.",
+    "independence": "Points the same way as the Google Network finding (https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/); different company, different document.",
+    "evidence_type": "peer",
+    "link": "Same channel (programmatic in-app mobile advertising, Android-heavy); no shared-customer figure. Digital Turbine's growth is largely company-specific share gain, so the link to Zedge's CPMs is weak.",
+    "i": 5
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "ZDGE.json",
+    "text": "There is no numerical guide to beat or miss: Zedge has given only qualitative outlooks. On 10-26 management promised 'clarity' on two innovation products 'over the course of the next 3 months or so' and on Tapedeck in the first half of 2027, so the 12-14 call may bring a keep-or-cut decision on those products, either cost relief or more spend. The forward read will be qualitative, on DataSeeds momentum and MAU stabilisation.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-14",
+    "source": "https://www.tradingkey.com/news/transcripts/262240599-tradingkey",
+    "source_date": "2026-10-26",
+    "reaction_history_on_this_line": "There has never been a numerical guide, so no history on this line. The October call's 'measured marketplace growth' and heavier-spend outlook accompanied the -7.25% reaction.",
+    "why_not_priced": "Its direction is unknown, so the price cannot hold it. The small negative reflects that every qualitative outlook under the new strategy so far has stressed spending before revenue.",
+    "independence": "Same transcript as the mid-quarter spending finding; the Mitrade/TradingKey summary (https://www.mitrade.com/insights/news/live-news/article-0-2195937-20261027) repeats the 'uneven' DataSeeds outlook. The two findings share one document and count once on the spending point; this one is about the forward guide only.",
+    "evidence_type": "next_guide",
+    "i": 6
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "ZDGE.json",
+    "text": "Reaction history: 5 of the last 7 prints fell (-7.25%, -14.47%, -24.27%, -0.71%/+4.09% disputed, -1.87%). One of the two rises, last year's Q1 (+14.4%), came on 51.2M shares against a 46.8K median, a retail spike rather than an earnings reaction. This name has tended to sell its prints, including a 7% revenue beat in October.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-14",
+    "source": "https://finviz.com/news/408305/zedge-matches-on-eps-and-tops-revenue-views-but-softer-q4-profitability-and-a-costly-dataseeds-pivot-reshape-the-story",
+    "source_date": "2026-10-26",
+    "reaction_history_on_this_line": "This is the history itself (baseline, 8-K item 2.02 acceptance times).",
+    "why_not_priced": "A base-rate tilt, not new information. It is small because a depressed entry price cuts against it.",
+    "independence": "Baseline history file (sealed). The Q4 reaction is also on the Earnings Whispers page.",
+    "evidence_type": "reaction_history",
+    "i": 7
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "ZDGE.json",
+    "text": "Per-share dilution: Class A plus Class B shares outstanding were 15,522,789 at the 2026-11-17 record date, after 2,616,447 new Class B shares in the September placement, about 20% more than before the placement. The quarter's EPS is spread over a larger base just as profit compresses: $0.02 needs only about $0.3M of non-GAAP net income, but a $0.01 miss is a 50% miss in headline terms.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-14",
+    "source": "https://www.sec.gov/Archives/edgar/data/1667313/000121390026124748/ea0312460-03.htm",
+    "source_date": "2026-11-30",
+    "reaction_history_on_this_line": "EPS-line misses: Q4 FY25 (2025-10-28) printed with an EPS miss per the investing.com transcript headline, and the stock fell 24.27%. One instance.",
+    "why_not_priced": "The single analyst probably modelled the new share count, so this is mostly priced. What is left is headline sensitivity: on a $0.02 bar a one-cent swing reads as a large percentage beat or miss on the wire.",
+    "independence": "Placement share counts in the 8-K/A of 2026-09-30, via https://www.webull.com/news/15666884673094656.",
+    "evidence_type": "own_figures",
+    "i": 8
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "ZDGE.json",
+    "text": "Stockholder vote on the September placement warrants (2,354,803 Class B warrants at $3.22/$3.28) and on a new 2026 equity plan, which unlocks the CEO's option vesting, at the annual meeting on 2027-01-14. The warrants become exercisable only after approval and six months from issuance.",
+    "resolves_by": "2027-01-14",
+    "source": "https://www.sec.gov/Archives/edgar/data/1667313/000121390026124748/ea0312460-03.htm",
+    "evidence_type": "capital",
+    "i": 9
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "ZDGE.json",
+    "text": "Clarity on Tapedeck (the music-catalog venture) promised 'in the first half of 2027'; it may or may not be addressed on the 12-14 call.",
+    "resolves_by": "2027-06-30",
+    "source": "https://www.tradingkey.com/news/transcripts/262240599-tradingkey",
+    "evidence_type": "guidance_mgmt",
+    "i": 10
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "ZDGE.json",
+    "text": "Quarterly dividend held at $0.02 (declared 2026-10-26, paid around 2026-11-23); the sweep's '25% raise' was an earlier step from $0.016",
+    "source": "https://finviz.com/news/412074/zedge-announces-quarterly-cash-dividend",
+    "first_hunter_reason": "contradicted_by_document",
+    "evidence_type": "capital",
+    "i": 11
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "ZDGE.json",
+    "text": "Earnings Whispers (2026-12-08) says subscription growth slowed for three quarters in a row to about 26%",
+    "source": "https://finviz.com/news/431358/zedges-dataseeds-pivot-faces-first-test-as-spending-climbs-and-core-growth-fades",
+    "first_hunter_reason": "duplicate",
+    "evidence_type": "expectations",
+    "i": 12
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "ZDGE.json",
+    "text": "Fiscal 2026 impairment of intangible assets of $3.6M (likely Emojipedia or GuruShots)",
+    "source": "https://finviz.com/news/408088/zedge-reports-fourth-quarter-and-full-year-fiscal-2026-results",
+    "first_hunter_reason": "outside_window",
+    "evidence_type": "one_off",
+    "i": 13
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "ZDGE.json",
+    "text": "TipRanks shows a $3.50 price target reiterated on 2026-06-18, against a $6.00 aggregator target",
+    "source": "https://www.tipranks.com/stocks/zdge/forecast",
+    "first_hunter_reason": "duplicate",
+    "evidence_type": "analyst_action",
+    "i": 14
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "ZDGE.json",
+    "text": "mid-quarter statements: none found after the 2026-10-26 call. EDGAR filings since then are the 10-K (10-28), a dividend 8-K (10-29, $0.02 maintained), a Form 4 (10-30, the CEO option grant), PRE/DEF 14A (11-19 and 11-30) and the results-date notice (12-03); no pre-release, reaffirmation or conference appearance (https://data.sec.gov/submissions/CIK0001667313.json)",
+    "i": 15
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "ZDGE.json",
+    "text": "DataSeeds named customers or orders announced Oct-Dec 2026: none beyond BRIA, already disclosed",
+    "i": 16
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "ZDGE.json",
+    "text": "Zedge app download or ranking trends for Aug-Oct 2026: only undated install totals (500M+, 4.5 rating), no trend",
+    "i": 17
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "ZDGE.json",
+    "text": "current short interest (Nov-Dec 2026 settlements): Benzinga and curvedtrading 403, Nasdaq API 503, MarketBeat stale (2025)",
+    "i": 18
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "ZDGE.json",
+    "text": "whisper number: none found",
+    "i": 19
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "ZDGE.json",
+    "text": "sector ETF relative performance: not computed or found",
+    "i": 20
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "ZDGE.json",
+    "text": "open-market insider buying after the September placement: none found; the 10-30 Form 4 is an option grant per the DEF 14A",
+    "i": 21
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "ZDGE.json",
+    "text": "no direct customer or supplier counterparty with a same-quarter report found; ad-market peers filed instead",
+    "i": 22
+   }
+  ]
+ }
+]

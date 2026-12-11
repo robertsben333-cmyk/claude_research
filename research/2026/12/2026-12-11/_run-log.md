@@ -63,3 +63,7 @@
 ## Edge hunt (panel v3b) — sweep
 - Logged at 2026-12-11 18:20 UTC
 - Sweep: 1 of 1 confirmed (ZDGE bmo 2026-12-14, company release 2026-12-03, session confirmed). 1 searcher (unpriced-searcher-v3b) launched; none shed.
+
+## Edge hunt (panel v3b) — panel STARTED
+- Logged at 2026-12-11 18:26 UTC
+- Searcher ZDGE returned, search_complete, v3b fields present (expectations, next_guide, evidence_type on 9 of 9). impact_sum -0.10, impact_scaled -0.40; V2 written before the print. 1 pack, four v3b judges.
