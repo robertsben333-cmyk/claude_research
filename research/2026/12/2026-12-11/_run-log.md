@@ -67,3 +67,7 @@
 ## Edge hunt (panel v3b) — panel STARTED
 - Logged at 2026-12-11 18:26 UTC
 - Searcher ZDGE returned, search_complete, v3b fields present (expectations, next_guide, evidence_type on 9 of 9). impact_sum -0.10, impact_scaled -0.40; V2 written before the print. 1 pack, four v3b judges.
+
+## Edge hunt (panel v3b) — panel and note
+- Logged at 2026-12-11 18:28 UTC
+- Panel 4/4 v3b judges on pinned models. ZDGE panel_pct 37 short (E-P scale 37), not selected; opus5 52S opus55 60S sonnet55 32L fable51 66S. Stage E-P: 58 short, not selected. Overlap of selected sets: both empty; rho undefined on 1 name. No orders (stage places none). Note published.
