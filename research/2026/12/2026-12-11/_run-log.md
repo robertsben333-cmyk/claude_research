@@ -39,3 +39,11 @@
 ## Edge hunt (panel) — wave 1
 - Logged at 2026-12-11 18:10 UTC
 - Sweep 18:14 UTC: 1 of 1 confirmed (ZDGE bmo 2026-12-14, company release of 2026-12-03, session confirmed). 1 searcher launched; none shed.
+
+## Edge hunt (panel) — step 3s sell
+- Logged at 2026-12-11 18:16 UTC
+- Searcher returned 18:15 UTC, search_complete (hunt_status: 0 unfinished of 1). LIVE flatten: 0 positions held, account flat. PAPER flatten: 0 positions held, account flat (12-10 run bought nothing). No amc leg held.
+
+## Edge hunt (panel) — panel STARTED
+- Logged at 2026-12-11 18:16 UTC
+- 1 pack, four judges
