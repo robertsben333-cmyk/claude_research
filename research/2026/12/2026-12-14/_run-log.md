@@ -19,3 +19,11 @@
 ## Stage EU — panel STARTED
 - Logged at 2026-12-11 14:57 UTC
 - 3 packs, four -intl- judges
+
+## Stage EU — IBKR handoff
+- Logged at 2026-12-11 15:00 UTC
+- Written: 0 names at panel_pct >= 70 with four judges (GSF 67.9, ABVX 52, CEC 2). Executor buys nothing.
+
+## Stage EU — Europe researcher — DONE
+- Logged at 2026-12-11 15:00 UTC
+- 3 hunted, 3 ranked (GSF +1.15, ABVX +0.70, CEC 0.00); none above floor; panel selected none. ABVX hunter puts the session at amc (22:05 Paris): resolve on the close 12-14 -> close 12-15 window. Published to main with EARNINGS_DATA_BRANCH=main.
