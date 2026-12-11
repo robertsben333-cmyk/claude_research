@@ -16,3 +16,11 @@ None today: no name cleared the playbook's bar.
 | ZDGE | control | ok | 53.0 | none | 53.0 |
 
 This is a forecasting exercise over public information, not investment advice.
+
+## Comparison with stage E-P (read after the recommendations were published)
+
+| ticker | H evolving p_up / action | H control p_up / action | E-P panel_pct_signed | E-P selected |
+| --- | --- | --- | --- | --- |
+| ZDGE | 50 / none | 53 / none | −58.2 | no |
+
+- ZDGE: no sign disagreement in a trade sense: H holds at no call (evolving 50, control 53 slightly up), while E-P leans down at −58.2, below its 80 selection bar. Neither stage trades it.
