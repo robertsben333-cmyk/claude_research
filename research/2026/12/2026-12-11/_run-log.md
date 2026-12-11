@@ -55,3 +55,7 @@
 ## Edge hunt (panel v3b) — 2026-12-11 amc + 2026-12-14 bmo — STARTED
 - Logged at 2026-12-11 18:17 UTC
 - Window has 1 timed name (ZDGE bmo 12-14, baseline sealed after two Yahoo crumb 429s). Thin day, so the 20 time-not-supplied rows were checked with session_resolve.py: 2 killed (CBAT, PFX already reported), 0 confirmed by press release, 18 carried. None of the 18 carried rows is confirmed by any source (cadence priors only; the TRT rule), so they stay out, as in stage E-P: the sweep runs on the one timed name. No orders, no shadow ledger.
+
+## Edge hunt (panel v3b) — sweep
+- Logged at 2026-12-11 18:20 UTC
+- Sweep: 1 of 1 confirmed (ZDGE bmo 2026-12-14, company release 2026-12-03, session confirmed). 1 searcher (unpriced-searcher-v3b) launched; none shed.
