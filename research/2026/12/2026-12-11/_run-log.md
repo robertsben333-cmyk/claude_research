@@ -51,3 +51,7 @@
 ## Edge hunt (panel) — panel and note
 - Logged at 2026-12-11 18:18 UTC
 - Panel 4/4 members on pinned models (opus5, opus55, sonnet55, fable51), 1 of 1 ids each. ZDGE panel_pct 58 short: none >= 80, none 70-79: no book, top-up not applicable. Stage E edge/ absent (Routine stopped): no comparison. Note published.
+
+## Edge hunt (panel v3b) — 2026-12-11 amc + 2026-12-14 bmo — STARTED
+- Logged at 2026-12-11 18:17 UTC
+- Window has 1 timed name (ZDGE bmo 12-14, baseline sealed after two Yahoo crumb 429s). Thin day, so the 20 time-not-supplied rows were checked with session_resolve.py: 2 killed (CBAT, PFX already reported), 0 confirmed by press release, 18 carried. None of the 18 carried rows is confirmed by any source (cadence priors only; the TRT rule), so they stay out, as in stage E-P: the sweep runs on the one timed name. No orders, no shadow ledger.
