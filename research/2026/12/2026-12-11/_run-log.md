@@ -51,3 +51,7 @@
 ## Edge hunt (panel) — panel and note
 - Logged at 2026-12-11 18:18 UTC
 - Panel 4/4 members on pinned models (opus5, opus55, sonnet55, fable51), 1 of 1 ids each. ZDGE panel_pct 58 short: none >= 80, none 70-79: no book, top-up not applicable. Stage E edge/ absent (Routine stopped): no comparison. Note published.
+
+## Edge hunt (panel) — step 6b buy
+- Logged at 2026-12-11 18:18 UTC
+- 18:19 UTC, 161 min to the close. LIVE: equity $3,315, plan: ZDGE 58.2 at or below the 60 zero point, no name >= 80 or 70-79, nothing sent; all cash. PAPER: equity $25,037, same plan, nothing sent; all cash. No orders, no unfilled entries. DONE.
