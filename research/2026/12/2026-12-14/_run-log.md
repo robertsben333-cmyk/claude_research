@@ -54,3 +54,7 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-14 18:28 UTC
 - 11 packs, four judges
+
+## Edge hunt (panel v3b) — panel STARTED
+- Logged at 2026-12-14 18:36 UTC
+- 11 of 11 searchers returned (all unpriced-searcher-v3b, all search_complete, all 11 carry expectations + next_guide + evidence_type). edge_score: 11 ranked, KMTS +3.00 the only floor-clearer. V2 grounded written before the first print. 11 packs, four v3b judges. ABVX searcher disputes the session (Earnings Whispers 12-21 amc; one French agenda bmo 12-14); kept as amc per sweep.
