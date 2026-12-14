@@ -77,3 +77,7 @@
 ## Holistic research — wave 2
 - Logged at 2026-12-14 19:23 UTC
 - 19:23 UTC: rolling launches as slots free (8-concurrent cap): CSBR, HYFT, ARKR pairs launched. One ARKR launch went out with an empty placeholder prompt by orchestrator error and was stopped within seconds; it wrote nothing and was relaunched with the brief. Remaining: ABVX, VNCE, EH, OGI.
+
+## Holistic research — ABVX launch
+- Logged at 2026-12-14 19:24 UTC
+- 19:24 UTC: ABVX pair launched. A second malformed launch (ABVX evolving, empty prompt) was stopped within seconds by the orchestrator, wrote nothing, and was relaunched with the brief. Remaining: VNCE, EH, OGI (bmo).
