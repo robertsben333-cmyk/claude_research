@@ -65,3 +65,7 @@
 ## Edge hunt (panel v3b) — DONE
 - Logged at 2026-12-14 18:44 UTC
 - 4 of 4 v3b judges ran on pinned models, full coverage. Own history (panel-history-v3b.json, 44 sizes appended): selected 6 — HYFT S93, VNCE L90, EH S86, KMTS L85, ELVA S81, CSBR S80. E-P scale (dry-run, epscale file): same six. Versus stage E-P: 11 names both ranked, rho +0.81 on panel_pct_signed, overlap 5 of E-P's 5 selected; v3b adds ELVA (E-P S67). Side disagreements: PLAY (v3b L58 / E-P S30), ABVX, OGI. No orders; no alpaca_trade.py and no shadow ledger.
+
+## Holistic research — 2026-12-14 — STARTED
+- Logged at 2026-12-14 19:16 UTC
+- Fired 19:15 UTC (14:16 ET). Pick from E-P sweep (11 confirmed), evolving hp.v5 + frozen control hp.v1 on every name, waves of <=8, amc first. No orders.
