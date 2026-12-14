@@ -27,3 +27,7 @@
 ## Stage EU — Europe researcher — DONE
 - Logged at 2026-12-11 15:00 UTC
 - 3 hunted, 3 ranked (GSF +1.15, ABVX +0.70, CEC 0.00); none above floor; panel selected none. ABVX hunter puts the session at amc (22:05 Paris): resolve on the close 12-14 -> close 12-15 window. Published to main with EARNINGS_DATA_BRANCH=main.
+
+## Stage E-P amc exit — 2026-12-14
+- Logged at 2026-12-14 14:07 UTC
+- Fired 14:06 UTC (09:06 ET). Guards: live and paper both exit 0 (amc_open, amc -> open as market DAY; matched on placement). verify --fix: live 24 exit legs all ok, paper 26 all ok; no UNFILLED, no rescues. close --today-only: live (21 runs) and paper (40 runs) sent nothing and refused nothing; no amc leg due 2026-12-14 (2026-12-11 E-P selected no names; its only name ZDGE bmo not bought).
