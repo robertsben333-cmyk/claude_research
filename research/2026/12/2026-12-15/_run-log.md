@@ -11,3 +11,11 @@
 ## Stage EU — wave 1 launched
 - Logged at 2026-12-14 14:41 UTC
 - Universe: 9 scheduled, 3 eligible above $100k, 3 hunted (all, under cap): PAAL_B (dk, Per Aarsleff, session_unresolved, vendor+inderes), GSF (uk, Gore Street, session_unresolved, rns -- the dated quote is a chair succession on 15 Dec, so the event may be a phantom; the hunter checks), RWS (uk, RWS Holdings, bmo, vendor+rns FY results notice). Baselines sealed; provenance stamped (orchestrator claude-opus-5-5).
+
+## Stage EU — wave 1 landed
+- Logged at 2026-12-14 14:51 UTC
+- 3 of 3 hunts written. PAAL_B -1.6 (session confirmed bmo, 07:36-07:48 CET on every prior annual report; move rests on the first FY26/27 margin guide). RWS -0.2 (FY26 pre-released 27 Oct; FY27 guide signals offset). GSF 0.0 with event_confirmed false: the interims went out 07:00 2026-12-14 (yesterday's run), the 12-15 calendar row is the chair succession, so GSF is a phantom row for this window and should resolve event_occurred: false.
+
+## Stage EU — panel STARTED
+- Logged at 2026-12-14 14:51 UTC
+- 2 packs (RWS, PAAL_B; GSF not rankable), four -intl- judges
