@@ -19,3 +19,7 @@
 ## Stage EU — panel STARTED
 - Logged at 2026-12-14 14:51 UTC
 - 2 packs (RWS, PAAL_B; GSF not rankable), four -intl- judges
+
+## Stage EU — IBKR handoff
+- Logged at 2026-12-14 14:54 UTC
+- Written: 1 name at panel_pct >= 70 with four judges: PAAL_B short 74 (RWS 46 below). Executor places the order.
