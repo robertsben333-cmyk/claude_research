@@ -39,3 +39,7 @@
 ## Edge hunt (panel v3b) — 2026-12-14 amc + 2026-12-15 bmo — STARTED
 - Logged at 2026-12-14 18:15 UTC
 - Stage E-P v3b fired 18:10 UTC (13:10 ET). Universe 11 names (ORCL ABVX KMTS PLAY ELVA CSBR HYFT ARKR amc; EH VNCE OGI bmo); own baselines sealed 18:13-18:20 UTC (ORCL, EH, VNCE needed retries on transient Yahoo HTTPError). Plan: 1 edge-sweep, up to 11 unpriced-searcher-v3b (Opus 5.5) in waves of <=6, 4 blind panel-judge-v3b-* judges. No orders.
+
+## Edge hunt (panel v3b) — wave 1 launched
+- Logged at 2026-12-14 18:20 UTC
+- Sweep confirmed 11 of 11, 0 phantom, ARKR session unsettled (amc 12-14 or pre-call 12-15; both inside the window). 11 hunted, none shed (cap 20). Wave 1 (6, amc): PLAY KMTS CSBR ELVA HYFT ORCL on unpriced-searcher-v3b. Wave 2 next turn: ARKR ABVX VNCE EH OGI.
