@@ -73,3 +73,7 @@
 ## Holistic research — wave 1
 - Logged at 2026-12-14 19:17 UTC
 - 19:17 UTC: 8 holistic-researcher launches (PLAY KMTS ELVA ORCL, evolving+control). Wave 2 (CSBR HYFT ARKR ABVX) and wave 3 (VNCE EH OGI) follow in later turns.
+
+## Holistic research — wave 2
+- Logged at 2026-12-14 19:23 UTC
+- 19:23 UTC: rolling launches as slots free (8-concurrent cap): CSBR, HYFT, ARKR pairs launched. One ARKR launch went out with an empty placeholder prompt by orchestrator error and was stopped within seconds; it wrote nothing and was relaunched with the brief. Remaining: ABVX, VNCE, EH, OGI.
