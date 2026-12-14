@@ -31,3 +31,7 @@
 ## Stage E-P amc exit — 2026-12-14
 - Logged at 2026-12-14 14:07 UTC
 - Fired 14:06 UTC (09:06 ET). Guards: live and paper both exit 0 (amc_open, amc -> open as market DAY; matched on placement). verify --fix: live 24 exit legs all ok, paper 26 all ok; no UNFILLED, no rescues. close --today-only: live (21 runs) and paper (40 runs) sent nothing and refused nothing; no amc leg due 2026-12-14 (2026-12-11 E-P selected no names; its only name ZDGE bmo not bought).
+
+## Edge hunt (panel) — 2026-12-14 amc + 2026-12-15 bmo — STARTED
+- Logged at 2026-12-14 18:08 UTC
+- Stage E-P fired 18:06 UTC (13:06 ET). Universe 11 names (ORCL ABVX KMTS PLAY ELVA CSBR HYFT ARKR amc; EH VNCE OGI bmo); baselines sealed 18:1x UTC (ORCL needed 4 retries on a transient Yahoo chart HTTPError). Plan: 1 edge-sweep, up to 11 unpriced-searchers (Opus 5.5), step 3s flatten live then paper, 4 blind judges, step 6b buy live then paper.
