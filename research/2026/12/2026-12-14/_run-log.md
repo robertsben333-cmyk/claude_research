@@ -35,3 +35,7 @@
 ## Edge hunt (panel) — 2026-12-14 amc + 2026-12-15 bmo — STARTED
 - Logged at 2026-12-14 18:08 UTC
 - Stage E-P fired 18:06 UTC (13:06 ET). Universe 11 names (ORCL ABVX KMTS PLAY ELVA CSBR HYFT ARKR amc; EH VNCE OGI bmo); baselines sealed 18:1x UTC (ORCL needed 4 retries on a transient Yahoo chart HTTPError). Plan: 1 edge-sweep, up to 11 unpriced-searchers (Opus 5.5), step 3s flatten live then paper, 4 blind judges, step 6b buy live then paper.
+
+## Edge hunt (panel v3b) — 2026-12-14 amc + 2026-12-15 bmo — STARTED
+- Logged at 2026-12-14 18:15 UTC
+- Stage E-P v3b fired 18:10 UTC (13:10 ET). Universe 11 names (ORCL ABVX KMTS PLAY ELVA CSBR HYFT ARKR amc; EH VNCE OGI bmo); own baselines sealed 18:13-18:20 UTC (ORCL, EH, VNCE needed retries on transient Yahoo HTTPError). Plan: 1 edge-sweep, up to 11 unpriced-searcher-v3b (Opus 5.5) in waves of <=6, 4 blind panel-judge-v3b-* judges. No orders.
