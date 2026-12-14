@@ -43,3 +43,6 @@
 ## Edge hunt (panel v3b) — wave 1 launched
 - Logged at 2026-12-14 18:20 UTC
 - Sweep confirmed 11 of 11, 0 phantom, ARKR session unsettled (amc 12-14 or pre-call 12-15; both inside the window). 11 hunted, none shed (cap 20). Wave 1 (6, amc): PLAY KMTS CSBR ELVA HYFT ORCL on unpriced-searcher-v3b. Wave 2 next turn: ARKR ABVX VNCE EH OGI.
+## Edge hunt (panel) — wave 1
+- Logged at 2026-12-14 18:14 UTC
+- Sweep confirmed 11 of 11 (0 phantom; ARKR and ABVX hour not company-confirmed, kept as amc). Hunting all 11, none shed (cap 20). Wave 1 at ~18:20 UTC: 8 amc searchers (PLAY KMTS ELVA ORCL CSBR HYFT ARKR ABVX), unpriced-searcher agent type. Wave 2 (EH VNCE OGI, bmo) in the next orchestrator turn per the 8-per-turn rule.
