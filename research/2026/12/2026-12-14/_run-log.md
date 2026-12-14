@@ -81,3 +81,7 @@
 ## Holistic research — ABVX launch
 - Logged at 2026-12-14 19:24 UTC
 - 19:24 UTC: ABVX pair launched. A second malformed launch (ABVX evolving, empty prompt) was stopped within seconds by the orchestrator, wrote nothing, and was relaunched with the brief. Remaining: VNCE, EH, OGI (bmo).
+
+## Holistic research — all launched
+- Logged at 2026-12-14 19:27 UTC
+- 19:27 UTC: all 22 researchers launched (VNCE, EH, OGI pairs last). 14 returned so far (PLAY KMTS ELVA ORCL CSBR HYFT ARKR, both arms), all search_complete.
