@@ -23,3 +23,7 @@
 ## Stage EU — IBKR handoff
 - Logged at 2026-12-14 14:54 UTC
 - Written: 1 name at panel_pct >= 70 with four judges: PAAL_B short 74 (RWS 46 below). Executor places the order.
+
+## Stage EU — Europe researcher — DONE
+- Logged at 2026-12-14 14:55 UTC
+- 3 hunted, 2 ranked (RWS -0.20, PAAL_B -1.60), GSF not ranked (phantom: interims 12-14, the 12-15 row is a chair succession; kill event_occurred false at resolve). None above floor; consensus selected none; PAAL_B panel_pct 74 short handed to IBKR executor. Yahoo calendar unavailable on all ten markets. Published to main with EARNINGS_DATA_BRANCH=main.
