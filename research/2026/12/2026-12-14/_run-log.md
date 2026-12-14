@@ -46,3 +46,11 @@
 ## Edge hunt (panel) — wave 1
 - Logged at 2026-12-14 18:14 UTC
 - Sweep confirmed 11 of 11 (0 phantom; ARKR and ABVX hour not company-confirmed, kept as amc). Hunting all 11, none shed (cap 20). Wave 1 at ~18:20 UTC: 8 amc searchers (PLAY KMTS ELVA ORCL CSBR HYFT ARKR ABVX), unpriced-searcher agent type. Wave 2 (EH VNCE OGI, bmo) in the next orchestrator turn per the 8-per-turn rule.
+
+## Edge hunt (panel) — step 3s flatten
+- Logged at 2026-12-14 18:28 UTC
+- All 11 searchers returned by 18:28 UTC (13:28 ET); hunt_status check: 0 unfinished of 11, none retried. Wave 2 (VNCE EH OGI) launched as slots freed (EH and OGI first refused at the 8-concurrent limit, relaunched). Live: mode ok (live enabled, kill switch off), flatten -> 0 positions held, nothing sold. Paper: flatten -> 0 positions held, nothing sold. No amc leg was still held.
+
+## Edge hunt (panel) — panel STARTED
+- Logged at 2026-12-14 18:28 UTC
+- 11 packs, four judges
