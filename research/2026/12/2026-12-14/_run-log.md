@@ -69,3 +69,7 @@
 ## Holistic research — 2026-12-14 — STARTED
 - Logged at 2026-12-14 19:16 UTC
 - Fired 19:15 UTC (14:16 ET). Pick from E-P sweep (11 confirmed), evolving hp.v5 + frozen control hp.v1 on every name, waves of <=8, amc first. No orders.
+
+## Holistic research — wave 1
+- Logged at 2026-12-14 19:17 UTC
+- 19:17 UTC: 8 holistic-researcher launches (PLAY KMTS ELVA ORCL, evolving+control). Wave 2 (CSBR HYFT ARKR ABVX) and wave 3 (VNCE EH OGI) follow in later turns.
