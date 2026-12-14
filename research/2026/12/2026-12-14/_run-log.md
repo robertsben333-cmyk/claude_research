@@ -55,6 +55,9 @@
 - Logged at 2026-12-14 18:28 UTC
 - 11 packs, four judges
 
+## Edge hunt (panel) — panel and book
+- Logged at 2026-12-14 18:36 UTC
+- Panel 18:33 UTC: all four pinned judges ran (opus5, opus55, sonnet55, fable51), 11/11 coverage, no fallback. Selected 5 (panel_pct>=80, 4 of 4 top-20%): EH S91, VNCE L91, KMTS L90, CSBR S88, HYFT S86. Note published 18:35 UTC. Step 6b 18:36-18:38 UTC (13:36 ET): EH and HYFT dropped, not shortable at Alpaca; CSBR sized on capacity (1% ADV, 67 sh). LIVE (equity $3,315): VNCE L184 @8.1766, KMTS L53 @27.295, CSBR S67 @5.45 — all filled, gross $3,292. PAPER (equity $25,037): VNCE L1539 @8.18, KMTS L447 @27.42, CSBR S67 @5.38 — all filled. Same names on both books. No top-up (two or more strong names). No unfilled entry. Stage E has no run today (Routine stopped), so no E vs panel comparison; searcher impact_sum vs panel_pct_signed rho +0.685 (n 11).
 ## Edge hunt (panel v3b) — panel STARTED
 - Logged at 2026-12-14 18:36 UTC
 - 11 of 11 searchers returned (all unpriced-searcher-v3b, all search_complete, all 11 carry expectations + next_guide + evidence_type). edge_score: 11 ranked, KMTS +3.00 the only floor-clearer. V2 grounded written before the first print. 11 packs, four v3b judges. ABVX searcher disputes the session (Earnings Whispers 12-21 amc; one French agenda bmo 12-14); kept as amc per sweep.
