@@ -85,3 +85,7 @@
 ## Holistic research — all launched
 - Logged at 2026-12-14 19:27 UTC
 - 19:27 UTC: all 22 researchers launched (VNCE, EH, OGI pairs last). 14 returned so far (PLAY KMTS ELVA ORCL CSBR HYFT ARKR, both arms), all search_complete.
+
+## Holistic research — learning step
+- Logged at 2026-12-14 19:33 UTC
+- resolve: 2 new name-arms, 8 pending. Gate OPEN on hp.v5 (45/30 names, 6/3 days); drift alarm off (60 pairs, diff -0.005, t -0.64). Reflector (holistic-reflector) proposed no change; revise: KEPT hp.v5. Tomorrow runs hp.v5. Collect 19:34 UTC: 0 recommendations, 21/22 hunts ok; EH evolving unfinished (one WebFetch 429 + blocked curl retry), relaunched once at 19:35 UTC.
