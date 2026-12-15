@@ -35,3 +35,7 @@
 ## Edge hunt (panel) — 2026-12-15 amc + 2026-12-16 bmo — STARTED
 - Logged at 2026-12-15 18:09 UTC
 - Fired 18:06 UTC (13:06 ET). Window 7 names (HEI NDSN WOR GNSS amc 12-15; JBL TTC ABM bmo 12-16), HEI.A folded into HEI. Thin day: session_resolve checked 24 time-not-supplied rows, 0 killed, 0 confirmed by press release, none added. Baselines sealed (JBL/TTC retried after a bars HTTPError). Plan: 1 sweep, up to 7 searchers, 4 judges.
+
+## Edge hunt (panel) — sweep + wave 1
+- Logged at 2026-12-15 18:12 UTC
+- Sweep: 7 of 7 confirmed, 0 phantom, all sessions sourced. Hunting all 7 (none shed), amc first: GNSS WOR NDSN HEI, then ABM TTC JBL. WOR baseline history flagged untrustworthy by the sweep (paired 8-K 2.02 filings).
