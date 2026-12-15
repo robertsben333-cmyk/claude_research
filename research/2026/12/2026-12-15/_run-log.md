@@ -66,3 +66,7 @@
 ## Edge hunt (panel v3b) — DONE
 - Logged at 2026-12-15 18:33 UTC
 - 7 hunted, 7 ranked, all 7 with v3b fields. Four v3b judges ran (pinned opus5/opus55/sonnet55/fable51, 7/7 coverage each). Selected: none (top JBL long 69). E-P scale dry-run in edge-scores-panel-epscale.json; own history panel-history-v3b.json appended (28 sizes). vs E-P: 7 names both, neither selected, rho 0.321 on panel_pct_signed; sides differ HEI, ABM, TTC. V2 written before the first print. No orders, no alpaca_trade.py, no shadow ledger.
+
+## Holistic research — 2026-12-15 — STARTED
+- Logged at 2026-12-15 19:16 UTC
+- 14:16 ET; pick from E-P sweep, playbook hp.v5 vs control hp.v1 on every name, then learning step (gate open 45/30, 6/3)
