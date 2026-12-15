@@ -31,3 +31,7 @@
 ## Stage E-P amc exit — 2026-12-15
 - Logged at 2026-12-15 14:06 UTC
 - Fired 14:06 UTC (09:06 ET). Guards: live and paper both exit 0 (amc -> open as day, matched on placement). Verify --fix: live 24 exit legs, paper 26, all ok, nothing UNFILLED, no rescues. Close --today-only (2026-12-14 edge-panel run): LIVE KMTS amc market DAY SENT 79a8352d-5066-44e2-a668-7dbfcad3571f, CSBR amc market DAY SENT 6d629043-2fd9-4d51-bc71-e06e816d7dfd; PAPER KMTS amc market DAY SENT 5496fd95-bfef-48d7-81d9-1681285e7440, CSBR amc market DAY SENT 862d914c-662d-40bf-89bb-5c6f5080a626; both accounts refused VNCE bmo ('market placement, and the market is closed'), left for stage E-P's own run.
+
+## Edge hunt (panel) — 2026-12-15 amc + 2026-12-16 bmo — STARTED
+- Logged at 2026-12-15 18:09 UTC
+- Fired 18:06 UTC (13:06 ET). Window 7 names (HEI NDSN WOR GNSS amc 12-15; JBL TTC ABM bmo 12-16), HEI.A folded into HEI. Thin day: session_resolve checked 24 time-not-supplied rows, 0 killed, 0 confirmed by press release, none added. Baselines sealed (JBL/TTC retried after a bars HTTPError). Plan: 1 sweep, up to 7 searchers, 4 judges.
