@@ -23,3 +23,7 @@
 ## Stage EU — IBKR handoff
 - Logged at 2026-12-15 14:53 UTC
 - Written: 2 names at panel_pct >= 70 with four judges: NCH2 long 89, STEM short 84. Executor places the orders.
+
+## Stage EU — Europe researcher — DONE
+- Logged at 2026-12-15 14:53 UTC
+- 2 hunted, 2 ranked (NCH2 +0.50, STEM -0.40), none above floor. Panel selected both 4 of 4 (NCH2 long 89, STEM short 84); both handed to the IBKR executor. Yahoo calendar unavailable on all ten markets; bankier 403. Published to main with EARNINGS_DATA_BRANCH=main.
