@@ -19,3 +19,7 @@
 ## Stage EU — panel STARTED
 - Logged at 2026-12-15 14:50 UTC
 - 2 packs (NCH2, STEM), four -intl- judges
+
+## Stage EU — IBKR handoff
+- Logged at 2026-12-15 14:53 UTC
+- Written: 2 names at panel_pct >= 70 with four judges: NCH2 long 89, STEM short 84. Executor places the orders.
