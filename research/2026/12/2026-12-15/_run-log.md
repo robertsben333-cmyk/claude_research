@@ -55,3 +55,7 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-15 18:21 UTC
 - 7 packs, four judges
+
+## Edge hunt (panel v3b) — panel STARTED
+- Logged at 2026-12-15 18:27 UTC
+- 7 searchers returned (all unpriced-searcher-v3b, all search_complete, all 7 carry expectations + next_guide + evidence_type on every item; none unfinished, none shed). 7 packs, four v3b judges. edge_grounded_score written before the first print. No orders, no alpaca_trade.py call.
