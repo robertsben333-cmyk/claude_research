@@ -47,3 +47,7 @@
 ## Edge hunt (panel v3b) — sweep + wave 1
 - Logged at 2026-12-15 18:17 UTC
 - Sweep: 7 of 7 confirmed, 0 phantom, all sessions sourced. Hunting all 7, none shed. Wave 1 (6, cap per turn): GNSS WOR NDSN HEI amc, then ABM JBL; TTC in wave 2. WOR baseline history flagged untrustworthy by the sweep. GNSS turnover ~$75k/day per sweep.
+
+## Edge hunt (panel) — step 3s flatten
+- Logged at 2026-12-15 18:21 UTC
+- All 7 searchers returned by 18:21 UTC, search_complete true on all 7, 0 unfinished. LIVE: held VNCE 184 (bmo leg of 12-14, -10.42% unrealised), flatten closed it, re-run reads 0 held. PAPER: held VNCE 1539 (-10.76%), flatten closed it. No amc leg was still held (KMTS/CSBR went at the open via E-PX).
