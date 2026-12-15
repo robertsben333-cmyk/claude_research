@@ -59,3 +59,6 @@
 ## Edge hunt (panel) — 2026-12-15 — DONE
 - Logged at 2026-12-15 18:28 UTC
 - Panel: 4 of 4 judges (opus5, opus55, sonnet55, fable51, all pinned agents). 7 ranked, 0 selected; top JBL long 62 (opus5 92*), GNSS short 59 (opus5 82*), none in the 70-79 top-up band. Step 6b: plan/open on LIVE and PAPER both 'nothing to trade', 0 orders sent; both accounts flat in cash (live equity $2,988.29, paper $22,018.47). Stage E edge/ absent (Routine stopped), no comparison. Note publish first failed on a non-fast-forward (concurrent stages pushing main) and was merged and re-pushed.
+## Edge hunt (panel v3b) — panel STARTED
+- Logged at 2026-12-15 18:27 UTC
+- 7 searchers returned (all unpriced-searcher-v3b, all search_complete, all 7 carry expectations + next_guide + evidence_type on every item; none unfinished, none shed). 7 packs, four v3b judges. edge_grounded_score written before the first print. No orders, no alpaca_trade.py call.
