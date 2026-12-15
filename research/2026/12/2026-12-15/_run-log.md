@@ -70,3 +70,7 @@
 ## Holistic research — 2026-12-15 — STARTED
 - Logged at 2026-12-15 19:16 UTC
 - 14:16 ET; pick from E-P sweep, playbook hp.v5 vs control hp.v1 on every name, then learning step (gate open 45/30, 6/3)
+
+## Holistic research — learning step
+- Logged at 2026-12-15 19:32 UTC
+- 7 names x 2 arms, 14/14 ok, 0 recommendations. Gate open: hp.v5 56 resolved names / 7 days (needs 30/3); no drift alarm (60 pairs, diff -0.009, t -1.37). Reflector: keep hp.v5, no ops (consensus-gap route 9 right/8 wrong on 17 hunts, no direction to fix). Tomorrow: hp.v5.
