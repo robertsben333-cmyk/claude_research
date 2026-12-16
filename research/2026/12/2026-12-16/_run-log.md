@@ -70,3 +70,7 @@
 ## Edge hunt (panel) — wave 1
 - Logged at 2026-12-16 18:18 UTC
 - Sweep: 12 of 12 confirmed, 0 phantom, 0 session unsettled. Hunting all 12 (cap 20, none shed). Wave 1 (8): LEN MLKN (amc) + IA FCEL OCC YB KMX FDS. Wave 2 next turn: ARQQ ACN CTAS GIS. OCC/CTAS/GIS baseline_history_trustworthy=false, searchers told.
+
+## Edge hunt (panel v3b) — sweep
+- Logged at 2026-12-16 18:23 UTC
+- 12 of 12 confirmed, 0 phantom; ARQQ session not company-stated (bmo likely); OCC and ARQQ baseline histories flagged untrustworthy. Wave 1 (6): LEN, MLKN (amc), IA, FCEL, OCC, KMX. Wave 2 (6) next turn: ARQQ, YB, FDS, GIS, ACN, CTAS. None shed.
