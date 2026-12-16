@@ -63,3 +63,6 @@
 ## Edge hunt (panel v3b) — 2026-12-16 amc + 2026-12-17 bmo — STARTED
 - Logged at 2026-12-16 18:13 UTC
 - Fired 18:10 UTC (13:10 ET). Universe 12 names (LEN.B folded into LEN): LEN, MLKN amc 12-16; ACN, CTAS, GIS, FDS, KMX, FCEL, YB, IA, ARQQ, OCC bmo 12-17. 12 baselines sealed into edge-panel-v3b/baselines (LEN and MLKN needed retries after Yahoo HTTPError). Plan: one edge-sweep, up to 12 unpriced-searcher-v3b (<=6 per turn, amc first), four panel-judge-v3b judges, two panel_score calls. No orders.
+## Edge hunt (panel) — baselines sealed
+- Logged at 2026-12-16 18:15 UTC
+- All 12 baselines sealed (CTAS and GIS succeeded on retry at ~18:13-18:15 UTC, before any searcher). Provenance stamped US-P. Sweep launched.
