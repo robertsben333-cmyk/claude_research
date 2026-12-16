@@ -55,3 +55,7 @@
 ## Stage EU — IBKR handoff
 - Logged at 2026-12-16 14:55 UTC
 - ibkr-handoff.json written for 2026-12-17: CURY long panel_pct 84 (4 judges). SES panel_pct 24, not in the book. Note: SES print is amc per issuer notice, so its true reaction window is 12-17 close -> 12-18 close.
+
+## Edge hunt (panel) — 2026-12-16 amc + 2026-12-17 bmo — STARTED
+- Logged at 2026-12-16 18:12 UTC
+- Fired 18:06 UTC (13:06 ET). Universe 12 names (LEN.B folded into LEN): LEN MLKN amc; ACN CTAS GIS FDS KMX FCEL YB IA ARQQ OCC bmo. Baselines sealed for 10; CTAS and GIS bars_failed (Yahoo HTTPError) on 6 tries, retrying before hunters. Plan: 1 sweep, up to 12 searchers (cap 20), 4 judges; step 3s flatten live then paper after searchers; step 6b buy.
