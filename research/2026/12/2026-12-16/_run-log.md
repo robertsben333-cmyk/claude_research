@@ -27,3 +27,7 @@
 ## Stage EU — Europe researcher — DONE
 - Logged at 2026-12-15 14:53 UTC
 - 2 hunted, 2 ranked (NCH2 +0.50, STEM -0.40), none above floor. Panel selected both 4 of 4 (NCH2 long 89, STEM short 84); both handed to the IBKR executor. Yahoo calendar unavailable on all ten markets; bankier 403. Published to main with EARNINGS_DATA_BRANCH=main.
+
+## Stage E-P amc exit — 2026-12-16
+- Logged at 2026-12-16 14:07 UTC
+- Fired 14:06 UTC (09:06 ET). Guards: live and paper both exit 0 (amc -> open as day, matched on placement). Verify --fix: live 26 exit legs all ok, paper 28 all ok; nothing UNFILLED, no rescues. Close --today-only: nothing sent and nothing refused on either account; no amc leg is due today because the 2026-12-15 edge-panel run opened no positions (entries [] in alpaca-orders.json and alpaca-orders-live.json).
