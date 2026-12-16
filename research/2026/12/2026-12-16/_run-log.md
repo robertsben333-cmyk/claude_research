@@ -35,3 +35,11 @@
 ## Stage EU — Europe researcher — STARTED
 - Logged at 2026-12-16 14:32 UTC
 - Fired 2026-12-16 ~14:31 UTC (15:31 Amsterdam). Sealing for event date 2026-12-17 (Thu). Plan: universe -> baselines -> provenance -> hunters in waves of 5 -> score -> 4-judge panel -> note -> IBKR handoff. Note: local main had diverged from a force-updated origin/main; this session works on a branch cut from origin/main and pushes HEAD:main via publish.sh.
+
+## Stage EU — IBKR
+- Logged at 2026-12-16 14:32 UTC
+- mode: environment config 'live', IBKR_ENVIRONMENT=None in this session (expected: no gateway here; executor server trades). No broker call made.
+
+## Stage EU — wave 1 launched
+- Logged at 2026-12-16 14:41 UTC
+- Event date 2026-12-17. Universe: 8 scheduled, 2 eligible (uk 1, it 1), 2 hunted, all eligible (no draw). Largest market uk 50%. Hunters: CURY (unpriced-hunter-uk), SES (unpriced-hunter-it, session_unresolved). Baselines sealed; provenance stamped.
