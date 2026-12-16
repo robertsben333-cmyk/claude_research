@@ -105,3 +105,7 @@
 ## Edge hunt (panel v3b) — done
 - Logged at 2026-12-16 18:49 UTC
 - Four v3b judges ran on pinned models (opus5, opus55, sonnet55, fable51), full coverage, no retry. Own history: FCEL short 84 selected (3 of 4 in own top 20%); 48 sizes appended to panel-history-v3b.json. E-P scale (dry run): FCEL short 87 selected. vs stage E-P: same single selection (FCEL), Spearman rho of panel_pct_signed +0.256 over 12 names; side disagreements MLKN, OCC, ARQQ, CTAS, IA. No orders, no alpaca_trade.py call, no shadow ledger. Note edge-panel-v3b/edge-note.md.
+
+## Holistic research — 2026-12-16 — STARTED
+- Logged at 2026-12-16 19:16 UTC
+- 19:16 UTC (14:16 ET). 12 names from E-P sweep, playbook hp.v5 + control hp.v1 on all names, 24 researchers in 3 waves (amc first). No orders.
