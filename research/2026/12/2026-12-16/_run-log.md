@@ -66,3 +66,7 @@
 ## Edge hunt (panel) — baselines sealed
 - Logged at 2026-12-16 18:15 UTC
 - All 12 baselines sealed (CTAS and GIS succeeded on retry at ~18:13-18:15 UTC, before any searcher). Provenance stamped US-P. Sweep launched.
+
+## Edge hunt (panel) — wave 1
+- Logged at 2026-12-16 18:18 UTC
+- Sweep: 12 of 12 confirmed, 0 phantom, 0 session unsettled. Hunting all 12 (cap 20, none shed). Wave 1 (8): LEN MLKN (amc) + IA FCEL OCC YB KMX FDS. Wave 2 next turn: ARQQ ACN CTAS GIS. OCC/CTAS/GIS baseline_history_trustworthy=false, searchers told.
