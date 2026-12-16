@@ -101,3 +101,7 @@
 ## Edge hunt (panel v3b) — panel STARTED
 - Logged at 2026-12-16 18:41 UTC
 - All 12 searchers finished (search_complete true, 0 unfinished, 0 retried); all 12 hunts carry expectations, next_guide and evidence_type on every finding (searcher unpriced-searcher-v3b, no fallback). edge_score: 12 rankable, 0 clear the 2.8 floor. V2 grounded written before first print. 12 packs, four v3b judges.
+
+## Edge hunt (panel v3b) — done
+- Logged at 2026-12-16 18:49 UTC
+- Four v3b judges ran on pinned models (opus5, opus55, sonnet55, fable51), full coverage, no retry. Own history: FCEL short 84 selected (3 of 4 in own top 20%); 48 sizes appended to panel-history-v3b.json. E-P scale (dry run): FCEL short 87 selected. vs stage E-P: same single selection (FCEL), Spearman rho of panel_pct_signed +0.256 over 12 names; side disagreements MLKN, OCC, ARQQ, CTAS, IA. No orders, no alpaca_trade.py call, no shadow ledger. Note edge-panel-v3b/edge-note.md.
