@@ -93,3 +93,7 @@
 ## Edge hunt (panel) — panel scored, note written
 - Logged at 2026-12-16 18:40 UTC
 - 4 of 4 judges on pinned agents, 12/12 coverage. Selected (panel_pct>=80, 4 judges): FCEL short 90. Next highest LEN short 61; no 70-79 names, so no top-up. Stage E edge-scores.json absent (Routine stopped).
+
+## Edge hunt (panel) — step 6b book
+- Logged at 2026-12-16 18:41 UTC
+- ~18:41 UTC (13:41 ET). Book: FCEL short only (panel_pct 90), 50% of equity, rest cash (no 70-79 names, no top-up). LIVE: equity $2,988, 190 sh short FILLED @ 7.862. PAPER: equity $22,018, 1399 sh short FILLED @ 7.86. Same book on both; no refusals, no unfilled entries. Exit due 2026-12-17 (bmo).
