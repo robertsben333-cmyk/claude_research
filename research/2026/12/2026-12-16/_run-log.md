@@ -77,3 +77,8 @@
 ## Edge hunt (panel) — wave 2
 - Logged at 2026-12-16 18:25 UTC
 - Done: YB IA LEN FDS MLKN (all search_complete true). Running: FCEL OCC KMX ARQQ ACN CTAS GIS (wave 2 launched as slots freed; 8-concurrent ceiling hit once).
+
+
+## Edge hunt (panel v3b) — wave 1 amc landed
+- Logged at 2026-12-16 18:31 UTC
+- LEN impact_sum -1.8 (10 findings), MLKN -0.5 (9 findings); both search_complete, both carry expectations/next_guide/evidence_type. Wave 2 part 1 launched: ARQQ, YB, FDS, GIS; ACN, CTAS when slots free.
