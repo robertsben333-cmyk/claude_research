@@ -97,3 +97,7 @@
 ## Edge hunt (panel) — step 6b book
 - Logged at 2026-12-16 18:41 UTC
 - ~18:41 UTC (13:41 ET). Book: FCEL short only (panel_pct 90), 50% of equity, rest cash (no 70-79 names, no top-up). LIVE: equity $2,988, 190 sh short FILLED @ 7.862. PAPER: equity $22,018, 1399 sh short FILLED @ 7.86. Same book on both; no refusals, no unfilled entries. Exit due 2026-12-17 (bmo).
+
+## Edge hunt (panel v3b) — panel STARTED
+- Logged at 2026-12-16 18:41 UTC
+- All 12 searchers finished (search_complete true, 0 unfinished, 0 retried); all 12 hunts carry expectations, next_guide and evidence_type on every finding (searcher unpriced-searcher-v3b, no fallback). edge_score: 12 rankable, 0 clear the 2.8 floor. V2 grounded written before first print. 12 packs, four v3b judges.
