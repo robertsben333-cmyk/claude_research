@@ -1,0 +1,686 @@
+[
+ {
+  "id": "eu/2026-12-17/CURY",
+  "hunter_definition": ".claude/agents/unpriced-hunter-uk.md",
+  "lessons_file": "researcher_europe/LESSONS.md",
+  "baseline": {
+   "market": "EU",
+   "submarket": "uk",
+   "submarket_name": "United Kingdom",
+   "language": "en",
+   "ticker": "CURY",
+   "yahoo_symbol": "CURY.L",
+   "tv_symbol": "LSE:CURY",
+   "company": "Currys PLC",
+   "industry": "Distribution Services",
+   "event_date": "2026-12-17",
+   "session": "bmo",
+   "session_unresolved": false,
+   "session_basis": "vendor flag -1",
+   "window": "close of the session before 2026-12-17 -> 2026-12-17 close",
+   "sealed_utc": "2026-12-16T14:41:00+00:00",
+   "sources": {
+    "tape": "https://query1.finance.yahoo.com/v8/finance/chart/CURY.L?range=3y&interval=1d",
+    "calendar": "TradingView public scanner",
+    "confirmation": "Investegate (RNS mirror)"
+   },
+   "tape": {
+    "spot": 137.4,
+    "currency": "GBp",
+    "run_up_20d_pct": -7.1,
+    "run_up_5d_pct": -1.58,
+    "run_up_60d_pct": -6.15,
+    "median_turnover_usd_20d": 2782432,
+    "realised_vol_20d_pct": 34.95,
+    "realised_vol_60d_pct": 26.18,
+    "bars_3y": 759
+   },
+   "options": {
+    "event_implied_move_pct": null,
+    "atm_spread_frac_of_mid": null,
+    "skew_25d_vol_points": null,
+    "reason": "No European single-stock option chain is retrievable from a free source. Yahoo returns 0 expiries and 0 contracts for .L, .DE and .PA symbols against 21 and 196 for AAPL on the same crumb; Eurex's daily reference file carries trading parameters but no settlement prices, no open interest and no underlying ISIN map, and its statistics page is JavaScript with no JSON endpoint. So there is no event-implied move and no skew, and this baseline supplies its own priced_lean_pct and anchor_quality from the national short registers instead. This holds for all ten markets; nothing measured in 2026-09 on …"
+   },
+   "consensus": {
+    "source": "https://query1.finance.yahoo.com/v10/finance/quoteSummary/CURY.L?modules=earningsHistory%2CfinancialData",
+    "quarters": [],
+    "analyst_count": null,
+    "analyst_band": "unknown",
+    "basis": "Sell-side coverage, carried because it is the measurable proxy for this stage's thesis. Phase 1 measured 1-2 analysts below $1m/day of turnover, 5-7 at $1-5m, 11-13 at $5-25m and 16-19 above, consistently across all three markets. eu_resolve.py ranks the hunt BY this band so the thesis is tested rather than selected on."
+   },
+   "history": {
+    "n": 2,
+    "basis": "observed_rns",
+    "source": "https://www.investegate.co.uk/company/CURY",
+    "median_abs_move_pct": 0.37,
+    "events": [
+     {
+      "move_pct": 0.62,
+      "date_used": "2025-07-31",
+      "headline": "Annual Financial Report",
+      "basis": "observed_rns"
+     },
+     {
+      "move_pct": 0.12,
+      "date_used": "2026-07-30",
+      "headline": "Annual Financial Report",
+      "basis": "observed_rns"
+     }
+    ],
+    "caveat": "Dates are REAL: each row is a results announcement the market's own archive records on that date, and the move is over this stage's own window. Only the UK (Investegate) and Norway (Oslo NewsWeb) reach this state; the other eight markets are estimated.",
+    "scale_is_lower_bound": false
+   },
+   "event_plausibility": {
+    "verdict": "fits_cadence",
+    "basis": "vendor forward calendar (TradingView), measured at a 2.2% phantom rate on 90 UK rows against the RNS record. Confirmation against Investegate (RNS mirror) is eu_resolve.py's job, after the fact.",
+    "calendar_source": "TradingView public scanner"
+   },
+   "positioning": {
+    "short_ratio_pct": 1.44,
+    "isin": "GB00B4Y7R145",
+    "position_date": "2026-12-01",
+    "issuer_as_published": "CURRYS PLC",
+    "short_ratio_prev_pct": 1.22,
+    "short_change_pct_pts": 0.22,
+    "stale_cache_days": null,
+    "covered": true,
+    "as_of": "2026-12-14",
+    "source": "https://www.fca.org.uk/publication/documents/aggregated-current-net-short-positions.csv",
+    "basis": "sum of disclosed net short positions at or above 0.5% of shares outstanding, as published by the national regulator"
+   },
+   "expected_move": {
+    "event_move_proxy_pct": 2.2,
+    "from_realised_vol_1d_pct": 2.2,
+    "from_history_median_pct": 0.37,
+    "basis": "the larger of (a) the median of this name's prior reactions and (b) a one-session move implied by 20-day realised volatility. It is NOT an option-implied move: nothing is paying for it and it carries no information about what the market expects from THIS print. It is a scale for how far this name travels. Phase 1 median realised move was 2.81% (UK), 3.12% (DE), 4.19% (FR) against Japan's 2.87%, with the tail intact in all three -- 42%, 27% and 52% maxima and no price limit to truncate them."
+   },
+   "lean_components": {
+    "short_squeeze": 0.864,
+    "short_building": -0.44,
+    "runup": 0.355
+   },
+   "priced_lean_pct": 0.779,
+   "priced_lean_basis": "Sum of the components above. Read eu_priced_in.lean_components(): every weight is a PRIOR borrowed from the US runs, none is measured on European data, and eu_resolve.py ranks each component separately so measurement can replace them. What matters is only that this is no longer identical to -0.05 * run_up_20d_pct, so the free control is a real rival again.",
+   "anchor_covered": true,
+   "anchor_coverage": {
+    "state": "disclosed",
+    "register": "FCA aggregated net short positions",
+    "as_of": "2026-12-14",
+    "source": "https://www.fca.org.uk/publication/documents/aggregated-current-net-short-positions.csv",
+    "basis": "`anchor_covered` is true only where the national short register returned a disclosed net short position for THIS issuer. A name the register was read for and does not name reads 0.0 -- real, but the 0.5% truncation floor rather than a measurement, and below $1m/day of turnover 168 of 190 sampled UK issuers read exactly that. The turnover floor moved from $1m to $200k on 2026-09-19, so this field is how the cost of that move is made visible: eu_resolve.py reports the Spearman split by it, with the count in each arm."
+   },
+   "anchor_quality": {
+    "magnitude": 0.5,
+    "direction": 0.45,
+    "anchor_state": "disclosed",
+    "basis": "magnitude: realised vol plus a reaction history, capped at 0.5 because neither is an option-implied move, and cut to 0.35 where that history is a cadence estimate rather than observed dates -- measured 2026-09-22, an estimated history lands mostly on ordinary sessions and its median absolute move runs about half an observed one. direction: how many of the two positioning components resolved, capped at 0.45 because neither is 25-delta skew and Europe has no margin-balance component to add, and held to 0.15 where the register was read and does not name this issuer -- a truncated zero is not a di…"
+   },
+   "event_occurred": null
+  },
+  "first_hunter_context": {
+   "bar": "FY27 adj PBT £202m, company-compiled consensus of 8 analysts as of 23 Sep 2026 (https://www.currysplc.com/investors/analyst-coverage-and-consensus/). The company cited £199m on 9 Sep (https://www.investegate.co.uk/announcement/rns/currys--cury/strong-start-to-the-year-in-uk-i-and-nordics/9764249). The H1 PBT bar of ~£32m is a single source: Panmure Liberum via Proactive/Yahoo, 30 Nov 2026 (https://uk.finance.yahoo.com/news/currys-shares-undervalued-ahead-interim-133000571.html). No two agreeing sources exist for H1, so the H1-dependent finding is capped small.",
+   "positioning_check": "FCA aggregated register: 1.44% net short as of position date 2026-12-01 (prev 1.22%, +0.22pt, mildly building), https://www.fca.org.uk/publication/documents/aggregated-current-net-short-positions.csv (baseline, as_of 2026-12-14). Not crowded, so there is no squeeze fuel and no strong informed-seller signal. JPMorgan AM crossed 5% (3.82% shares + 1.24% instruments) on 9 Dec, per TR-1 14 Dec.",
+   "already_public": [
+    {
+     "what": "Trading update for 17 weeks to 29 Aug 2026: UK&I LFL +6%, Nordics +9%, group +7%, gross margin stable, all FY guidance unchanged, comfortable with consensus FY27 adj PBT £199m; FY profit update to come after Peak; interims set for 17 Dec 2026",
+     "date": "2026-09-10",
+     "source": "https://www.investegate.co.uk/announcement/rns/currys--cury/strong-start-to-the-year-in-uk-i-and-nordics/9764249"
+    },
+    {
+     "what": "FY26 results: adj PBT £191m, net cash £176m, FY DPS 3.0p, new £50m buyback, c.£85m cash returns planned 2026/27, dividend cover to ~4.0x",
+     "date": "2026-07-02",
+     "source": "https://www.investegate.co.uk/announcement/rns/currys--cury/building-an-ever-stronger-currys/9648362"
+    },
+    {
+     "what": "Company-compiled consensus (8 analysts, as of 23 Sep 2026): FY27 PBT £202m, EPS 14.0p, DPS 3.4p, UK&I EBIT £160m, Nordics EBIT £105m, closing net cash £196m, buyback £50m",
+     "date": "2026-09-23",
+     "source": "https://www.currysplc.com/investors/analyst-coverage-and-consensus/"
+    },
+    {
+     "what": "Currys PR: PS5 unit sales +149% YoY May-Nov 2026 ahead of GTA VI launch (19 Nov)",
+     "date": "2026-11-18",
+     "source": "https://streamlinefeed.co.ke/news/gta-vi-launch-lifts-uk-console-sales-retailers-report"
+    }
+   ],
+   "new_in_release": [
+    {
+     "line": "reported_quarter",
+     "expect": "H1 (26 wks to 31 Oct) adj PBT. Single-source house-broker bar is ~£32m against £22m last year. Given +7% LFL over 17 weeks with stable margins, I lean to a modest beat (~£34-36m), but this is inferred from public LFL data and the last 9 weeks are unseen."
+    },
+    {
+     "line": "h2_trading",
+     "expect": "Peak/current trading paragraph. Nordics likely positive: the subsidiaries' own PR says Black Friday beat last year. UK is more likely 'consistent with expectations' or cautious, given BRC +0.6% and AO's 'softer trading'. Net slightly positive, low confidence."
+    },
+    {
+     "line": "guidance",
+     "expect": "Likely reiterated ('comfortable with consensus'), since the company said it updates FY profit expectations after Peak. A change is unlikely but would dominate the move."
+    },
+    {
+     "line": "cash_flow",
+     "expect": "unknown. H1 FCF was £84m last year. Period-end stock build ahead of Peak and the buyback could make H1 net cash look weaker. AO's H1 FCF fell 44% on working-capital normalisation."
+    },
+    {
+     "line": "dividend",
+     "expect": "Interim DPS up from 0.75p toward the ~4.0x-cover policy (consensus FY 3.4p). This is largely expected."
+    },
+    {
+     "line": "other",
+     "expect": "First results under CEO Fredrik Tønnesen (an insider, formerly Nordics head). A reset is unlikely, and no capital markets day has been announced."
+    }
+   ],
+   "session_check": "bmo. The 10 Sep 2026 RNS states 'The Group is scheduled to publish its interim results for 26 weeks ending 31 October 2026 on 17 December 2026'. Currys' results RNSs land at 07:00 London (18 Dec 2025 07:00 interims; 2 Jul 2026 07:00 finals) per https://www.investegate.co.uk/company/CURY. This is the habit, not a timestamp for the 17 Dec release itself."
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CURY.json",
+    "text": "The house broker's H1 adj PBT bar (~£32m vs £22m) looks undemanding against the company's own disclosed +7% group LFL (UK +6%, Nordics +9%) with stable gross margins and 'tight cost control' over 17 of the 26 weeks, which points to a modest H1 profit beat.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-17",
+    "source": "https://uk.finance.yahoo.com/news/currys-shares-undervalued-ahead-interim-133000571.html",
+    "source_date": "2026-11-30",
+    "reaction_history_on_this_line": "Dec 2025 interims: H1 PBT £22m (+144%) with guidance only maintained, and the stock closed +7.5% (gap +12.2%) per Yahoo daily bars. The last two releases (2 Jul -1.3%, 10 Sep -2.4%) sold good news.",
+    "why_not_priced": "The bar is one broker's number, not a published consensus. The company-compiled consensus has no H1 line. The stock fell ~7% from 147p (23 Nov) to 137p on AO/BRC read-across, which suggests H1 profit strength is not being bid. If a beat were expected, the shares would not sit at the late-November low into the print. But the LFL input is public, so analysts can model it.",
+    "independence": "The company's own 10 Sep trading update supplies the LFL and margin facts: https://www.investegate.co.uk/announcement/rns/currys--cury/strong-start-to-the-year-in-uk-i-and-nordics/9764249",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CURY.json",
+    "text": "Currys' own Nordic subsidiaries report Peak above last year: Elgiganten Sweden calls Black Friday 2026 a record that 'exceeds last year's record', and Elgiganten Denmark 'again exceeded last year's result' in Black Weeks, with the strongest growth in physical stores. This bodes well for the Nordic part (~40% of sales) of the current-trading paragraph.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-17",
+    "source": "https://via.tt.se/pressmeddelande/4672419/rekordstark-black-friday-elgiganten-summerar-arets-forsaljning-och-trender?lang=sv",
+    "source_date": "2026-12-03",
+    "reaction_history_on_this_line": "Nordics momentum drove the 18 Dec 2025 (+7.5%) and 19 May 2026 (+15.3%) reactions. Both releases carried strong Nordics EBIT.",
+    "why_not_priced": "These are Scandinavian-language consumer PR on local wires. The English previews (IG 4 Dec, Panmure 30 Nov) cite only the September trading update, and the stock's slide tracks UK-only data (AO, BRC). If the market had weighed Nordic Peak strength, Currys would not have traded down in step with AO, whose business is UK-only. The releases are marketing and unquantified, hence the small size.",
+    "independence": "Elgiganten Denmark, a separate subsidiary on a separate wire: https://via.ritzau.dk/pressemeddelelse/15322102/elgiganten-lofter-black-weeks-resultatet-med-vaekst-pa-tvaers-af-kategorier?publisherId=13561205 . Elkjøp Norway, 16 Nov: robot vacuum sales 8x, kitchen machines nearly +600% early in Black Week: https://kommunikasjon.ntb.no/pressemelding/19143677/nordmenn-hamstrer-robotstovsugere-under-black-week?publisherId=17848377",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CURY.json",
+    "text": "The UK Peak backdrop was weak. BRC-KPMG total retail sales rose only +0.6% in the 4 weeks to 28 Nov, Black Friday disappointed, and only beauty and children's clothing/toys were cited as growing. AO (24 Nov) said the consumer is cautious, the market highly competitive, and it expects 'softer trading to continue into the second half'. That is a risk to UK&I's current-trading language.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-17",
+    "source": "https://www.investegate.co.uk/announcement/rns/ao-world--ao./interim-results/9889949",
+    "source_date": "2026-11-24",
+    "reaction_history_on_this_line": "On AO's 24 Nov results Currys fell from 147.1 to 136.3 over two sessions (-7.3%, Yahoo bars). The read-across has already been charged once.",
+    "why_not_priced": "Mostly priced: the stock is -7.1% over 20 days and at the late-November low. What remains unpriced is only Currys' own UK Peak number, which neither AO nor BRC gives. AO's B2C retail revenue was +3% in Apr-Sep, while Currys' UK LFL was +6% in May-Aug, so Currys has been outgrowing AO.",
+    "independence": "BRC-KPMG November 2026 coverage: https://fashionunited.uk/news/retail/uk-clothing-and-footwear-sales-face-subdued-november-as-black-friday-disappoints/2026120891750",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CURY.json",
+    "text": "Gaming demand into Peak is strong but supply-constrained and low-margin. Currys disclosed PS5 units +149% YoY (May-Nov), and GTA VI launched 19 Nov, inside H2. Expert Reviews reports consoles 'virtually impossible to buy' amid 'RAMageddon' memory shortages.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-17",
+    "source": "https://streamlinefeed.co.ke/news/gta-vi-launch-lifts-uk-console-sales-retailers-report",
+    "source_date": "2026-11-19",
+    "reaction_history_on_this_line": "There is no isolated history for this line.",
+    "why_not_priced": "The figure was public on 18 Nov (City A.M., Evening Standard), so it is mostly priced. Consoles are low margin, and the RAM shortage cuts both ways for computing volumes. It is kept tiny.",
+    "independence": "Elkjøp Norway reports consoles +~350% early in Black Week, citing GTA VI: https://kommunikasjon.ntb.no/pressemelding/19143677/nordmenn-hamstrer-robotstovsugere-under-black-week?publisherId=17848377",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CURY.json",
+    "text": "Capital return capacity is large relative to the bar. FY26 closed with £176m net cash against a £100m floor, and in Sep the company expected year-end net cash 'well above' target. The £50m buyback had bought through 2 Nov (no purchases since, consistent with a closed period). The interim dividend is set to rise toward ~4.0x cover, so an upsized return or a higher interim is possible.",
+    "lands_on": "capital_return",
+    "leg": null,
+    "resolves_by": "2026-12-17",
+    "source": "https://www.investegate.co.uk/announcement/rns/currys--cury/transaction-in-own-shares/9854516",
+    "source_date": "2026-11-03",
+    "reaction_history_on_this_line": "The Jul 2026 new £50m buyback plus doubled dividend came with a -1.3% reaction. Capital returns have not moved this stock on their own.",
+    "why_not_priced": "Consensus already carries a £50m buyback and 3.4p DPS for FY27, so only an upsized return would be new. It sits largely inside what was guided, hence near zero.",
+    "independence": "FY26 results capital allocation section: https://www.investegate.co.uk/announcement/rns/currys--cury/building-an-ever-stronger-currys/9648362",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "CURY.json",
+    "text": "JPMorgan Asset Management crossed 5% of voting rights on 9 Dec 2026 (3.82% shares + 1.24% instruments, up from 4.94%), per a TR-1 filed 14 Dec. This is a modest institutional add into the print.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-17",
+    "source": "https://www.investegate.co.uk/announcement/rns/currys--cury/holding-s-in-company/9923461",
+    "source_date": "2026-12-14",
+    "reaction_history_on_this_line": "None.",
+    "why_not_priced": "It is a small change in an index-sized holder and probably carries no information. It is filed only because it is a sourced positioning fact dated inside the run-in.",
+    "independence": "none",
+    "i": 5
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "CURY.json",
+    "text": "FY27 profit expectations will be updated 'after the Peak trading period' (historically a January trading update, e.g. 21 Jan 2026 'Profit guidance above market expectations', +7.7%). The full-year guide change, if any, most likely lands then rather than on 17 Dec.",
+    "resolves_by": "2027-01-21",
+    "source": "https://www.investegate.co.uk/announcement/rns/currys--cury/strong-start-to-the-year-in-uk-i-and-nordics/9764249",
+    "i": 6
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "CURY.json",
+    "text": "ONS November 2026 retail sales are due 18 Dec 2026, the day after the window.",
+    "resolves_by": "2026-12-18",
+    "source": "https://www.ons.gov.uk/releases/retailsalesgreatbritainnovember2026timeseries",
+    "i": 7
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "CURY.json",
+    "text": "Baseline reaction history (0.62%, 0.12%) as this name's scale",
+    "source": "https://www.investegate.co.uk/company/CURY",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 8
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "CURY.json",
+    "text": "Panmure's own FY PBT of £195m below the £202m consensus, read as a downgrade risk",
+    "source": "https://uk.finance.yahoo.com/news/currys-shares-undervalued-ahead-interim-133000571.html",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 9
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CURY.json",
+    "text": "Driver of the 15 Dec 2026 -4.7% session (144.0 to 137.2p on 3.35m shares): searched FTSE 250 fallers and broker downgrades and found no attributable news. Kalkine 'Currys shares drop as UK consumer stocks come under fresh pressure' is undated and returned 403/empty to both tools.",
+    "i": 10
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CURY.json",
+    "text": "A published H1 consensus on currysplc.com: the consensus page carries FY lines only.",
+    "i": 11
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CURY.json",
+    "text": "UK electricals-specific November 2026 data (BRC category detail, Retail Economics): not found free.",
+    "i": 12
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CURY.json",
+    "text": "Swedish ElektronikBranschen October 2026 figures: not found. A September electronics decline was reported without a confirmed year.",
+    "i": 13
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CURY.json",
+    "text": "Currys UK Black Friday 2026 sales press release: none found.",
+    "i": 14
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CURY.json",
+    "text": "Proactive Investors (403 per stage notes): its Panmure note was read via the Yahoo UK syndication instead. lse.co.uk news returned a Cloudflare challenge. Sharecast was not attempted (403 per stage notes).",
+    "i": 15
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "CURY.json",
+    "text": "Any capital markets day or strategy event announced by the new CEO: none in the RNS list.",
+    "i": 16
+   }
+  ]
+ },
+ {
+  "id": "eu/2026-12-17/SES",
+  "hunter_definition": ".claude/agents/unpriced-hunter-it.md",
+  "lessons_file": "researcher_europe/LESSONS.md",
+  "baseline": {
+   "market": "EU",
+   "submarket": "it",
+   "submarket_name": "Italy",
+   "language": "it",
+   "ticker": "SES",
+   "yahoo_symbol": "SES.MI",
+   "tv_symbol": "MIL:SES",
+   "company": "SeSa S.p.A.",
+   "industry": "Distribution Services",
+   "event_date": "2026-12-17",
+   "session": "bmo",
+   "session_unresolved": true,
+   "session_basis": "vendor says unknown; defaulted to bmo because 339 of 379 measured UK results announcements landed before 08:00 -- the resolver measures BOTH windows for this row",
+   "window": "close of the session before 2026-12-17 -> 2026-12-17 close",
+   "sealed_utc": "2026-12-16T14:41:00+00:00",
+   "sources": {
+    "tape": "https://query1.finance.yahoo.com/v8/finance/chart/SES.MI?range=3y&interval=1d",
+    "calendar": "TradingView public scanner",
+    "confirmation": "eMarket STORAGE (Borsa Italiana OAM; WAF-intermittent, retried)"
+   },
+   "tape": {
+    "spot": 84.5,
+    "currency": "EUR",
+    "run_up_20d_pct": -5.74,
+    "run_up_5d_pct": -6.32,
+    "run_up_60d_pct": -10.25,
+    "median_turnover_usd_20d": 1873009,
+    "realised_vol_20d_pct": 33.72,
+    "realised_vol_60d_pct": 29.19,
+    "bars_3y": 759
+   },
+   "options": {
+    "event_implied_move_pct": null,
+    "atm_spread_frac_of_mid": null,
+    "skew_25d_vol_points": null,
+    "reason": "No European single-stock option chain is retrievable from a free source. Yahoo returns 0 expiries and 0 contracts for .L, .DE and .PA symbols against 21 and 196 for AAPL on the same crumb; Eurex's daily reference file carries trading parameters but no settlement prices, no open interest and no underlying ISIN map, and its statistics page is JavaScript with no JSON endpoint. So there is no event-implied move and no skew, and this baseline supplies its own priced_lean_pct and anchor_quality from the national short registers instead. This holds for all ten markets; nothing measured in 2026-09 on …"
+   },
+   "consensus": {
+    "source": "https://query1.finance.yahoo.com/v10/finance/quoteSummary/SES.MI?modules=earningsHistory%2CfinancialData",
+    "quarters": [],
+    "analyst_count": null,
+    "analyst_band": "unknown",
+    "basis": "Sell-side coverage, carried because it is the measurable proxy for this stage's thesis. Phase 1 measured 1-2 analysts below $1m/day of turnover, 5-7 at $1-5m, 11-13 at $5-25m and 16-19 above, consistently across all three markets. eu_resolve.py ranks the hunt BY this band so the thesis is tested rather than selected on."
+   },
+   "history": {
+    "n": 11,
+    "basis": "estimated_from_cadence",
+    "source": "TradingView last/next release dates, stepped backwards",
+    "median_abs_move_pct": 2.49,
+    "events": [
+     {
+      "move_pct": -1.25,
+      "date_used": "2024-02-15",
+      "date_estimated": "2024-02-17",
+      "days_from_estimate": -2,
+      "basis": "estimated"
+     },
+     {
+      "move_pct": 1.91,
+      "date_used": "2024-05-20",
+      "date_estimated": "2024-05-21",
+      "days_from_estimate": -1,
+      "basis": "estimated"
+     },
+     {
+      "move_pct": -1.95,
+      "date_used": "2024-08-27",
+      "date_estimated": "2024-08-23",
+      "days_from_estimate": 4,
+      "basis": "estimated"
+     },
+     {
+      "move_pct": 2.53,
+      "date_used": "2024-11-25",
+      "date_estimated": "2024-11-25",
+      "days_from_estimate": 0,
+      "basis": "estimated"
+     },
+     {
+      "move_pct": -3.46,
+      "date_used": "2025-03-03",
+      "date_estimated": "2025-02-27",
+      "days_from_estimate": 4,
+      "basis": "estimated"
+     },
+     {
+      "move_pct": -1.93,
+      "date_used": "2025-06-03",
+      "date_estimated": "2025-06-01",
+      "days_from_estimate": 2,
+      "basis": "estimated"
+     },
+     {
+      "move_pct": -3.9,
+      "date_used": "2025-09-02",
+      "date_estimated": "2025-09-03",
+      "days_from_estimate": -1,
+      "basis": "estimated"
+     },
+     {
+      "move_pct": 1.55,
+      "date_used": "2025-12-04",
+      "date_estimated": "2025-12-06",
+      "days_from_estimate": -2,
+      "basis": "estimated"
+     },
+     {
+      "move_pct": 2.58,
+      "date_used": "2026-03-10",
+      "date_estimated": "2026-03-10",
+      "days_from_estimate": 0,
+      "basis": "estimated"
+     },
+     {
+      "move_pct": -2.49,
+      "date_used": "2026-06-11",
+      "date_estimated": "2026-06-12",
+      "days_from_estimate": -1,
+      "basis": "estimated"
+     },
+     {
+      "move_pct": 2.69,
+      "date_used": "2026-09-10",
+      "date_estimated": "2026-09-14",
+      "days_from_estimate": -4,
+      "basis": "estimated"
+     }
+    ],
+    "caveat": "Dates are ESTIMATED by stepping the measured cadence gap backwards from the vendor's last release date; the move is the largest within +/-2 trading days of that estimate. A cadence prior, not a record that a print happened on that date. Use it as a SCALE for how far this name travels, never as evidence about a particular past date -- TRT was ranked, traded and never reported on exactly this mistake. AND THE SCALE IS BIASED LOW: most estimated dates land on ordinary sessions, so this median is ordinary-session volatility and not event volatility. Treat it as a LOWER BOUND on how far this name m…",
+    "scale_is_lower_bound": true
+   },
+   "event_plausibility": {
+    "verdict": "fits_cadence",
+    "basis": "vendor forward calendar (TradingView), measured at a 2.2% phantom rate on 90 UK rows against the RNS record. Confirmation against eMarket STORAGE (Borsa Italiana OAM; WAF-intermittent, retried) is eu_resolve.py's job, after the fact.",
+    "calendar_source": "TradingView public scanner"
+   },
+   "positioning": {
+    "short_ratio_pct": null,
+    "short_ratio_prev_pct": null,
+    "short_change_pct_pts": null,
+    "disclosed_sellers": null,
+    "covered": false,
+    "basis": "register unavailable: CONSOB's PncPubbl.xlsx did not download in 8 tries (the WAF serves a captcha page instead)",
+    "as_of": null,
+    "source": "https://www.consob.it/documents/11973/395154/PncPubbl.xlsx/fbefe0a2-795b-bad3-9369-beccbeb14f27"
+   },
+   "expected_move": {
+    "event_move_proxy_pct": 2.49,
+    "from_realised_vol_1d_pct": 2.12,
+    "from_history_median_pct": 2.49,
+    "basis": "the larger of (a) the median of this name's prior reactions and (b) a one-session move implied by 20-day realised volatility. It is NOT an option-implied move: nothing is paying for it and it carries no information about what the market expects from THIS print. It is a scale for how far this name travels. Phase 1 median realised move was 2.81% (UK), 3.12% (DE), 4.19% (FR) against Japan's 2.87%, with the tail intact in all three -- 42%, 27% and 52% maxima and no price limit to truncate them."
+   },
+   "lean_components": {
+    "short_squeeze": null,
+    "short_building": null,
+    "runup": 0.287
+   },
+   "priced_lean_pct": 0.287,
+   "priced_lean_basis": "Sum of the components above. Read eu_priced_in.lean_components(): every weight is a PRIOR borrowed from the US runs, none is measured on European data, and eu_resolve.py ranks each component separately so measurement can replace them. FOR THIS NAME THE LEAN IS THE RUN-UP ALONE, because the national short register could not be read -- so the baseline's lean and the free control are the same number and the control cannot be beaten by anything using it.",
+   "anchor_covered": false,
+   "anchor_coverage": {
+    "state": "register_unreadable",
+    "register": "CONSOB posizioni nette corte (PncPubbl.xlsx, per holder)",
+    "as_of": null,
+    "source": "https://www.consob.it/documents/11973/395154/PncPubbl.xlsx/fbefe0a2-795b-bad3-9369-beccbeb14f27",
+    "basis": "`anchor_covered` is true only where the national short register returned a disclosed net short position for THIS issuer. A name the register was read for and does not name reads 0.0 -- real, but the 0.5% truncation floor rather than a measurement, and below $1m/day of turnover 168 of 190 sampled UK issuers read exactly that. The turnover floor moved from $1m to $200k on 2026-09-19, so this field is how the cost of that move is made visible: eu_resolve.py reports the Spearman split by it, with the count in each arm."
+   },
+   "anchor_quality": {
+    "magnitude": 0.35,
+    "direction": 0.0,
+    "anchor_state": "register_unreadable",
+    "basis": "magnitude: realised vol plus a reaction history, capped at 0.5 because neither is an option-implied move, and cut to 0.35 where that history is a cadence estimate rather than observed dates -- measured 2026-09-22, an estimated history lands mostly on ordinary sessions and its median absolute move runs about half an observed one. direction: how many of the two positioning components resolved, capped at 0.45 because neither is 25-delta skew and Europe has no margin-balance component to add, and held to 0.15 where the register was read and does not name this issuer -- a truncated zero is not a di…"
+   },
+   "event_occurred": null
+  },
+  "first_hunter_context": {
+   "bar": "Company guide FY27: revenues +5/7.5%, EBITDA +5/10%, Group EAT adj +7.5/12.5% (https://www.sesa.it/wp-content/uploads/2026/09/Press-Release-Sesa-14th-september-2026-ENG-Q1-2027_FINAL_.pdf). Intermonte models mid-range (https://www.websim.it/static/upload/ses/sesa-15-09-26.pdf). No published Q2 consensus was found, so the quarter-level bar rests on one broker plus the company guide and every size is capped small.",
+   "positioning_check": "The CONSOB posizioni nette corte register (PncPubbl.xlsx, downloaded on the 1st retry this session, 114 positions, latest position date 2026-12-15) does not name Sesa (ISIN IT0004729759). So no net short at or above 0.5% is disclosed, which is the truncation floor and not proof that nobody is short. Building or covering is unknown. The baseline's covered:false was a download failure at seal time. Source: https://www.consob.it/documents/11973/395154/PncPubbl.xlsx/fbefe0a2-795b-bad3-9369-beccbeb14f27",
+   "already_public": [
+    {
+     "what": "Q1 FY27 (May-Jul 2026): revenues EUR901.1m +6.5%, EBITDA EUR65.3m +7.6%, Group EAT adj EUR30.1m +7.1%, NFP -EUR23.4m vs -EUR64.9m y/y. FY27 guide confirmed: revenues +5/7.5%, EBITDA +5/10%, Group EAT adj +7.5/12.5%. SSI growth 'expected to resume from the Q2 of 2027'.",
+     "date": "2026-09-14",
+     "source": "https://www.sesa.it/wp-content/uploads/2026/09/Press-Release-Sesa-14th-september-2026-ENG-Q1-2027_FINAL_.pdf"
+    },
+    {
+     "what": "Intermonte post-Q1: EBITDA 1.8% above its estimate, revenues c.1% above; FY27/28 estimates at mid-range of guidance; BUY, TP EUR125",
+     "date": "2026-09-15",
+     "source": "https://www.websim.it/static/upload/ses/sesa-15-09-26.pdf"
+    },
+    {
+     "what": "FY2026 results and the 2027-28 plan (revenues >EUR4bn, EBITDA EUR300m by 2028); the stock fell 12.55% that day",
+     "date": "2026-07-16",
+     "source": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/sesa-ricavi-per-oltre-4-miliardi-ed-ebitda-di-300-milioni-nel-piano-industriale-al-2028-61_2026-07-16_TLB.html?lang=it"
+    },
+    {
+     "what": "Notice: the call on 17 Dec 2026 at 6.15 p.m. CET follows board approval of the H1 report. No price-sensitive pre-release or guidance revision was found between Q1 and the print.",
+     "date": "2026-12-14",
+     "source": "https://www.sesa.it/wp-content/uploads/2026/12/Press-Release-Sesa-14th-December-2026-Conference-Call-ENG.pdf"
+    }
+   ],
+   "new_in_release": [
+    {
+     "line": "reported_quarter",
+     "expect": "Q2 (Aug-Oct 2026) is entirely new. Revenue is likely at or slightly above mid-guide, helped by ICT VAS price inflation, against a tough comparison (Q2 FY26 organic +9.4%, EBITDA EUR53.7m +8.5%). Slight lean up on revenue; EBITDA margin unknown."
+    },
+    {
+     "line": "other",
+     "expect": "Whether SSI returns to growth in Q2, as management said it would on 14 Sep. Unknown. A second negative quarter would be the most likely disappointment."
+    },
+    {
+     "line": "guidance",
+     "expect": "Most likely the FY27 guide is reiterated, possibly with an 'upper half' tilt. No change is expected."
+    },
+    {
+     "line": "cash_flow",
+     "expect": "NFP at 31 Oct vs -EUR119.0m a year earlier. The company trend is improving (+EUR41m y/y at July), but memory-price-driven working capital is a risk. Unknown, mild lean to improvement."
+    },
+    {
+     "line": "dividend",
+     "expect": "None at H1. The third buyback tranche is possible: EUR10m of the EUR20m authorisation is unused and tranche 2 ended 15 Dec."
+    }
+   ],
+   "session_check": "amc. The company's notice (14 Dec 2026) puts the stakeholder call on 17 Dec 2026 at 6.15 p.m. CET, 'following the Board of Directors approving the Consolidated Half-Year Financial Report as of October 31, 2026', which is after the 17:30 Milan close (https://www.sesa.it/wp-content/uploads/2026/12/Press-Release-Sesa-14th-December-2026-Conference-Call-ENG.pdf). Precedent: Q1 FY27 had its call at 6.00 p.m. on 14 Sep 2026, and the volume reacted on 15 Sep (https://www.sesa.it/wp-content/uploads/2026/09/Press-Release-Sesa-14th-september-2026-ENG-Q1-2027_FINAL_.pdf). By contrast, FY results with a 4.00 p.m. call (https://www.sesa.it/wp-content/uploads/2026/07/Press-Release-Sesa-9-July-2026-Conference-Call-ENG.pdf) moved in-session. Window: 2026-12-17 close to 2026-12-18 close. The calendar is confirmed on https://www.sesa.it/en/investors/."
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "SES.json",
+    "text": "Industry series point to strong value/enterprise IT distribution in Italy and steep price inflation into Sesa's Q2 (Aug-Oct). Context: Italian distribution +9% y/y in calendar Q2 2026, value segment +19%, servers +122%, corporate resellers +13%. European distribution PC ASPs rose almost 20% y/y in Q3 2026. Esprinet 9M 2026: V-Valley Solutions +13%, Screens +13% on price. This supports ICT VAS (about 60% of revenues) at or above Q1's +8.1% and group revenue at or above mid-guide.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-18",
+    "source": "https://www.contextworld.com/blog/-/blogs/italy-s-distribution-market-navigating-an-uneven-q2-recovery",
+    "source_date": "2026-07-29",
+    "reaction_history_on_this_line": "Q1 FY27 revenue c.1% above Intermonte with EBITDA +1.8% vs estimates, and the stock fell 1.66% the next session. Q2 FY26 'superiori alle attese' (Websim 20 Dec 2025) was followed by +4.48% on 19 Dec 2025 (Yahoo tape https://query1.finance.yahoo.com/v8/finance/chart/SES.MI?range=2y&interval=1d).",
+    "why_not_priced": "These are industry series and a competitor's nine months, not Sesa numbers, and Context itself flagged an H2 slowdown. If the market had priced a revenue beat, the stock would not be -6.3% over 5 sessions and -5.7% over 20 into the print while Reply and Esprinet were flat. It is partly priced as a known theme, which is why the finding is small. It also lands inside guidance (management guides ICT VAS mid-to-high single digit), and revenue inflation from prices does not carry margin.",
+    "independence": "European PC ASP +20% in Q3 2026 (Context via https://www.channelpartner.de/article/4253594/pc-preise-im-dritten-quartal-um-fast-20-prozent-gestiegen.html) and Esprinet 9M (Teleborsa above) are separate sources pointing the same way.",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "SES.json",
+    "text": "Memory-driven price inflation absorbs distributor working capital. Esprinet's net debt went to -EUR417.8m at 30 Sep 2026 from -EUR287.2m a year earlier. Sesa's ICT VAS distribution (Computer Gross) carries the same exposure, so the NFP at 31 Oct could disappoint against Sesa's own improving trend (-EUR23.4m vs -EUR64.9m y/y at 31 Jul; -EUR119.0m at 31 Oct 2025).",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-18",
+    "source": "https://www.teleborsa.it/DettaglioNews/253_2026-11-11_TLB/Esprinet-nove-mesi-in-crescita-a-doppia-cifra-confermata-guidance-Ebitda-per-il-2026.html",
+    "source_date": "2026-11-11",
+    "reaction_history_on_this_line": "None measured on this name. Luceco [sizing note removed] fell 5.5% on FCF on a day it raised guidance. Intermonte called out Sesa's LTM FCF of EUR203m as a pillar of the equity story (https://www.websim.it/static/upload/ses/sesa-15-09-26.pdf).",
+    "why_not_priced": "Sesa's own published cash trend is strongly positive, so the market has no reason to expect a working-capital hit. A transmission from a competitor's balance sheet is a hypothesis, which is why the finding is small. The company-level trend argues against it, and the range spans zero.",
+    "independence": "Context's note that warehouses are full of higher-priced stock (same Context URL as above) points the same way. Sesa's own July NFP points the other way.",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "SES.json",
+    "text": "Buyback tranche 2 (EUR5m, 15 Sep to 15 Dec 2026) expired the day before the seal, and EUR10m of the EUR20m authorisation approved on 27 Aug remains. Both earlier tranches were launched alongside a corporate event (AGM, then Q1), so a third tranche announced with H1 is plausible.",
+    "lands_on": "capital_return",
+    "leg": null,
+    "resolves_by": "2026-12-18",
+    "source": "https://www.sesa.it/wp-content/uploads/2026/09/Press-Release-Sesa-14th-september-2026-ENG-Q1-2027_FINAL_.pdf",
+    "source_date": "2026-09-14",
+    "reaction_history_on_this_line": "The Q1 release that launched tranche 2 was followed by -1.66%, so a buyback alone has not lifted this stock.",
+    "why_not_priced": "It is EUR5m on a market cap of about EUR1.3bn and is an inference about a board decision. It is small whether or not it is priced. The bid support ending on 15 Dec may have contributed to the weak tape into the print.",
+    "independence": "Intermonte notes that 'The Board has also launched a second Eu5mn share buy-back programme (within the Eu20mn authorised on 27 August), running from 15 September to 15 December' (https://www.websim.it/static/upload/ses/sesa-15-09-26.pdf). This is the same fact from a second source, not independent support for a new tranche.",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "SES.json",
+    "text": "Sesa fell 3.86% on 14 Dec 2026 on about twice normal volume (37,430 shares), the day the call notice was published, and fell 6.32% over 5 sessions, while Reply (+1.5%), Esprinet (+0.4%) and the FTSE MIB (0.0%) were flat that day. No news, broker note or filing explaining it was found.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-18",
+    "source": "https://query1.finance.yahoo.com/v8/finance/chart/SES.MI?range=2y&interval=1d",
+    "source_date": "2026-12-16",
+    "reaction_history_on_this_line": "There is no history for this. The weak tape is in the baseline run-up and the lean (+0.287).",
+    "why_not_priced": "It is the price itself, so it is priced by definition. It is filed because it is strange and could not be explained. An unexplained drawdown is worth 0, and it already sits in the free control and the lean.",
+    "independence": "Peer closes come from the same Yahoo endpoint (REY.MI, PRT.MI, FTSEMIB.MI). Teleborsa's 3 Nov 'giornata depressa per Sesa' (https://www.teleborsa.it/News/2026/11/03/piazza-affari-giornata-depressa-per-sesa-47_TLB-1LINER.html) gives no reason either.",
+    "i": 3
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "SES.json",
+    "text": "SSI 'growth expected to resume from Q2' as a directional finding",
+    "source": "https://www.sesa.it/wp-content/uploads/2026/09/Press-Release-Sesa-14th-september-2026-ENG-Q1-2027_FINAL_.pdf",
+    "first_hunter_reason": "duplicate",
+    "i": 4
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "SES.json",
+    "text": "Anitec-Assinform: Italian digital market +3.7% in 2026, PNRR impact EUR1.97bn in 2026 falling to EUR1.5bn in 2027",
+    "source": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/economia/digitale-italiano-a-844-miliardi-ma-resta-divario-con-pmi-183_2026-09-21_TLB.html?lang=it",
+    "first_hunter_reason": "outside_window",
+    "i": 5
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "SES.json",
+    "text": "Price-sensitive release or guidance revision (comunicato price sensitive / revisione guidance) between 14 Sep and 16 Dec 2026: the sesa.it press-release list shows only buyback, voting-rights, Andornet and call-notice items",
+    "i": 6
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "SES.json",
+    "text": "Q2 / H1 broker preview or consensus (Websim, Teleborsa, Milano Finanza, soldionline): none found for 2026. Only last year's (Dec 2025) previews surfaced",
+    "i": 7
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "SES.json",
+    "text": "Cause of the 14 Dec 2026 -3.86% drop: Teleborsa and Borsa Italiana news searches found nothing Sesa-specific",
+    "i": 8
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "SES.json",
+    "text": "eMarket STORAGE: the search page answered 403 on curl; eu_archive.day('it', 2026-12-11..16) returned None on all four days; last year's emarketstorage PDF (20251218_175633) answered 403 to both curl and WebFetch",
+    "i": 9
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "SES.json",
+    "text": "sesa.it PDFs answered 403 to curl and were read through WebFetch plus pdftotext",
+    "i": 10
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "SES.json",
+    "text": "Milano Finanza answered 403 / Cloudflare to both tools (July 2026 'cosa non convince il mercato' piece unread)",
+    "i": 11
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "SES.json",
+    "text": "Context Italy distribution data for calendar Q3 2026: not published or not found",
+    "i": 12
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "SES.json",
+    "text": "Management interviews Oct-Dec 2026 (Fabbroni): none found after March 2026",
+    "i": 13
+   }
+  ]
+ }
+]

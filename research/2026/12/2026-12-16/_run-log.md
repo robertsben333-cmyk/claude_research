@@ -43,3 +43,11 @@
 ## Stage EU — wave 1 launched
 - Logged at 2026-12-16 14:41 UTC
 - Event date 2026-12-17. Universe: 8 scheduled, 2 eligible (uk 1, it 1), 2 hunted, all eligible (no draw). Largest market uk 50%. Hunters: CURY (unpriced-hunter-uk), SES (unpriced-hunter-it, session_unresolved). Baselines sealed; provenance stamped.
+
+## Stage EU — wave 1 landed
+- Logged at 2026-12-16 14:51 UTC
+- CURY impact_sum +0.9 (6 findings; event confirmed by 10 Sep RNS, bmo assumed from 07:00 habit). SES +0.3 (4 findings); hunter found the release is AMC (call 18:15 CET 17 Dec, per sesa.it 14 Dec notice) so the true window is 12-17 close -> 12-18 close; baseline stays sealed as bmo (session_unresolved, resolver measures both windows).
+
+## Stage EU — panel STARTED
+- Logged at 2026-12-16 14:51 UTC
+- 2 packs, four judges
