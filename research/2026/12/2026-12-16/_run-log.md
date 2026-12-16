@@ -82,3 +82,10 @@
 ## Edge hunt (panel v3b) — wave 1 amc landed
 - Logged at 2026-12-16 18:31 UTC
 - LEN impact_sum -1.8 (10 findings), MLKN -0.5 (9 findings); both search_complete, both carry expectations/next_guide/evidence_type. Wave 2 part 1 launched: ARQQ, YB, FDS, GIS; ACN, CTAS when slots free.
+## Edge hunt (panel) — step 3s flatten
+- Logged at 2026-12-16 18:32 UTC
+- All 12 searchers returned by 18:32 UTC; hunt_status check: 0 unfinished of 12, no retries. Live: mode ok (enabled, keys present, kill switch off); flatten -> 0 positions held, nothing sold. Paper: flatten -> 0 positions held, nothing sold. No amc leg held (2026-12-15 run bought nothing).
+
+## Edge hunt (panel) — panel STARTED
+- Logged at 2026-12-16 18:32 UTC
+- 12 packs, four judges
