@@ -31,3 +31,7 @@
 ## Stage E-P amc exit — 2026-12-16
 - Logged at 2026-12-16 14:07 UTC
 - Fired 14:06 UTC (09:06 ET). Guards: live and paper both exit 0 (amc -> open as day, matched on placement). Verify --fix: live 26 exit legs all ok, paper 28 all ok; nothing UNFILLED, no rescues. Close --today-only: nothing sent and nothing refused on either account; no amc leg is due today because the 2026-12-15 edge-panel run opened no positions (entries [] in alpaca-orders.json and alpaca-orders-live.json).
+
+## Stage EU — Europe researcher — STARTED
+- Logged at 2026-12-16 14:32 UTC
+- Fired 2026-12-16 ~14:31 UTC (15:31 Amsterdam). Sealing for event date 2026-12-17 (Thu). Plan: universe -> baselines -> provenance -> hunters in waves of 5 -> score -> 4-judge panel -> note -> IBKR handoff. Note: local main had diverged from a force-updated origin/main; this session works on a branch cut from origin/main and pushes HEAD:main via publish.sh.
