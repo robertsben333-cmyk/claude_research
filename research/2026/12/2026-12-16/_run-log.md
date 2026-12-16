@@ -51,3 +51,7 @@
 ## Stage EU — panel STARTED
 - Logged at 2026-12-16 14:51 UTC
 - 2 packs, four judges
+
+## Stage EU — IBKR handoff
+- Logged at 2026-12-16 14:55 UTC
+- ibkr-handoff.json written for 2026-12-17: CURY long panel_pct 84 (4 judges). SES panel_pct 24, not in the book. Note: SES print is amc per issuer notice, so its true reaction window is 12-17 close -> 12-18 close.
