@@ -109,3 +109,7 @@
 ## Holistic research — 2026-12-16 — STARTED
 - Logged at 2026-12-16 19:16 UTC
 - 19:16 UTC (14:16 ET). 12 names from E-P sweep, playbook hp.v5 + control hp.v1 on all names, 24 researchers in 3 waves (amc first). No orders.
+
+## Holistic research — learning step
+- Logged at 2026-12-16 19:37 UTC
+- 24/24 hunts ok (YB evolving relaunched once after a self-reported unfinished search; GIS control launched a few minutes after its pair because of the 8-subagent cap). 0 recommendations. Resolve: 14 new name-arms. Gate OPEN (hp.v5 63/30 names, 8/3 days), drift alarm off (60 pairs, -0.01, t -1.46). Reflector: keep, no ops; revise KEPT hp.v5. Tomorrow: hp.v5. Note: SEC_USER_AGENT unset; some researchers hit sec.gov 403 and two used a placeholder address; auto mode blocked one SEC fetch and one Yahoo retry.
