@@ -89,3 +89,7 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-16 18:32 UTC
 - 12 packs, four judges
+
+## Edge hunt (panel) — panel scored, note written
+- Logged at 2026-12-16 18:40 UTC
+- 4 of 4 judges on pinned agents, 12/12 coverage. Selected (panel_pct>=80, 4 judges): FCEL short 90. Next highest LEN short 61; no 70-79 names, so no top-up. Stage E edge-scores.json absent (Routine stopped).
