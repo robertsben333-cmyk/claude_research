@@ -35,3 +35,7 @@
 ## Edge hunt (panel) — wave 1
 - Logged at 2026-12-17 18:20 UTC
 - Sweep: 10 of 24 confirmed, 14 phantom/unconfirmed (DRVN GSHD DAVA BZAI UROY VZLA phantom; HERE TKLF AVXL OTLK DGNX SIDU RR ZENA aggregator-only), 1 session unsettled (CSPI, bmo by pattern). Hunting all 10 (cap 20, the 14 unconfirmed shed per edge_degrade_order). Wave 1 (8): FWDI AVO SCHL BB NKE MU (amc) + CSPI WGO. Wave 2 next turn: CCL DRI.
+
+## Edge hunt (panel) — wave 1 progress
+- Logged at 2026-12-17 18:27 UTC
+- Done: BB CSPI MU FWDI (search_complete true). CCL launched in BB's slot, DRI in CSPI's (8-concurrent ceiling). CSPI session now confirmed bmo 8:30 ET (Earnings Whispers). MU searcher could not source two sweep-row claims (Wells Fargo downgrade 12-17, Apple $8.5B deal) and listed them in rejected_candidates.
