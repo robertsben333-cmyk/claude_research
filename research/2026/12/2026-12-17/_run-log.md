@@ -50,3 +50,6 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-17 18:32 UTC
 - 10 packs, four judges
+## Edge hunt (panel v3b) — wave 1
+- Logged at 2026-12-17 18:32 UTC
+- Sweep: 8 of 24 confirmed (AVO SCHL BB MU NKE amc; WGO CCL DRI bmo), 2 no-event from EDGAR (UROY VZLA), 14 unconfirmed by any company source (shed: unconfirmed first per edge_degrade_order). Note E-P's sweep confirmed 10 (also FWDI, CSPI). Hunting all 8 with unpriced-searcher-v3b. Wave 1 (6): AVO SCHL BB MU NKE WGO. Wave 2 next turn: CCL DRI.
