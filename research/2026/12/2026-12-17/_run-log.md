@@ -15,3 +15,7 @@
 ## Stage EU — universe sealed for 2026-12-18
 - Logged at 2026-12-17 14:41 UTC
 - 7 scheduled, 2 eligible above $100k, 2 hunted (all eligible, no draw): TKCC (de, session_unresolved, bmo assumed) and SKIS_B (se, bmo). Concentration: de 1, se 1. DE register read (TKCC truncated zero, anchor_covered false); SE register returned 0 rows (not covered). Provenance stamped. One wave of 2 hunters launched.
+
+## Stage EU — wave 1 done
+- Logged at 2026-12-17 14:49 UTC
+- 2 of 2 hunts written: TKCC (+0.10; 18 Dec is the Geschäftsbericht for results already released 7 Dec), SKIS_B (-1.0; Q1 bmo 07:00 CET confirmed). SKIS_B hunter reports FI moved its short register (baseline URL 'resource not found'; new: fi.se/sv/vara-register/fis-marknadsregister/blankning/register/) - eu_positioning's SE loader needs the new URL.
