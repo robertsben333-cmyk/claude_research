@@ -39,3 +39,6 @@
 ## Edge hunt (panel) — wave 1 progress
 - Logged at 2026-12-17 18:27 UTC
 - Done: BB CSPI MU FWDI (search_complete true). CCL launched in BB's slot, DRI in CSPI's (8-concurrent ceiling). CSPI session now confirmed bmo 8:30 ET (Earnings Whispers). MU searcher could not source two sweep-row claims (Wells Fargo downgrade 12-17, Apple $8.5B deal) and listed them in rejected_candidates.
+## Edge hunt (panel v3b) — 2026-12-17 amc + 2026-12-18 bmo — STARTED
+- Logged at 2026-12-17 18:22 UTC
+- Fired 18:10 UTC (13:10 ET), first command 18:11. api.nasdaq.com timed out on every attempt (requests x5, curl) and Yahoo's visualization API returned total 0, so the universe was built by hand from finance.yahoo.com/calendar/earnings (17 amc, first 25 of 48 rows) and earningswhispers.com (7 bmo, CUK folded into CCL) — 24 names, sources in universe.json. 24 baselines sealed (options chain on MU NKE BB CCL DRI WGO). Plan: one edge-sweep, up to 20 unpriced-searcher-v3b (amc first, <=6 per turn), panel of four v3b judges, two panel_score calls, note. No orders.
