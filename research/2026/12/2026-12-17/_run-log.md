@@ -31,3 +31,7 @@
 ## Edge hunt (panel) — 2026-12-17 amc + 2026-12-18 bmo — STARTED
 - Logged at 2026-12-17 18:14 UTC
 - Fired 18:07 UTC (13:07 ET). api.nasdaq.com timed out / 503 on every attempt (requests, curl, WebFetch), so the universe was built from Yahoo's calendar (17 amc) and Earnings Whispers (8 bmo; CUK folded into CCL by hand) — 24 names, source recorded in universe.json. 24 baselines sealed. Plan: one edge-sweep, up to 20 unpriced-searchers (amc first, <=8 per turn), flatten live then paper, panel of four, note, buy live then paper.
+
+## Edge hunt (panel) — wave 1
+- Logged at 2026-12-17 18:20 UTC
+- Sweep: 10 of 24 confirmed, 14 phantom/unconfirmed (DRVN GSHD DAVA BZAI UROY VZLA phantom; HERE TKLF AVXL OTLK DGNX SIDU RR ZENA aggregator-only), 1 session unsettled (CSPI, bmo by pattern). Hunting all 10 (cap 20, the 14 unconfirmed shed per edge_degrade_order). Wave 1 (8): FWDI AVO SCHL BB NKE MU (amc) + CSPI WGO. Wave 2 next turn: CCL DRI.
