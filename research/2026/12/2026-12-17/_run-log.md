@@ -54,3 +54,6 @@
 ## Edge hunt (panel) — panel scored, note written
 - Logged at 2026-12-17 18:39 UTC
 - 4 of 4 judges on pinned agents, 10/10 coverage. Selected (panel_pct>=80, 4 judges): none. Highest BB short 60 (k=3, Sonnet 5.5 dissents long), then CSPI short 55; no 70-79 names, so no top-up and an empty book. Stage E edge-scores.json absent (Routine stopped). V2 grounded written before the first print.
+## Edge hunt (panel v3b) — wave 1
+- Logged at 2026-12-17 18:32 UTC
+- Sweep: 8 of 24 confirmed (AVO SCHL BB MU NKE amc; WGO CCL DRI bmo), 2 no-event from EDGAR (UROY VZLA), 14 unconfirmed by any company source (shed: unconfirmed first per edge_degrade_order). Note E-P's sweep confirmed 10 (also FWDI, CSPI). Hunting all 8 with unpriced-searcher-v3b. Wave 1 (6): AVO SCHL BB MU NKE WGO. Wave 2 next turn: CCL DRI.
