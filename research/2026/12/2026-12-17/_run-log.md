@@ -73,3 +73,7 @@
 ## Edge hunt (panel v3b) — done
 - Logged at 2026-12-17 18:56 UTC
 - Four v3b judges ran (opus5, opus55, sonnet55, fable51; no fallback). No name selected: BB 79.6 short (3 of 4 consensus), WGO 69.9 long, CCL 60.4 long. E-P scale within 1.9 pts. Vs stage E-P on 8 common names: rho(panel_pct_signed) +0.33, neither stage selected any name. No orders placed.
+
+## Holistic research — 2026-12-17 — STARTED
+- Logged at 2026-12-17 19:16 UTC
+- 14:16 ET fire; pick from E-P sweep, playbook hp.v5 vs control hp.v1 on every name, then learning step (gate open 63/30 names, 8/3 days).
