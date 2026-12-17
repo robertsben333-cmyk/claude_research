@@ -23,3 +23,7 @@
 ## Stage EU — panel STARTED
 - Logged at 2026-12-17 14:50 UTC
 - 2 packs, four judges
+
+## Stage EU — IBKR handoff
+- Logged at 2026-12-17 14:54 UTC
+- ibkr-handoff.json for 2026-12-18: 1 name at panel_pct>=70 with four judges — SKIS_B short, pct 71.5 (offline plan: SELL 299 @ 189.3 SEK sealed spot, 49.9% of 10k EUR equity). Ranking: TKCC +0.10, SKIS_B -1.00, none above floor 2.8, panel selected none (3-of-4 rule). Note: last resolved EU run is 2026-10-16; SE short register URL moved (FI). Published to main.
