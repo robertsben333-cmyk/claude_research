@@ -50,3 +50,7 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-17 18:32 UTC
 - 10 packs, four judges
+
+## Edge hunt (panel) — panel scored, note written
+- Logged at 2026-12-17 18:39 UTC
+- 4 of 4 judges on pinned agents, 10/10 coverage. Selected (panel_pct>=80, 4 judges): none. Highest BB short 60 (k=3, Sonnet 5.5 dissents long), then CSPI short 55; no 70-79 names, so no top-up and an empty book. Stage E edge-scores.json absent (Routine stopped). V2 grounded written before the first print.
