@@ -77,3 +77,7 @@
 ## Holistic research — 2026-12-17 — STARTED
 - Logged at 2026-12-17 19:16 UTC
 - 14:16 ET fire; pick from E-P sweep, playbook hp.v5 vs control hp.v1 on every name, then learning step (gate open 63/30 names, 8/3 days).
+
+## Holistic research — learning step
+- Logged at 2026-12-17 19:36 UTC
+- gate open: hp.v5 75 resolved names / 9 run days (needs 30/3); no drift alarm (60 recent pairs, diff -0.009, t -1.62). Reflector: keep, no ops. Tomorrow runs hp.v5. Today: 20/20 hunts ok, 0 recommendations.
