@@ -61,3 +61,7 @@
 ## Edge hunt (panel) — step 6b book
 - Logged at 2026-12-17 18:41 UTC
 - ~18:41 UTC (13:41 ET). No name at panel_pct>=80 and none at 70-79, so no top-up: an empty book on both accounts. LIVE: plan + open sent nothing; equity $2,980.06, all cash. PAPER: plan + open sent nothing; equity $21,947.82, all cash. No orders, so no unfilled entries.
+
+## Edge hunt (panel v3b) — AVO unfinished, retried
+- Logged at 2026-12-17 18:43 UTC
+- AVO searcher's WebSearch refused for the shared per-turn budget ~13:55 ET (search_complete false); hunt moved to hunts/_unfinished/, fresh unpriced-searcher-v3b launched in a later turn (~18:5x UTC). BB NKE MU SCHL WGO finished, all carrying expectations/next_guide/evidence_type.
