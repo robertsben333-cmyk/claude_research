@@ -19,3 +19,7 @@
 ## Stage EU — wave 1 done
 - Logged at 2026-12-17 14:49 UTC
 - 2 of 2 hunts written: TKCC (+0.10; 18 Dec is the Geschäftsbericht for results already released 7 Dec), SKIS_B (-1.0; Q1 bmo 07:00 CET confirmed). SKIS_B hunter reports FI moved its short register (baseline URL 'resource not found'; new: fi.se/sv/vara-register/fis-marknadsregister/blankning/register/) - eu_positioning's SE loader needs the new URL.
+
+## Stage EU — panel STARTED
+- Logged at 2026-12-17 14:50 UTC
+- 2 packs, four judges
