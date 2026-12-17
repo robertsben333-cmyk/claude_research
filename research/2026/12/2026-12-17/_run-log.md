@@ -69,3 +69,7 @@
 ## Edge hunt (panel v3b) — panel STARTED
 - Logged at 2026-12-17 18:49 UTC
 - 8 packs (AVO BB MU NKE SCHL amc; CCL DRI WGO bmo), four v3b judges. All 8 hunts search_complete and carry the v3b fields (AVO on its retry). edge_score + V2 grounded written 18:48 UTC, before the first print.
+
+## Edge hunt (panel v3b) — done
+- Logged at 2026-12-17 18:56 UTC
+- Four v3b judges ran (opus5, opus55, sonnet55, fable51; no fallback). No name selected: BB 79.6 short (3 of 4 consensus), WGO 69.9 long, CCL 60.4 long. E-P scale within 1.9 pts. Vs stage E-P on 8 common names: rho(panel_pct_signed) +0.33, neither stage selected any name. No orders placed.
