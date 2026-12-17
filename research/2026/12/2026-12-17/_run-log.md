@@ -65,3 +65,7 @@
 ## Edge hunt (panel v3b) — AVO unfinished, retried
 - Logged at 2026-12-17 18:43 UTC
 - AVO searcher's WebSearch refused for the shared per-turn budget ~13:55 ET (search_complete false); hunt moved to hunts/_unfinished/, fresh unpriced-searcher-v3b launched in a later turn (~18:5x UTC). BB NKE MU SCHL WGO finished, all carrying expectations/next_guide/evidence_type.
+
+## Edge hunt (panel v3b) — panel STARTED
+- Logged at 2026-12-17 18:49 UTC
+- 8 packs (AVO BB MU NKE SCHL amc; CCL DRI WGO bmo), four v3b judges. All 8 hunts search_complete and carry the v3b fields (AVO on its retry). edge_score + V2 grounded written 18:48 UTC, before the first print.
