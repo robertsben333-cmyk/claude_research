@@ -42,3 +42,11 @@
 ## Edge hunt (panel v3b) — 2026-12-17 amc + 2026-12-18 bmo — STARTED
 - Logged at 2026-12-17 18:22 UTC
 - Fired 18:10 UTC (13:10 ET), first command 18:11. api.nasdaq.com timed out on every attempt (requests x5, curl) and Yahoo's visualization API returned total 0, so the universe was built by hand from finance.yahoo.com/calendar/earnings (17 amc, first 25 of 48 rows) and earningswhispers.com (7 bmo, CUK folded into CCL) — 24 names, sources in universe.json. 24 baselines sealed (options chain on MU NKE BB CCL DRI WGO). Plan: one edge-sweep, up to 20 unpriced-searcher-v3b (amc first, <=6 per turn), panel of four v3b judges, two panel_score calls, note. No orders.
+
+## Edge hunt (panel) — step 3s flatten
+- Logged at 2026-12-17 18:32 UTC
+- All 10 searchers returned by 18:31 UTC; hunt_status check: 0 unfinished of 10, no retries. Live: mode ok (enabled, keys present, kill switch off); flatten closed FCEL -190 (bmo leg from 2026-12-16, due today; unrealised -0.61%). Paper: flatten closed FCEL -1399 (-0.57%). No amc leg was held.
+
+## Edge hunt (panel) — panel STARTED
+- Logged at 2026-12-17 18:32 UTC
+- 10 packs, four judges
