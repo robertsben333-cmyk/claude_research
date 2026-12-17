@@ -7,3 +7,11 @@
 ## Stage EU — Europe researcher — STARTED
 - Logged at 2026-12-17 14:32 UTC
 - Fired 14:31 UTC 2026-12-17 (15:31 Amsterdam, markets open; sealed spots are intraday). Sealing for event date 2026-12-18 (Fri). Plan: universe -> baselines -> provenance -> hunters in waves of 5 -> score -> 4-judge panel -> note -> IBKR handoff.
+
+## Stage EU — IBKR
+- Logged at 2026-12-17 14:32 UTC
+- mode: execution_eu.auth tws, broker=IB Gateway on executor's server; local check line: 'would refuse: IBKR_ENVIRONMENT is None but execution_eu.environment is live' (expected here — no gateway/credentials in this session; only the handoff is ours).
+
+## Stage EU — universe sealed for 2026-12-18
+- Logged at 2026-12-17 14:41 UTC
+- 7 scheduled, 2 eligible above $100k, 2 hunted (all eligible, no draw): TKCC (de, session_unresolved, bmo assumed) and SKIS_B (se, bmo). Concentration: de 1, se 1. DE register read (TKCC truncated zero, anchor_covered false); SE register returned 0 rows (not covered). Provenance stamped. One wave of 2 hunters launched.
