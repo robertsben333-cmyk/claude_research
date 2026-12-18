@@ -21,3 +21,9 @@
 ## Edge hunt (panel) — 2026-12-18 amc — STARTED
 - Logged at 2026-12-18 18:12 UTC
 - Fired 18:06 UTC (13:06 ET). api.nasdaq.com proxy error/timeout on every attempt (requests x4, curl), as on 12-17; universe built by hand from finance.yahoo.com/calendar/earnings?day=2026-12-18 (4 AMC: UROY RR PLCE SGMO; TAS rows excluded) and Earnings Whispers + Digrin for Monday 12-21 bmo (none). 4 baselines sealed (SGMO bars_failed: Yahoo returns no price; PLCE 20d turnover ~$37k, below the $200k book floor). No option chains. Plan: one edge-sweep, up to 4 unpriced-searchers, flatten live then paper, panel of four, note, buy live then paper.
+
+## Edge hunt (panel) — 2026-12-18 — empty day
+- Logged at 2026-12-18 18:15 UTC
+- Sweep: 0 confirmed, 4 phantom. UROY had already reported (10-Q 2026-12-08). PLCE (Ch.11, Form 25 2026-12-16, now PLCEQ) and SGMO (bankrupt, Form 25 2026-10-07) are delisted. RR has no company source for the date (only a Nasdaq min-bid 8-K on 12-16). 0 searchers launched, nothing shed, nothing unfinished.
+- Step 3s: flatten live: 0 positions held, nothing sold. Flatten paper: 0 positions held, nothing sold. No amc leg was held.
+- edge_score: 0 of 4 rankable. edge_grounded_score written (all not rankable). panel_packs: 0 packs, so no judges ran. Step 6b: no book; plan --account live refused (no edge-scores-panel.json), and paper is the same, so open was not sent and both accounts are in cash. Stage E has no edge/ today (Routine stopped).
