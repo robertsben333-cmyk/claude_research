@@ -17,3 +17,7 @@
 - Universe for event date 2026-12-21 (Mon): 1 scheduled, 0 eligible, 0 hunted. The only row was RBLN_B (dk, Roblon A/S, inderes-dated annual report, session_unresolved), dropped below the turnover floor ($19,793 < $100,000/day). No market_closed flagged. Calendar sources read: uk RNS, de EQS, se/dk/fi inderes + Nasdaq fincal, no Euronext Oslo; pl bankier HTTP 403; Yahoo quote endpoint failed on every batch for all ten (same as the 12-16/17/18 runs). Pre-Christmas quiet Monday; floor not lowered. No baselines, hunters, scores or panel. Stopped per skill step 1.
 - IBKR handoff NOT written: ibkr_trade.py handoff refuses without edge-scores-panel.json (same tooling gap as 2026-12-11); not hand-fabricated. Executor has no book for 2026-12-21 (would be 0 names anyway); its 15:35 Amsterdam flatten runs regardless.
 - Publishing to main with EARNINGS_DATA_BRANCH=main pinned.
+
+## Edge hunt (panel) — 2026-12-18 amc — STARTED
+- Logged at 2026-12-18 18:12 UTC
+- Fired 18:06 UTC (13:06 ET). api.nasdaq.com proxy error/timeout on every attempt (requests x4, curl), as on 12-17; universe built by hand from finance.yahoo.com/calendar/earnings?day=2026-12-18 (4 AMC: UROY RR PLCE SGMO; TAS rows excluded) and Earnings Whispers + Digrin for Monday 12-21 bmo (none). 4 baselines sealed (SGMO bars_failed: Yahoo returns no price; PLCE 20d turnover ~$37k, below the $200k book floor). No option chains. Plan: one edge-sweep, up to 4 unpriced-searchers, flatten live then paper, panel of four, note, buy live then paper.
