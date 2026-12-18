@@ -27,3 +27,7 @@
 - Sweep: 0 confirmed, 4 phantom. UROY had already reported (10-Q 2026-12-08). PLCE (Ch.11, Form 25 2026-12-16, now PLCEQ) and SGMO (bankrupt, Form 25 2026-10-07) are delisted. RR has no company source for the date (only a Nasdaq min-bid 8-K on 12-16). 0 searchers launched, nothing shed, nothing unfinished.
 - Step 3s: flatten live: 0 positions held, nothing sold. Flatten paper: 0 positions held, nothing sold. No amc leg was held.
 - edge_score: 0 of 4 rankable. edge_grounded_score written (all not rankable). panel_packs: 0 packs, so no judges ran. Step 6b: no book; plan --account live refused (no edge-scores-panel.json), and paper is the same, so open was not sent and both accounts are in cash. Stage E has no edge/ today (Routine stopped).
+
+## Holistic research — 2026-12-18 — STARTED
+- Logged at 2026-12-18 19:16 UTC
+- Fired 19:15 UTC (14:15 ET). E-P published an empty day (0 of 4 confirmed by its sweep). Plan: pick from E-P's sweep (expect 0 names), then the learning step (resolve, evaluate, reflector if gate open).
