@@ -31,3 +31,7 @@
 ## Holistic research — 2026-12-18 — STARTED
 - Logged at 2026-12-18 19:16 UTC
 - Fired 19:15 UTC (14:15 ET). E-P published an empty day (0 of 4 confirmed by its sweep). Plan: pick from E-P's sweep (expect 0 names), then the learning step (resolve, evaluate, reflector if gate open).
+
+## Holistic research — learning step
+- Logged at 2026-12-18 19:20 UTC
+- Resolved 20 new name-arms (8 pending). Gate open: hp.v5 85/30 names, 10/3 days; no drift alarm (60 recent pairs, diff -0.011, t -1.78). Reflector proposed no edits (keep hp.v5): the P9 self-critique trigger was counted in full (15 cases, 67% vs 64% base, edit worth ~0.002 Brier); revise logged it. Tomorrow's run uses hp.v5.
