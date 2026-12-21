@@ -1,0 +1,582 @@
+[
+ {
+  "id": "us/2026-12-21/PAYX",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "PAYX",
+   "event_date": "2026-12-22",
+   "session": "bmo",
+   "as_of_utc": "2026-12-21T18:14:04+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-12-21",
+    "spot": 107.03,
+    "run_up_5d_pct": -2.06,
+    "run_up_20d_pct": -4.97,
+    "pct_from_52w_high": -15.95,
+    "pct_from_52w_low": 25.08,
+    "realised_vol_20d_annualised_pct": 25.3,
+    "avg_volume_20d": 2536358
+   },
+   "cik": "0000723531",
+   "history": {
+    "moves": [
+     {
+      "event_date": "2026-09-23",
+      "session": "bmo",
+      "move_pct": -8.77
+     },
+     {
+      "event_date": "2026-06-24",
+      "session": "bmo",
+      "move_pct": -1.72
+     },
+     {
+      "event_date": "2026-03-25",
+      "session": "bmo",
+      "move_pct": 3.03
+     },
+     {
+      "event_date": "2025-12-19",
+      "session": "bmo",
+      "move_pct": -1.72
+     },
+     {
+      "event_date": "2025-09-30",
+      "session": "bmo",
+      "move_pct": -1.38
+     },
+     {
+      "event_date": "2025-06-25",
+      "session": "bmo",
+      "move_pct": -9.4,
+      "session_conflict": {
+       "tagged_session": "bmo",
+       "volume_says": "bmo",
+       "event_day_volume": 9294200,
+       "next_day_volume": 3931500,
+       "median_20d_before": 1529900,
+       "move_as_tagged_pct": -9.4,
+       "move_if_bmo_pct": -9.4,
+       "note": "the event date carries the volume spike, so the market reacted on that date and the print was bmo. If tagged amc, the recorded move is the day-after give-back and may carry the wrong sign."
+      }
+     },
+     {
+      "event_date": "2025-03-26",
+      "session": "bmo",
+      "move_pct": 4.2
+     }
+    ],
+    "n": 7,
+    "basis": "8-K item 2.02 acceptance times (exact)",
+    "median_abs_move_pct": 3.03,
+    "max_abs_move_pct": 9.4,
+    "up_count": 2,
+    "session_conflicts": 1
+   },
+   "event_plausibility": {
+    "days_since_last_print": 90,
+    "median_gap_days": 91.0,
+    "ratio": 0.99,
+    "last_print": "2026-09-23",
+    "verdict": "fits_cadence",
+    "reason": "90 days since the last print against a 91-day cadence"
+   },
+   "options": {
+    "status": "ok",
+    "expiry": "2027-01-15",
+    "days_to_expiry": 25,
+    "atm_strike": 105.0,
+    "atm_iv_pct": 40.6,
+    "straddle_implied_move_pct": 8.32,
+    "event_implied_move_pct": 6.35,
+    "event_implied_move_basis": "8.32% straddle over 25 calendar days less 6.73% of ordinary 20d-realised movement, subtracted in variance",
+    "skew_25d_vol_points": 0.04,
+    "skew_note": "IV(25d put) - IV(25d call). Positive = the market is paying more for downside protection than for upside.",
+    "put_call_open_interest_ratio": 0.81,
+    "total_open_interest": 15322,
+    "atm_spread_frac_of_mid": 0.124,
+    "warnings": [],
+    "priced_direction_lean": "balanced"
+   },
+   "deadband_pct": 1.51,
+   "deadband_basis": "half the median of 7 prior reactions, floored at 1.5%",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": 6.35,
+   "expected_move_basis": "option straddle net of ordinary vol, front expiry",
+   "baseline_quality": {
+    "options_usable": true,
+    "history_events": 7,
+    "history_usable": 7,
+    "event_plausibility": "fits_cadence",
+    "priced_direction_available": true,
+    "tier": "full",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "Disputed. Revenue: $1.64B (+5.3% y/y) per Earnings Whispers 2026-12-15 (https://www.earningswhispers.com/article/PAYX/23436) against $1.62B per FMP (https://site.financialmodelingprep.com/market-news/paychex-set-to-announce-fiscal-second-quarter-earnings). The company guided FQ2 revenue growth to ~4% (~$1.62B on the prior-year $1.56B) and adjusted operating margin to ~40% (MarketBeat call highlights, 2026-09-23). Adj EPS: $1.29 (EW, whisper $1.30) and $1.28 (FMP), which roughly agree. FY27 guide: adj EPS $5.90-6.01 against Street $5.96; revenue $6.838-6.903B against Street $6.850B, the low end. Because the revenue bar has two disagreeing sources, every finding that depends on it is capped small.",
+   "positioning_check": "Short interest 19.87M shares and 6.6 days to cover as of 2026-10-30 (massive.com, https://massive.com/quote/payx, via the sweep). That is up from 18.8M and 4.3 days on 2026-09-30 (curvedtrading.com, FINRA, https://curvedtrading.com/stocks/payx/short-interest/), about 5.7% of float. No December settlement found. Not a crowded short. Option skew_25d is +0.04 vol points (balanced), put/call OI 0.81, event-implied move 6.35%. Run-up -4.97% over 20d and -2.06% over 5d; the stock is 16% off its 52-week high. EW says shares were roughly flat since the September print while the S&P 500 fell nearly 10%, so PAYX has been a relative outperformer.",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "PAYX.json",
+    "text": "Paychex's own Small Business Jobs Index (clients with fewer than 50 employees) fell 0.57 points in November 2026 to 98.64, from 99.21 in October and 99.15 in September. That is below the 99.38 of November 2025, a year-over-year deterioration in the last month of FQ2. Management Solutions (about 75% of revenue) grew only ~4% in FQ1 against a 5-6% FY guide that EW says is tracking the low end, so the guide needs an H2 acceleration and a softer employment base per client works against it. Weekly earnings growth rose to 3.09%, which partly offsets on per-employee pricing.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://www.paychex.com/newsroom/news-releases/small-business-employment-watch-november-2026",
+    "source_date": "2026-12-01",
+    "reaction_history_on_this_line": "Management Solutions coming in slightly light was the line on 2026-09-23, when the stock fell 8.77% on a headline beat. -9.4% on 2025-06-25 was also a guide/growth-driven drop. Five of the last seven prints were down.",
+    "why_not_priced": "The index is public but is read as a macro series rather than as Paychex's checks-per-client. If it had been priced as a Management Solutions miss, the 25-delta skew would lean to puts and not sit at a flat +0.04, and EW would not describe sentiment as 'slightly less' bearish than before the last print. Previews frame the stock on PEO momentum and say nothing about the November drop.",
+    "independence": "Partly contradicted by a broader series: ADP NER small establishments added +28k in Nov 2026 against -120k in Nov 2025 (finding 3). The September 2026 Watch (https://www.paychex.com/newsroom/news-releases/small-business-employment-watch-september-2026) and the November 2025 Watch (https://www.paychex.com/newsroom/news-releases/small-business-employment-watch-november-2025) give the comparison points, so they are the same series and not independent.",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "PAYX.json",
+    "text": "The Fed raised the funds rate 25bp on 2026-12-09 to 4.00-4.25%, its second hike of the year after September, and markets price two more in 2027. Paychex's September guide for interest on funds held for clients ($200-210M, raised from $195-205M) was set before the December hike. ADP raised its own client-funds interest outlook on 2026-10-28 to $1.59-1.61B from $1.54-1.56B, on a 3.8% average yield. A further nudge up to Paychex's float-income guide is likely. In dollars it is small: interest on funds is about 3% of revenue, so roughly $0.01-0.02 of EPS.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "source_date": "2026-12-09",
+    "reaction_history_on_this_line": "The float-income guide was raised on 2026-09-23 and the stock still fell 8.77%. This line has not driven the reaction on its own.",
+    "why_not_priced": "The hike is fully public, but the mechanical raise to Paychex's float guide is not in any preview: EW mentions only the September nudge. It is small enough that the Street's FY EPS of $5.96 at mid-range would barely move.",
+    "independence": "ADP FQ1 FY27 release (https://www.zacks.com/stock/news/3017547/adp-q1-earnings-beat-estimates-revenues-increase-marginally-yy), a direct peer raising the same line on the same rate path. Paychex FQ1 raise: https://finviz.com/news/394807/paychex-q1-revenue-rises-6-as-peo-and-insurance-outlook-is-raised",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "PAYX.json",
+    "text": "Broader small-business employment ran positive during FQ2. ADP's November 2026 National Employment Report showed small establishments (1-49) adding 28k jobs (15k at 1-19, 13k at 20-49) against -120k in November 2025. ADP's own FQ1 (Jul-Sep) had US pays per control up 2% against a ~1% full-year assumption. Both point to a stable-to-better payroll base for Paychex's client set than the year before.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://smallbiztrends.com/u-s-private-employers-add-76000-jobs-in-november-adp-reports/",
+    "source_date": "2026-12-02",
+    "reaction_history_on_this_line": "No clear history of PAYX moving on the macro employment backdrop. The stock trades on Management Solutions and the guide.",
+    "why_not_priced": "It is a public macro series, and transmission to Paychex is unconfirmed. If it were priced as company-specific support, the Street would not be anchored at the low end of the FY revenue guide ($6.850B).",
+    "independence": "ADP FQ1 pays per control +2%: https://www.zacks.com/stock/news/3017547/adp-q1-earnings-beat-estimates-revenues-increase-marginally-yy. It is a proxy and conflicts with finding 1's Paychex index.",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "PAYX.json",
+    "text": "The revenue bar may sit above the company guide. Earnings Whispers carries consensus revenue of $1.64B (+5.3% y/y) and says the Street expects more than the ~4% headline growth management guided, which is depressed by prior-year one-time items (a revenue synergy benefit and portfolio-repositioning gains). FMP carries $1.62B, in line with the guide. If the print lands at the guided ~4% (~$1.62B), half the bar sources read it as a miss.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://www.earningswhispers.com/article/PAYX/23436",
+    "source_date": "2026-12-15",
+    "reaction_history_on_this_line": "FQ1 revenue matched at $1.63B and the stock fell 8.77% on quality. In Dec 2025 FQ2 revenue rose 18% (Paycor) and the stock moved -1.72%.",
+    "why_not_priced": "Bar sources disagree. If the market held the $1.62B guide-consistent number, EW would not flag consensus as above the guide. Capped small because the bar is disputed.",
+    "independence": "FMP's $1.62B (https://site.financialmodelingprep.com/market-news/paychex-set-to-announce-fiscal-second-quarter-earnings) points the other way. The guide is from the 2026-09-23 call.",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "PAYX.json",
+    "text": "The PEO peers that reported after Paychex's September guide shrank their worksite employees. TriNet's WSEs fell 11% y/y in Q3 2026 (2026-10-29), and Insperity's average paid WSEEs fell ~2% to 307,265 with a lowered adjusted-EPS midpoint. Paychex raised its PEO and Insurance growth guide to 7-8% on WSEs accelerating to high single digits and referrals up ~50%. The October open-enrollment window falls inside FQ2, so PEO is the line carrying the quarter, against an industry that is contracting.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001000753/000100075326000101/a09302026-ex991earningsrel.htm",
+    "source_date": "2026-10-29",
+    "reaction_history_on_this_line": "The PEO raise on 2026-09-23 did not prevent a -8.77% day. PEO strength has not been rewarded.",
+    "why_not_priced": "Previews say 'PEO momentum must carry the story' without noting that the two pure-play peers are losing WSEs. If the read-through were priced, the 7-8% guide would be treated as at risk, yet the Street holds FY EPS at mid-range.",
+    "independence": "TriNet Q3 2026 release: https://finviz.com/news/411228/trinet-announces-third-quarter-2026-results-and-now-expects-to-deliver-earnings-at-the-top-end-of-earnings-per-share-guidance-range. Peer proxy: Paychex may be taking share, so this is sized small.",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "PAYX.json",
+    "text": "Paycor, acquired to drive mid-market growth inside Management Solutions, is growing in the high single digits against an original double-digit thesis, per the EW preview. It is one more drag on the 5-6% Management Solutions guide.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://finviz.com/news/433857/paychex-faces-a-tough-q2-comparison-as-peo-momentum-must-carry-the-story",
+    "source_date": "2026-12-15",
+    "reaction_history_on_this_line": "Part of the Management Solutions line that sank the September print (-8.77%).",
+    "why_not_priced": "Mostly priced: it is in the wire preview. Filed small. Paylocity (a direct mid-market competitor) raised recurring guide to ~9% on 2026-11-05, so the competitive bar is firm.",
+    "independence": "Paylocity FQ1 FY27: https://www.panabee.com/news/paylocity-earnings-q1-2027. Same EW document as finding 4.",
+    "i": 5
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "PAYX.json",
+    "text": "Short interest rose from 18.8M shares and 4.3 days to cover (2026-09-30) to 19.87M and 6.6 days (2026-10-30), while the stock held flat as the S&P 500 fell ~10%. That is a moderately building short into a print with balanced skew, giving some squeeze fuel if Management Solutions and the guide hold.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://curvedtrading.com/stocks/payx/short-interest/",
+    "source_date": "2026-09-30 settlement",
+    "reaction_history_on_this_line": "No squeeze history on PAYX prints. Up-moves have been +3.03% and +4.2% at most.",
+    "why_not_priced": "About 5.7% of float is not crowded, so the effect is small. Days to cover rising partly reflects lower volume.",
+    "independence": "massive.com via the sweep: https://massive.com/quote/payx",
+    "i": 6
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "PAYX.json",
+    "text": "Form 144 proposed-sale notices clustered across Oct-Nov 2026 (2026-10-14, 10-21 x2, 10-23, 10-27, 11-10, 11-16 x2), alongside Form 4s and a 13G/A on 2026-11-13. This is insider or affiliate selling into the quarter. It is likely routine (founder/affiliate programmes) and not verified as discretionary.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000723531&type=&dateb=&owner=include&count=40",
+    "source_date": "2026-11-16",
+    "reaction_history_on_this_line": "None.",
+    "why_not_priced": "Public on EDGAR but not read in previews. The sellers' identities were not checked.",
+    "independence": "none",
+    "i": 7
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "PAYX.json",
+    "text": "December 2026 analyst rating or target changes on PAYX: none dated found (latest is BMO's PT cut to $113 on 2026-09-24)",
+    "i": 8
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "PAYX.json",
+    "text": "Paychex 8-Ks since FQ1: only Item 5.07 (annual meeting vote, 2026-10-16), with no M&A, guidance or executive change",
+    "i": 9
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "PAYX.json",
+    "text": "December 2026 FINRA short-interest settlement for PAYX: not found",
+    "i": 10
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "PAYX.json",
+    "text": "Full FQ1 call transcript text (benzinga, bullfincher, marketbeat): blocked or truncated, so Q2 guide figures come from secondary summaries",
+    "i": 11
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "PAYX.json",
+    "text": "Paycom Q3 2026 small-business commentary: nothing specific beyond a raised FY guide",
+    "i": 12
+   }
+  ]
+ },
+ {
+  "id": "us/2026-12-21/RFIL",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "RFIL",
+   "event_date": "2026-12-21",
+   "session": "amc",
+   "as_of_utc": "2026-12-21T18:14:09+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-12-21",
+    "spot": 8.75,
+    "run_up_5d_pct": 22.72,
+    "run_up_20d_pct": 38.67,
+    "pct_from_52w_high": -59.3,
+    "pct_from_52w_low": 54.87,
+    "realised_vol_20d_annualised_pct": 93.4,
+    "avg_volume_20d": 202999
+   },
+   "cik": "0000740664",
+   "history": {
+    "moves": [
+     {
+      "event_date": "2026-09-14",
+      "session": "bmo",
+      "move_pct": -12.31,
+      "session_conflict": {
+       "tagged_session": "bmo",
+       "volume_says": "bmo",
+       "event_day_volume": 1310900,
+       "next_day_volume": 589000,
+       "median_20d_before": 168100,
+       "move_as_tagged_pct": -12.31,
+       "move_if_bmo_pct": -12.31,
+       "note": "the event date carries the volume spike, so the market reacted on that date and the print was bmo. If tagged amc, the recorded move is the day-after give-back and may carry the wrong sign."
+      }
+     },
+     {
+      "event_date": "2026-06-15",
+      "session": "amc",
+      "move_pct": -9.27
+     },
+     {
+      "event_date": "2026-03-16",
+      "session": "amc",
+      "move_pct": 12.32
+     },
+     {
+      "event_date": "2026-01-14",
+      "session": "amc",
+      "move_pct": 22.61
+     },
+     {
+      "event_date": "2025-09-11",
+      "session": "amc",
+      "move_pct": -13.13
+     },
+     {
+      "event_date": "2025-06-16",
+      "session": "amc",
+      "move_pct": 0.0
+     },
+     {
+      "event_date": "2025-03-17",
+      "session": "amc",
+      "move_pct": 8.89
+     }
+    ],
+    "n": 7,
+    "basis": "8-K item 2.02 acceptance times (exact)",
+    "median_abs_move_pct": 12.31,
+    "max_abs_move_pct": 22.61,
+    "up_count": 3,
+    "session_conflicts": 1
+   },
+   "event_plausibility": {
+    "days_since_last_print": 98,
+    "median_gap_days": 91.0,
+    "ratio": 1.08,
+    "last_print": "2026-09-14",
+    "verdict": "fits_cadence",
+    "reason": "98 days since the last print against a 91-day cadence"
+   },
+   "options": {
+    "status": "ok",
+    "expiry": "2027-01-15",
+    "days_to_expiry": 25,
+    "atm_strike": 7.5,
+    "atm_iv_pct": 110.0,
+    "straddle_implied_move_pct": 24.57,
+    "event_implied_move_pct": 14.5,
+    "event_implied_move_basis": "24.57% straddle over 25 calendar days less 24.86% of ordinary 20d-realised movement, subtracted in variance",
+    "skew_25d_vol_points": -11.76,
+    "skew_note": "IV(25d put) - IV(25d call). Positive = the market is paying more for downside protection than for upside.",
+    "put_call_open_interest_ratio": 0.14,
+    "total_open_interest": 1134,
+    "atm_spread_frac_of_mid": 0.353,
+    "warnings": [
+     "ATM bid-ask spread 35% of mid; implied move is indicative only"
+    ],
+    "priced_direction_lean": "upside paid"
+   },
+   "deadband_pct": 6.16,
+   "deadband_basis": "half the median of 7 prior reactions, floored at 1.5%",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": 14.5,
+   "expected_move_basis": "option straddle net of ordinary vol, front expiry",
+   "baseline_quality": {
+    "options_usable": true,
+    "history_events": 7,
+    "history_usable": 7,
+    "event_plausibility": "fits_cadence",
+    "priced_direction_available": true,
+    "tier": "full",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "Q4 FY26 (Aug-Oct 2026). Revenue consensus $24.8M (Yahoo, 2 analysts, range $24.2M-$25.41M, https://finance.yahoo.com/quote/RFIL/analysis/) and about $25.4M (Earnings Whispers 2026-12-15, https://www.earningswhispers.com/article/RFIL/23435); Chartmill $25.3M. EPS (non-GAAP) $0.20 at Yahoo, cut from $0.27 thirty days ago and $0.28 sixty days ago, with 2 down-revisions in the last 7 days; $0.18 at Earnings Whispers. Company guide from the 2026-09-14 call: Q4 sales 'roughly the same or above' Q3's $23.96M (https://www.webull.com/news/15576880968565760). The consensus sits $0.8-1.4M above the guided floor. Next quarter (Q1 FY27, seasonally the lowest): 1 analyst, $20.81M / $0.10. FY27: $97.3M / $0.77, cut from $0.89.",
+   "positioning_check": "Short interest 710.5K shares, 6.3 days to cover, as of 2026-11-30 per massive.com (https://massive.com/quote/rfil), up from 667K on the 2026-11-13 settlement in the sweep row. That is about 6.5% of 10.85M shares outstanding and roughly 7-7.5% of float: moderate, not crowded. Baseline: 25-delta skew -11.76 vol points (calls dearer than puts, 'upside paid'), put/call OI 0.14, event-implied move 14.5% (ATM spread 35% of mid, so indicative only), run-up +22.7% over 5 days and +38.7% over 20 days, but still -59% from the $22.30 52-week high. Before the run the stock was $7.13 on 2026-12-15 (Earnings Whispers). The option market and the tape both lean up into the print.",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "RFIL.json",
+    "text": "Q3 FY26's 35.6% gross margin included a one-time $0.3M tariff refund, worth about 125bp of the $23.96M quarter and about $0.02-0.03 per share before tax. Without it the margin was about 34.3%, roughly flat on the 34.0% a year earlier. If Q4 matches Q3 sales at the ex-refund margin, the arithmetic gives about $0.16-0.17 non-GAAP EPS against a $0.18-0.20 bar, so the bar needs about $25M+ of sales or margin expansion.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://quartr.com/events/rf-industries-ltd-rfil-q3-2026_oSbVGJvO",
+    "source_date": "2026-09-14",
+    "reaction_history_on_this_line": "Q3 FY26 (2026-09-14) printed record sales, $0.19 non-GAAP against a $0.20 consensus, and a flat-ish Q4 guide; the stock fell 12.31%. March 2026 rose 12.3% and January 2026 rose 22.6% on sales plus gross-margin growth. The stock has paid for margin.",
+    "why_not_priced": "The Earnings Whispers preview and the call transcript summary carry the 35.6% headline margin as the baseline and do not mention the refund. If the market had priced a lower margin, the stock would not have run +39% into the print with calls bid. The EPS consensus cut from $0.27 to $0.20 may already reflect part of this.",
+    "independence": "Earnings Whispers flags margin slippage from 'mix shifts or tariff costs' as the key risk (https://www.earningswhispers.com/article/RFIL/23435). The 10-Q (https://www.sec.gov/Archives/edgar/data/740664/000143774926030230/rfil20260731c_10q.htm) confirms the 35.6% from reported gross profit but the excerpt read did not show the refund line.",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "RFIL.json",
+    "text": "Backlog arithmetic from the Q3 release: Q3 opened with about $20.1M of backlog (derived: $18.6M ending backlog + $23.96M sales - $22.5M bookings) and turned it into $23.96M of sales. Q4 opened lower at $18.6M, but backlog had risen to $19.8M by 2026-09-14, six weeks into Q4. Rising backlog while shipping roughly $11-12M implies about $12M+ of bookings in those six weeks, a book-to-bill pace above 1.0. Earnings Whispers names book-to-bill above 1.0 as the key test.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://finviz.com/news/391489/rf-industries-reports-third-quarter-fiscal-year-2026-financial-results",
+    "source_date": "2026-09-14",
+    "reaction_history_on_this_line": "The Q3 book-to-bill of 0.94 and 'softer bookings' came with the -12.3% reaction on 2026-09-14. Q2 bookings were a record (per the Q3 call), and that June print fell 9.3%. Bookings alone have not reliably moved the stock.",
+    "why_not_priced": "Every preview anchors on the 0.94 Q3 book-to-bill and calls bookings 'soft' (Earnings Whispers, 2026-12-15: 'shipping faster than it is replacing backlog'). None does the six-week backlog walk, so this reading is absent from the wire. This is an inference: the shipments in the six weeks are not disclosed.",
+    "independence": "Management said year-to-date bookings are ahead of year-to-date sales (https://www.webull.com/news/15576880968565760). The same press release underlies both the opening and the six-week backlog figure.",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "RFIL.json",
+    "text": "Both covering analysts cut their estimates in the last 30 days. Q4 EPS consensus went from $0.27 (30 days ago) and $0.28 (60-90 days ago) to $0.20, FY26 from $0.69 to $0.60 and FY27 from $0.89 to $0.77, with 2 down-revisions in the last 7 days. Q1 FY27 EPS was raised from $0.00 to $0.10. The bar the print faces is lower than it was a month ago.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://finance.yahoo.com/quote/RFIL/analysis/",
+    "source_date": "2026-12-21",
+    "reaction_history_on_this_line": "Q3 missed a $0.20 consensus by $0.01 and fell 12.3%. The beats in Jan and Mar 2026 (Q2 beat $0.14 vs $0.09) rose 22.6% and 12.3%; the June print fell 9.3% despite the beat.",
+    "why_not_priced": "Only two analysts cover the name. The Earnings Whispers preview (2026-12-15) still quotes $0.18 and does not mention the cut. A lowered bar is partly priced by definition, which is why this is sized small. The FY27 cut cuts both ways for the guide.",
+    "independence": "Chartmill reports the Q4 revenue estimate revised down 3.24% over three months (search snippet, https://www.chartmill.com/stock/quote/RFIL/estimates).",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "RFIL.json",
+    "text": "Positioning into the print: the stock is up 22.7% over 5 days and 38.7% over 20 days, from $7.13 on 2026-12-15 to $8.75, with calls bid (25-delta skew -11.76, put/call OI 0.14). On 2026-09-14 the same setup (a run-up into a record quarter with a 'flat or above' guide) fell 12.3%, and September 2025 fell 13.1%. Short interest is a moderate 710K shares, 6.3 days to cover, which cushions but does not cancel a sell-the-news reaction.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://www.earningswhispers.com/article/RFIL/23435",
+    "source_date": "2026-12-15",
+    "reaction_history_on_this_line": "From the baseline: 3 of 7 prints rose. The print after the stock had run (Sep 2026) fell 12.3%. The January 2026 Q4 print rose 22.6% from a lower base.",
+    "why_not_priced": "This is a call on the market's own positioning, not hidden information. It runs against the call skew, and the case against the option market is only that this name's last post-run-up print sold off. Sized small for that reason.",
+    "independence": "Sealed baseline tape and option fields (run_up_5d 22.72, run_up_20d 38.67, skew -11.76); short interest from massive.com (https://massive.com/quote/rfil). No document explains the five-day rally; I found no news for it.",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "RFIL.json",
+    "text": "Peer with overlapping cost exposure: Clearfield (fiber connectivity, enclosures and cabling, quarter ended Sep 2026, reported 2026-11-10) saw gross margin fall to 30.7% from 34.6% a year earlier and 31.8% the prior quarter. It cited tariffs on Chinese fiber and higher sheet-metal costs, and missed EPS ($0.00 vs $0.06). RFIL's custom cabling (42% of Q3 sales) and NEMA 4 enclosures sit on similar inputs. Clearfield also guided FY27 revenue up about 30%, so the demand side was strong.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://finviz.com/news/420468/clearfield-reports-fourth-quarter-and-full-year-fiscal-2026-results",
+    "source_date": "2026-11-10",
+    "reaction_history_on_this_line": "RFIL has rallied on gross-margin expansion (January and March 2026). No precedent for RFIL trading on a peer's print.",
+    "why_not_priced": "This is a peer print from after RFIL last spoke and is not cited in any RFIL preview. It is a proxy: RFIL says its US-based manufacturing and diversified supply chain manage 'ever-shifting' tariffs, and it has kept gross margin above 30% in six of seven quarters.",
+    "independence": "Proxy only; no RFIL document confirms the cost pressure. RFIL's CEO cited 'continued cost increases' as a headwind in January 2026 (https://www.fool.com/earnings/call-transcripts/2026/01/15/rf-industries-rfil-q4-2025-earnings-transcript/).",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "RFIL.json",
+    "text": "Forward guide drivers: on the Q3 call management said small cell (Integrated Systems, -6.7% YoY in Q3, 25% of sales) was behind its start-of-year plan but would build into Q4 and FY27 ('really bullish'), and that NEMA 4 edge enclosures would accelerate in FY27. Verizon, the carrier and edge-compute counterparty, said on 2026-10-26 that 2026 capex of $16-16.5B is on track ($11.9B through Q3, so about $4.1-4.6B in Q4). It also said it has about $4B of signed AI Connect deals, including 'hundreds of millions' from edge computing locations, with revenue impact starting in 2027. That supports the FY27 edge narrative RFIL is likely to repeat.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://www.verizon.com/about/sites/default/files/2026-11/vz_3q26_transcript_2026-10-26rem_0.pdf",
+    "source_date": "2026-10-26",
+    "reaction_history_on_this_line": "RFIL gives only qualitative guidance. The 'flat or above' Q4 guide on 2026-09-14 was met with -12.3%. The January 2026 call ('another year of growth') was followed by +22.6%. The guide line has moved the stock both ways by double digits.",
+    "why_not_priced": "Verizon's edge-compute commentary is from a large-cap call that no RFIL preview links to RFIL. FY27 EPS consensus was just cut from $0.89 to $0.77, which would not have happened if analysts were leaning on an edge acceleration. This is a macro-to-company link: RFIL's COO called the Verizon-Google edge deal 'not a one-to-one indicator' for RFIL.",
+    "independence": "RFIL Q3 call remarks on small cell and NEMA 4 (https://www.webull.com/news/15576880968565760) are a different document from Verizon's call. Q1 is seasonally the lowest quarter, per the January 2026 call (https://www.fool.com/earnings/call-transcripts/2026/01/15/rf-industries-rfil-q4-2025-earnings-transcript/), so a soft Q1 remark is expected, not a negative.",
+    "i": 5
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "RFIL.json",
+    "text": "Customer concentration in the 10-Q for the quarter ended 2026-07-31: the aerospace customer fell to 11% of Q3 sales from 15% a year earlier; wireless provider B is 17% of receivables; wireless provider A went from 11% of sales a year earlier to none. The filing states customers 'could stop buying our products at any time' with no minimum purchase obligations. These are concentration facts with no direction for this print.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://www.sec.gov/Archives/edgar/data/740664/000143774926030230/rfil20260731c_10q.htm",
+    "source_date": "2026-09-14",
+    "reaction_history_on_this_line": "No observed reaction to a customer disclosure. B. Riley asked about carrier concentration on the Q3 call.",
+    "why_not_priced": "It is in the public 10-Q and carries no directional information for Q4. Filed at 0 for completeness.",
+    "independence": "On the Q3 call management said top customers 'shift in rank' and buy across product lines (https://www.webull.com/news/15576880968565760).",
+    "i": 6
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "RFIL.json",
+    "text": "No financing event ahead of the print. EDGAR shows no S-3, ATM or new credit agreement since 2025-11-06, the date of the last 1.01/2.03 8-K, an Eclipse Business Capital facility. The revolver was paid down from $7.84M to $5.72M over nine months; cash was $4.45M at 2026-07-31. The only filings since September are Form 4s on 2026-10-14, a recurring quarterly pattern on the 14th of Jan/Apr/Jul/Oct, and the 2026-09-16 item 5.07 vote. There is no dilution overhang into the print despite the run-up.",
+    "lands_on": "financing",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000740664&type=&dateb=&owner=include&count=40",
+    "source_date": "2026-12-21",
+    "reaction_history_on_this_line": "No financing event in the window of the baseline history.",
+    "why_not_priced": "It is an absence, worth 0. Filed so the panel knows the sweep's 'ATM/shelf' angle was checked and came back empty. The 10-Q's going-concern basis note mentions dependence on the EBC facility; that is standard wording and no covenant pressure was disclosed.",
+    "independence": "The 10-Q liquidity note (https://www.sec.gov/Archives/edgar/data/740664/000143774926030230/rfil20260731c_10q.htm).",
+    "i": 7
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "RFIL.json",
+    "text": "Sweep row: 'DAC' means direct-attach-copper data-center cabling, so hyperscaler capex drives it",
+    "source": "https://www.fool.com/earnings/call-transcripts/2026/01/15/rf-industries-rfil-q4-2025-earnings-transcript/",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 8
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "RFIL.json",
+    "text": "Sweep row: the stock 'roughly tripled over six months', about an $80M cap",
+    "source": "https://stockanalysis.com/stocks/rfil/",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 9
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "RFIL.json",
+    "text": "Clearfield's 30% FY27 growth guide and data-center PO as a positive demand read-through for RFIL",
+    "source": "https://finviz.com/news/420468/clearfield-reports-fourth-quarter-and-full-year-fiscal-2026-results",
+    "first_hunter_reason": "duplicate",
+    "i": 10
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "RFIL.json",
+    "text": "News or catalyst for the +22.7% five-day rally into 2026-12-21 (MarketBeat 403; searches returned only stale January 2026 rally stories and a 2026-11-27 AAII +6.76% item)",
+    "i": 11
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "RFIL.json",
+    "text": "Analyst actions in Oct-Dec 2026: none found after the 2026-09-15 target cuts (B. Riley $15 to $12, Lake Street $19 to $17); Lake Street hosted a virtual meeting on 2026-10-01",
+    "i": 12
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "RFIL.json",
+    "text": "Insider open-market buys or sells: only the quarterly Form 4 pattern on 2026-10-14 (Bibisi and two others); transaction codes not read",
+    "i": 13
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "RFIL.json",
+    "text": "ATM / shelf / S-3: none on EDGAR",
+    "i": 14
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "RFIL.json",
+    "text": "Small cell detail in Verizon's 3Q26 call: none in the first ten pages; capex and edge commentary only",
+    "i": 15
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "RFIL.json",
+    "text": "Hiring page, product changelog, customer forum: not productive for a contract cable and interconnect manufacturer; not pursued further",
+    "i": 16
+   }
+  ]
+ }
+]

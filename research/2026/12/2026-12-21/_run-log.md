@@ -33,3 +33,11 @@
 ## Edge hunt (panel v3b) — sweep
 - Logged at 2026-12-21 18:26 UTC
 - 12 eligible (6 below the $200k floor set aside: BLIN CLGN DGNX GWH JOB PLCE). Sweep confirmed 2 from company releases: RFIL amc 12-21, PAYX bmo 12-22. Not confirmed (shed as unconfirmed, budget.edge_degrade_order): AVXL GSHD CNTY BZAI SIDU ZENA DAVA (late filers, no announced date); phantoms DRVN VZLA OPHI. Hunting 2 names with unpriced-searcher-v3b (named agent).
+
+## Edge hunt (panel) — step 3s flatten
+- Logged at 2026-12-21 18:28 UTC
+- 18:28 UTC: both searchers returned search_complete (RFIL impact_sum -0.2, PAYX -0.8); hunt_status 0 unfinished of 2. Live: mode ok (live.enabled true, kill switch off), flatten held 0 positions, nothing to sell. Paper: flatten held 0 positions, nothing to sell. No amc leg still held.
+
+## Edge hunt (panel) — panel STARTED
+- Logged at 2026-12-21 18:28 UTC
+- 2 packs (RFIL, PAYX), four judges. edge_grounded_score.py ran before the first print and wrote edge-scores-grounded.json.
