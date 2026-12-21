@@ -11,3 +11,11 @@
 ## Stage EU — panel STARTED
 - Logged at 2026-12-21 14:46 UTC
 - Hunts done: HBH (de) impact_sum 0.0, LIKE (uk) +0.1. 2 packs, four judges.
+
+## Stage EU — IBKR handoff
+- Logged at 2026-12-21 14:49 UTC
+- mode: execution_eu.auth tws; local 'would refuse: IBKR_ENVIRONMENT is None' as expected (no gateway here). Handoff written for 2026-12-22: 1 name, LIKE (uk) long, panel_pct 80.2, all four judges (offline plan 4,931 sh @ 0.4635 GBP on a placeholder 10k EUR equity; the server sizes against the real account). HBH panel_pct 4, not in the book.
+
+## Stage EU — Europe ranking for 2026-12-22 — DONE
+- Logged at 2026-12-21 14:49 UTC
+- 6 scheduled, 2 eligible, 2 hunted (uk LIKE, de HBH); impact_sum LIKE +0.10, HBH 0.00, none above 2.8. Panel 4/4 members, no fallback: LIKE pct 80 long (k=2, not selected), HBH pct 4. Yahoo calendar unavailable all ten markets; PL bankier 403. Published to main with EARNINGS_DATA_BRANCH=main pinned.
