@@ -19,3 +19,7 @@
 ## Stage EU — Europe ranking for 2026-12-22 — DONE
 - Logged at 2026-12-21 14:49 UTC
 - 6 scheduled, 2 eligible, 2 hunted (uk LIKE, de HBH); impact_sum LIKE +0.10, HBH 0.00, none above 2.8. Panel 4/4 members, no fallback: LIKE pct 80 long (k=2, not selected), HBH pct 4. Yahoo calendar unavailable all ten markets; PL bankier 403. Published to main with EARNINGS_DATA_BRANCH=main pinned.
+
+## Edge hunt (panel) — 2026-12-21 amc + 2026-12-22 bmo — STARTED
+- Logged at 2026-12-21 18:15 UTC
+- Fired 18:06 UTC (13:06 ET), first command 18:07. api.nasdaq.com read-timeout/proxy error on every attempt (requests x4, curl), third day running; universe built from finance.yahoo.com/calendar/earnings (Dec 21, 25 of 35 rows) + digrin.com 12-21 and 12-22, sources in universe.json. 28 sealed, 9 below the $200k turnover floor (ASPU BLIN CLGN CTOR CTXR DGNX GWH JOB SEAC, moved to baselines/_below_floor/), 19 eligible (18 amc incl. 11 session_unresolved from digrin; PAYX bmo 12-22). Options chain only on RFIL and PAYX. Plan: one edge-sweep, up to 19 unpriced-searchers (amc first, <=8 per turn), flatten live then paper, panel of four, note, buy live then paper.
