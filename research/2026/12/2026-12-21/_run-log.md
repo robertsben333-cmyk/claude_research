@@ -30,3 +30,6 @@
 ## Edge hunt (panel) — sweep + wave 1
 - Logged at 2026-12-21 18:21 UTC
 - Sweep: 2 confirmed (RFIL amc 12-21, PAYX bmo 12-22), 11 phantom (OCC OPXS VZLA already reported; DAVA 20-F unfiled, no date; VENU nothing announced; OPHI vendor row only; DRVN GSHD CNTY SIDU BZAI late 10-Q/restatement, no date set), 6 session-unsettled/unconfirmed (OPTT MSS AVXL YCBD ZENA OTLK). Hunting 2 of 2 confirmed, 0 shed; one wave (RFIL first).
+## Edge hunt (panel v3b) — sweep
+- Logged at 2026-12-21 18:26 UTC
+- 12 eligible (6 below the $200k floor set aside: BLIN CLGN DGNX GWH JOB PLCE). Sweep confirmed 2 from company releases: RFIL amc 12-21, PAYX bmo 12-22. Not confirmed (shed as unconfirmed, budget.edge_degrade_order): AVXL GSHD CNTY BZAI SIDU ZENA DAVA (late filers, no announced date); phantoms DRVN VZLA OPHI. Hunting 2 names with unpriced-searcher-v3b (named agent).
