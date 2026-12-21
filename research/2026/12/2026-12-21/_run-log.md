@@ -7,3 +7,7 @@
 ## Stage EU — Europe researcher — STARTED
 - Logged at 2026-12-21 14:32 UTC
 - Fired 14:31 UTC 2026-12-21 (15:31 Amsterdam, markets open; sealed spots are intraday). Sealing for event date 2026-12-22 (Tue, next European session). Plan: universe -> baselines -> provenance -> hunters in waves of 5 -> score -> 4-judge panel -> note -> IBKR handoff.
+
+## Stage EU — panel STARTED
+- Logged at 2026-12-21 14:46 UTC
+- Hunts done: HBH (de) impact_sum 0.0, LIKE (uk) +0.1. 2 packs, four judges.
