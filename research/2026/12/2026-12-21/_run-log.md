@@ -26,3 +26,7 @@
 ## Edge hunt (panel v3b) — 2026-12-21 amc + 2026-12-22 bmo — STARTED
 - Logged at 2026-12-21 18:19 UTC
 - Fired 18:10 UTC (13:10 ET), first command 18:11. api.nasdaq.com timed out / HTTP2 INTERNAL_ERROR on every attempt (requests x4, curl), as on 12-17 and 12-18, so the universe was built by hand: 17 amc from finance.yahoo.com/calendar/earnings?day=2026-12-21 (first 25 of 35 rows; BMO/TAS/TNS/OTC rows excluded) and 1 bmo (PAYX) from earningswhispers.com/calendar/20261222 — 18 names, sources in universe.json. 18 baselines sealed (option chains on RFIL and PAYX; CLGN only 1 usable bar; PLCE spot 0.17 and GWH 0.001 look delisted/stale). Plan: one edge-sweep, up to 18 unpriced-searcher-v3b (amc first, <=6 per turn), panel of four v3b judges, two panel_score calls, note. No orders.
+
+## Edge hunt (panel) — sweep + wave 1
+- Logged at 2026-12-21 18:21 UTC
+- Sweep: 2 confirmed (RFIL amc 12-21, PAYX bmo 12-22), 11 phantom (OCC OPXS VZLA already reported; DAVA 20-F unfiled, no date; VENU nothing announced; OPHI vendor row only; DRVN GSHD CNTY SIDU BZAI late 10-Q/restatement, no date set), 6 session-unsettled/unconfirmed (OPTT MSS AVXL YCBD ZENA OTLK). Hunting 2 of 2 confirmed, 0 shed; one wave (RFIL first).
