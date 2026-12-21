@@ -52,3 +52,7 @@
 ## Edge hunt (panel v3b) — panel STARTED
 - Logged at 2026-12-21 18:35 UTC
 - 2 hunts back, both search_complete and both with expectations/next_guide/evidence_type (named agent unpriced-searcher-v3b, no fallback): RFIL +0.60, PAYX -1.10, none above 2.8. 2 packs, four v3b judges.
+
+## Edge hunt (panel v3b) — 2026-12-21 amc + 2026-12-22 bmo — DONE
+- Logged at 2026-12-21 18:39 UTC
+- 4/4 v3b judges on pinned agents, no fallback; coverage 2/2 each. panel_score dry-run on E-P scale -> edge-scores-panel-epscale.json (RFIL 85.0 S, PAYX 15.9 L); own history -> edge-scores-panel.json (8 sizes appended to panel-history-v3b.json; panel-history.json untouched): RFIL 84.4 short SELECTED (k=3), PAYX 16.8 long. vs E-P: RFIL selected in both (E-P 89.9 S); PAYX side differs (E-P 42.5 S). V2 written before the print; edge_context run. No orders, no alpaca_trade.py, no shadow ledger.
