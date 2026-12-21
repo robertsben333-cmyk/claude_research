@@ -49,3 +49,6 @@
 ## Edge hunt (panel) — step 6b book
 - Logged at 2026-12-21 18:34 UTC
 - ~18:35 UTC (13:35 ET). Book: RFIL short only (panel_pct 90; no 70-79 names, so no top-up; PAYX 42 not traded). LIVE: equity $2,980, 168 sh short sent and FILLED @ 8.8106 ($1,487, 49.9%). PAPER: equity ~$21.9k, 1,239 sh short sent and FILLED @ 8.80 ($10,965, 50.0%). Same name both accounts; no unfilled entry. Exit 2026-12-22 (amc -> open via the 09:00 ET E-PX Routine; E-P flatten is the net).
+## Edge hunt (panel v3b) — panel STARTED
+- Logged at 2026-12-21 18:35 UTC
+- 2 hunts back, both search_complete and both with expectations/next_guide/evidence_type (named agent unpriced-searcher-v3b, no fallback): RFIL +0.60, PAYX -1.10, none above 2.8. 2 packs, four v3b judges.
