@@ -45,3 +45,7 @@
 ## Edge hunt (panel) — panel + note
 - Logged at 2026-12-21 18:33 UTC
 - Panel 4/4 members on pinned models, no fallback. RFIL panel_pct 90 short (opus5 99, opus55 72, sonnet55 92, fable51 96; k=3) SELECTED; PAYX 42 short, not selected. No stage E run today (edge/ absent). Note published; buying next.
+
+## Edge hunt (panel) — step 6b book
+- Logged at 2026-12-21 18:34 UTC
+- ~18:35 UTC (13:35 ET). Book: RFIL short only (panel_pct 90; no 70-79 names, so no top-up; PAYX 42 not traded). LIVE: equity $2,980, 168 sh short sent and FILLED @ 8.8106 ($1,487, 49.9%). PAPER: equity ~$21.9k, 1,239 sh short sent and FILLED @ 8.80 ($10,965, 50.0%). Same name both accounts; no unfilled entry. Exit 2026-12-22 (amc -> open via the 09:00 ET E-PX Routine; E-P flatten is the net).
