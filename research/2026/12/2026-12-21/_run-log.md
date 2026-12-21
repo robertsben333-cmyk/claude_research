@@ -60,3 +60,7 @@
 ## Holistic research — 2026-12-21 — STARTED
 - Logged at 2026-12-21 19:16 UTC
 - Fired 19:16 UTC (14:16 ET). E-P sweep on main; pick: 2 names (RFIL amc, PAYX bmo), both arms each, playbook hp.v5 vs control hp.v1. 4 holistic-researchers in one wave.
+
+## Holistic research — learning step
+- Logged at 2026-12-21 19:22 UTC
+- Resolve: 0 new, 8 pending. Gate OPEN (hp.v5 85/30 names, 10/3 days), no drift alarm (60 pairs, -0.011, t -1.78). Reflector: keep, no ops (nothing new resolved since the 12-18 keep). Tomorrow: hp.v5. Today: 4/4 hunts ok, 0 recommendations.
