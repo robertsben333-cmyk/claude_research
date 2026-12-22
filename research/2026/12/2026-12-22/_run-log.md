@@ -67,3 +67,7 @@
 ## Holistic ensemble — scoring
 - Logged at 2026-12-22 18:57 UTC
 - First run of the stage: 0 resolved names (KBH, SRXH pending, amc, resolve at 12-23 open); v3/v5 pairs 0; weights equal for tomorrow (gate 30 names/5 days per group). Strong calls so far: 1 (KBH down, unresolved).
+
+## Holistic research — 2026-12-22 — STARTED
+- Logged at 2026-12-22 19:16 UTC
+- Fired 14:15 ET. Pick from E-P's sweep, two arms (hp.v5 evolving + hp.v1 control) per name, collect before 15:45 ET, then learning step. No orders.
