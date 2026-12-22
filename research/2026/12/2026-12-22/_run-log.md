@@ -51,3 +51,7 @@
 ## Edge hunt (panel v3b) — panel STARTED
 - Logged at 2026-12-22 18:33 UTC
 - Both searchers returned (KBH, SRXH), search_complete true, v3b fields present on both. edge_score.py: 2 rankable. V2 grounded written before the print. 2 packs, four v3b judges.
+
+## Edge hunt (panel v3b) — 2026-12-22 — DONE
+- Logged at 2026-12-22 18:37 UTC
+- 4/4 v3b judges ran on pinned agents (opus5, opus55, sonnet55, fable51), full coverage. Own history: KBH 57 short, SRXH 46 short; E-P scale: 56 / 46. 0 selected. vs E-P: KBH 78S/SRXH 58.5S, same sides, rho +1.0 on n=2 (meaningless). v3b fields on 2/2 hunts. Universe calendar copied from E-P (nasdaq unreachable). No orders, no shadow ledger. Note: edge-panel-v3b/edge-note.md.
