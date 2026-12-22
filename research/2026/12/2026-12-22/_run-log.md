@@ -43,3 +43,7 @@
 ## Edge hunt (panel) — panel and note
 - Logged at 2026-12-22 18:28 UTC
 - Four judges ran on pinned agents (opus5, opus55, sonnet55, fable51), full coverage. KBH panel_pct 78 short (3 of 4 in own top 20%), SRXH 58.5 short. None selected at >=80; KBH is the 70-79 top-up candidate. Stage E has no edge/ dir today (Routine stopped). V2 grounded written before the first print. Note published.
+
+## Edge hunt (panel) — step 6b buy
+- Logged at 2026-12-22 18:30 UTC
+- No name at panel_pct >= 80; top-up APPLIED in no-strong mode (cap 33%): KBH short (78). LIVE: equity $3,276, KBH sell 27 sent and filled @ 38.714 (31.9% of equity), order f281728b. PAPER: KBH sell 200 sent and filled @ 38.70 (32.9% of equity), order 49937cb9. SRXH not traded (58.5, at or below the 60 zero point). No unfilled entries, no refusals; exit 2026-12-23 at the open (amc).

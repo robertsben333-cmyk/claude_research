@@ -1,0 +1,143 @@
+{
+ "generated_utc": "2026-12-22T18:30:11+00:00",
+ "run": "research/2026/12/2026-12-22/edge-panel",
+ "broker": "alpaca",
+ "endpoint": "https://paper-api.alpaca.markets",
+ "account_kind": "paper",
+ "ranking_key": "panel_pct",
+ "benchmark": {
+  "key": "impact_scaled",
+  "min_conviction": 1.76,
+  "require_rankable": true,
+  "min_dollar_volume_usd": 200000,
+  "thin_dollar_volume_usd": 1000000,
+  "max_positions": null
+ },
+ "sizing": {
+  "gross_exposure_pct_of_equity": 100,
+  "max_position_pct_of_equity": 50,
+  "max_position_pct_of_adv": 1.0,
+  "min_position_usd": 200
+ },
+ "orders": {
+  "flatten_before_entry": false,
+  "entry": "market",
+  "exit": "market_on_close",
+  "exit_mode": "amc_open",
+  "auction_orders": false,
+  "time_in_force": "day",
+  "entry_limit_pct": 1.0,
+  "fill_check_seconds": 300,
+  "fill_check_fix": true,
+  "allow_shorts": true
+ },
+ "calendar_source": "alpaca /v2/calendar",
+ "today": "2026-12-22",
+ "today_source": "alpaca /v2/clock (ET)",
+ "reference_price_error": null,
+ "equity_usd": 23524.79,
+ "equity_source": "alpaca /v2/account",
+ "buying_power_usd": 94099.16,
+ "regt_buying_power_usd": 47049.58,
+ "shorting_enabled": true,
+ "names_in_run": null,
+ "note": "Selection is |impact_scaled| >= 1.76, sign for side, plus a turnover floor and a shortability check. Nothing at this floor has been measured; treat it as a lead. This is research, not investment advice.",
+ "book": "panel",
+ "panel_rule": {
+  "min_panel_pct": 80,
+  "zero_weight_pct": 60,
+  "top": null,
+  "min_pct_override": null,
+  "weight": "panel_pct - zero_weight_pct, linear",
+  "redistribute_cap_excess": true,
+  "top_up": {
+   "enabled": true,
+   "strong_tradable": 0,
+   "candidates": [
+    "KBH"
+   ],
+   "applied": true,
+   "mode": "no_strong",
+   "budget_usd": 23524.79
+  },
+  "held_gross_usd": 0.0,
+  "budget_usd": 23524.79,
+  "margin_fit": {
+   "free_margin_usd": 22348.55,
+   "margin_needed_usd": 3989.18,
+   "scale": 1.0
+  }
+ },
+ "positions": [
+  {
+   "ticker": "KBH",
+   "key": "panel_pct",
+   "value": -78.0,
+   "conviction": 78.0,
+   "side": "sell",
+   "weight_raw": 18.0,
+   "expected_return_pct": 2.37,
+   "event_date": "2026-12-22",
+   "session": "amc",
+   "spot": 38.74,
+   "spot_as_of": "2026-12-22T18:12:53+00:00",
+   "avg_volume_20d": 1301485,
+   "dollar_volume_usd": 50419529,
+   "run_up_20d_pct": -16.42,
+   "top_up": true,
+   "entry_date": "2026-12-22",
+   "exit_date": "2026-12-23",
+   "asset_checked": true,
+   "shortable": true,
+   "tradable": true,
+   "easy_to_borrow": true,
+   "entry_window": "today",
+   "ref_price": 38.72,
+   "ref_price_source": "alpaca last trade",
+   "ref_price_utc": "2026-12-22T18:29:43.410568238Z",
+   "ref_price_age_s": 28,
+   "quote_at_plan": {
+    "bid": 38.7,
+    "ask": 38.73,
+    "mid": 38.715,
+    "spread_pct": 0.077,
+    "utc": "2026-12-22T18:30:08.963118082Z",
+    "bid_size": 100,
+    "ask_size": 200
+   },
+   "baseline_drift_pct": -0.052,
+   "target_notional_usd": 7763.18,
+   "qty": 200,
+   "price_used_usd": 38.72,
+   "price_source": "alpaca last trade",
+   "notional_usd": 7744.0,
+   "pct_of_equity": 32.92,
+   "pct_of_adv": 0.015,
+   "cap_equity_usd": 7763.18,
+   "cap_capacity_usd": 504195.29,
+   "weight": 1.0,
+   "binding_cap": "per-name %",
+   "order_value_px": 39.8919,
+   "margin_per_share": 19.9459
+  }
+ ],
+ "rejected": [
+  {
+   "ticker": "SRXH",
+   "key": "panel_pct",
+   "value": -58.5,
+   "conviction": 58.5,
+   "side": null,
+   "weight_raw": -1.5,
+   "expected_return_pct": 0.69,
+   "event_date": "2026-12-22",
+   "session": "amc",
+   "spot": 0.59,
+   "spot_as_of": "2026-12-22T18:12:55+00:00",
+   "avg_volume_20d": 432741,
+   "dollar_volume_usd": 255317,
+   "run_up_20d_pct": -28.14,
+   "reason": "panel_pct 58.5 at or below the 60 zero point"
+  }
+ ]
+}
