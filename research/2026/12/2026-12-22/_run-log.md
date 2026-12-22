@@ -71,3 +71,7 @@
 ## Holistic research — 2026-12-22 — STARTED
 - Logged at 2026-12-22 19:16 UTC
 - Fired 14:15 ET. Pick from E-P's sweep, two arms (hp.v5 evolving + hp.v1 control) per name, collect before 15:45 ET, then learning step. No orders.
+
+## Holistic research — learning step
+- Logged at 2026-12-22 19:25 UTC
+- Gate open: hp.v5 87/30 names, 11/3 days; no drift alarm (60 recent pairs, diff -0.011, t -1.84). Reflector proposed keep (no ops); hp.v5 stays for tomorrow. Today: 4/4 hunts ok, 1 rec (KBH short conf 65). Also fixed holistic.py pick to accept E-P's list-shaped sweep (ab65d7b6).
