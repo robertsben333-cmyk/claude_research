@@ -20,3 +20,12 @@ Window: entry at today's close; amc out at the next open, bmo out at 13:00 ET on
 | SRXH | control | ok | 44.0 | none | 56.0 |
 
 This is a forecasting exercise over public information, not investment advice.
+
+## Comparison with stage E-P (read after the recommendations were published)
+
+| ticker | H evolving (hp.v5) p_up / action | H control (hp.v1) p_up / action | E-P panel_pct_signed | E-P selected |
+| --- | --- | --- | --- | --- |
+| KBH | 35 / short (conf 65) | 38 / none (conf 62) | -78.0 | no |
+| SRXH | 46 / none | 44 / none | -58.5 | no |
+
+All four stage H views and E-P agree in sign (down) on both names; no sign disagreements. E-P selects neither (KBH 78 is just under its 80 cut); stage H's evolving playbook recommends KBH short at exactly its 65 confidence threshold.
