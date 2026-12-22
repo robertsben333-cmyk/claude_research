@@ -180,6 +180,8 @@ def cmd_pick(run, source=None, force=False, max_names=None):
         print(f"NO SWEEP at {src}/sweep.json: stage E-P's sweep is not on this checkout. "
               "Pull main, or run stage E's steps 0-2 into edge-holistic and pass --source.")
         sys.exit(3)
+    if isinstance(sweep, list):  # stage E-P sometimes writes the sweep as a bare list of rows
+        sweep = {"names": sweep}
     if sha(P["control"]) != c["playbook"]["control_sha256"]:
         sys.exit("the frozen control playbook has changed: refuse to run (restore it from git)")
     uni = load(src / "universe.json", {}) or {}
