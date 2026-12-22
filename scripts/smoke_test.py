@@ -1778,6 +1778,23 @@ def main():
     for _label, _ok, _detail in _hol.selftest():
         check("stage H " + _label, _ok, str(_detail)[:300])
 
+    # STAGE H-ENS (2026-12-22): every frozen stage H playbook on the same names. It may
+    # read the versions and must never write stage H's playbook or place an order.
+    he = cfg.get("edge_holistic_ensemble") or {}
+    he_skill = open(os.path.join(REPO, ".claude", "skills", "earnings-holistic-ensemble", "SKILL.md"), encoding="utf-8").read()
+    check("stage H-ENS config places no orders and pins every member version's hash",
+          he.get("places_orders") is False and he.get("output_dir") == "edge-holistic-ensemble"
+          and all(_hl.sha256(open(os.path.join(REPO, "researcher_holistic", "playbook", "versions", v + ".md"), "rb").read()).hexdigest()
+                  == (he.get("member_sha256") or {}).get(v) for v in he.get("members") or ["missing"]))
+    check("stage H-ENS skill: own directory, no broker, US-HE provenance, never touches stage H's playbook",
+          "<RUN>/edge-holistic-ensemble/" in he_skill and "No `alpaca_trade.py` call of any kind" in he_skill
+          and "--market US-HE" in he_skill and "never edit anything under" in he_skill)
+    _spec = _ilu.spec_from_file_location("ensemble", os.path.join(REPO, "researcher_holistic", "scripts", "ensemble.py"))
+    _ens = _ilu.module_from_spec(_spec)
+    _spec.loader.exec_module(_ens)
+    for _label, _ok, _detail in _ens.selftest():
+        check("stage H-ENS " + _label, _ok, str(_detail)[:300])
+
     # The stage places no orders, and the skill and hunter must not acquire one.
     au_skill = open(os.path.join(REPO, ".claude", "skills",
                               "researcher-australia-hunt", "SKILL.md"),

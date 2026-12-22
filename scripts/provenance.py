@@ -114,6 +114,13 @@ MARKETS = {
     "US-H": {"dir": "edge-holistic", "hunters": ["holistic-researcher"],
              "lessons": "researcher_holistic/playbook/current.md",
              "skill": ".claude/skills/earnings-holistic-research/SKILL.md"},
+    # Stage H-ENS (2026-12-22): every frozen stage H playbook (hp.v1-hp.v5) on the same
+    # names, aggregated by researcher_holistic/scripts/ensemble.py (ens.vN). The "lessons"
+    # slot records the aggregator's blob. Never pooled with stage H.
+    "US-HE": {"dir": "edge-holistic-ensemble", "hunters": ["holistic-researcher"],
+              "lessons": "researcher_holistic/scripts/ensemble.py",
+              "skill": ".claude/skills/earnings-holistic-ensemble/SKILL.md",
+              "since_utc": "2026-12-22T00:00:00+00:00"},
     "JP": {"dir": "japan", "hunters": ["unpriced-hunter-jp"],
            "lessons": "researcher_japan/LESSONS.md",
            "skill": ".claude/skills/researcher-japan-hunt/SKILL.md"},
@@ -274,7 +281,7 @@ def build_registry(ref="origin/main"):
     return out
 
 
-STAGE_SHORT = {"US": "us", "US-S": "us-sonnet", "US-P": "us-panel", "US-PI": "us-panel-intraday", "US-PF": "us-panel-fable", "US-PV3B": "us-panel-v3b", "US-D": "us-deep", "US-H": "us-holistic", "JP": "jp", "EU": "eu", "AU": "au",
+STAGE_SHORT = {"US": "us", "US-S": "us-sonnet", "US-P": "us-panel", "US-PI": "us-panel-intraday", "US-PF": "us-panel-fable", "US-PV3B": "us-panel-v3b", "US-D": "us-deep", "US-H": "us-holistic", "US-HE": "us-holistic-ensemble", "JP": "jp", "EU": "eu", "AU": "au",
                "CA": "ca", "R": "rev", "IPO": "ipo"}
 
 
