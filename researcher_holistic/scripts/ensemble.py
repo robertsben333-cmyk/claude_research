@@ -136,6 +136,8 @@ def cmd_pick(run, source=None, force=False, max_names=None):
     if not sweep:
         print(f"NO SWEEP at {src}/sweep.json: stage E-P's sweep is not on this checkout yet.")
         sys.exit(3)
+    if isinstance(sweep, list):  # stage E-P writes the sweep as a bare list of rows
+        sweep = {"names": sweep}
     ms = members(c)
     for m in ms:
         want = (c.get("member_sha256") or {}).get(m["version"])
