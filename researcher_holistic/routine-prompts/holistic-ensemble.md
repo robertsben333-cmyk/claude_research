@@ -1,5 +1,7 @@
 # Stage H-ENS Routine prompt: every stage H playbook on the same names
 
+**Installed 2026-12-22 16:50 UTC as `trig_0112UfozNCKxwgzDxzyTp3aN`** (created from the project thread; runs as a new project thread with the project's model, so the model row below is not pinnable there). Keep this text in step with the Routine.
+
 | setting | value |
 | --- | --- |
 | Name | Stage H-ENS — US holistic ensemble, hp.v1-v5 (no orders) |
