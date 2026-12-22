@@ -1,0 +1,516 @@
+[
+ {
+  "id": "us/2026-12-22/KBH",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "KBH",
+   "event_date": "2026-12-22",
+   "session": "amc",
+   "as_of_utc": "2026-12-22T18:12:53+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-12-22",
+    "spot": 38.74,
+    "run_up_5d_pct": -5.23,
+    "run_up_20d_pct": -16.42,
+    "pct_from_52w_high": -41.62,
+    "pct_from_52w_low": 2.76,
+    "realised_vol_20d_annualised_pct": 44.5,
+    "avg_volume_20d": 1301485
+   },
+   "cik": "0000795266",
+   "history": {
+    "moves": [
+     {
+      "event_date": "2026-09-22",
+      "session": "amc",
+      "move_pct": -2.96
+     },
+     {
+      "event_date": "2026-06-23",
+      "session": "amc",
+      "move_pct": 16.65
+     },
+     {
+      "event_date": "2026-03-24",
+      "session": "amc",
+      "move_pct": -1.55
+     },
+     {
+      "event_date": "2025-12-18",
+      "session": "amc",
+      "move_pct": -8.54
+     },
+     {
+      "event_date": "2025-09-24",
+      "session": "amc",
+      "move_pct": -0.63
+     },
+     {
+      "event_date": "2025-06-23",
+      "session": "amc",
+      "move_pct": -0.45
+     },
+     {
+      "event_date": "2025-03-24",
+      "session": "amc",
+      "move_pct": -5.21
+     }
+    ],
+    "n": 7,
+    "basis": "8-K item 2.02 acceptance times (exact)",
+    "median_abs_move_pct": 2.96,
+    "max_abs_move_pct": 16.65,
+    "up_count": 1,
+    "session_conflicts": 0
+   },
+   "event_plausibility": {
+    "days_since_last_print": 91,
+    "median_gap_days": 91.0,
+    "ratio": 1.0,
+    "last_print": "2026-09-22",
+    "verdict": "fits_cadence",
+    "reason": "91 days since the last print against a 91-day cadence"
+   },
+   "options": {
+    "status": "ok",
+    "expiry": "2027-01-15",
+    "days_to_expiry": 24,
+    "atm_strike": 40.0,
+    "atm_iv_pct": 53.1,
+    "straddle_implied_move_pct": 11.04,
+    "event_implied_move_pct": 6.01,
+    "event_implied_move_basis": "11.04% straddle over 24 calendar days less 11.61% of ordinary 20d-realised movement, subtracted in variance",
+    "skew_25d_vol_points": 3.36,
+    "skew_note": "IV(25d put) - IV(25d call). Positive = the market is paying more for downside protection than for upside.",
+    "put_call_open_interest_ratio": 0.78,
+    "total_open_interest": 15401,
+    "atm_spread_frac_of_mid": 0.276,
+    "warnings": [],
+    "priced_direction_lean": "downside paid"
+   },
+   "deadband_pct": 1.5,
+   "deadband_basis": "half the median of 7 prior reactions, floored at 1.5%",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": 6.01,
+   "expected_move_basis": "option straddle net of ordinary vol, front expiry",
+   "baseline_quality": {
+    "options_usable": true,
+    "history_events": 7,
+    "history_usable": 7,
+    "event_plausibility": "fits_cadence",
+    "priced_direction_available": true,
+    "tier": "full",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "Q4 FY26 consensus EPS $1.19 (Earnings Whispers, Dec 15: https://finviz.com/news/433952/kb-homes-margin-guide-faces-test-as-weak-housing-market-weighs-on-fiscal-q4; whisper $1.15) vs $1.21 (Benzinga). Revenue $1.53B (EW; drifted down from $1.59B at the time of the guide) vs $1.56B (Benzinga). Company guide (Q3 release, 2026-09-22, https://finviz.com/news/394452/kb-home-reports-2026-third-quarter-results): Q4 housing revenue $1.45-1.65B, deliveries 3,000-3,500, housing GM 16.0-16.6% excl. charges, SG&A 10.3-10.9%, tax ~26%, ending communities 270-275; FY26 GM 16.0-16.2%. No FY27 guide exists. FY27 revenue consensus is about $5.5B (Simply Wall St, 10 analysts) to $5.7B (stockanalysis avg, range $5.2-6.3B), only -1.45% revised over 3 months (Chartmill). The FY27 figures are single-source and possibly stale, so the FY27 finding is capped.",
+   "positioning_check": "Short interest 8,180,586 shares at the 2026-11-30 settlement, up 402k from 11-13; days to cover 7.73; about 13.5% of shares outstanding (https://equibles.com/stocks/kbh/shortinterest, read 2026-12-22). It peaked at 9.48M on 09-30. Moderately crowded and rising into the print. Baseline: 25-delta skew +3.36 vol points (downside paid), put/call OI 0.78, event-implied move 6.01%, ATM IV 53.1%. Spot $38.74 is -41.6% from the 52-week high, +2.8% from the low, -16.4% over 20 days, -5.2% over 5 days, and +2.6% intraday on 12-22. Q3 book value per share was $62.56, so P/B is about 0.62. Sell side is 11 Hold, 4 Strong Sell, 2 Buy (stockanalysis). Barclays cut to Equal-Weight (PT $43) and Wells Fargo kept Underweight (PT $43) on 2026-12-10.",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "KBH.json",
+    "text": "Lennar reported its Sep-Nov quarter on 2026-12-16, the exact months of KBH's fiscal Q4. New orders fell 20% y/y to 15,954, below its own 19,500-20,500 guide. Sales pace was 3.1/community/month vs 4.1, and margin was 14.4% before impairments vs a 15.5-16.0% guide. The CEO said the market 'continued to materially deteriorate' and cited mortgage rates near 7.5% in October. Hovnanian (Aug-Oct, reported 12-03) had contracts -12.7% and expects a Q1 loss 'based on its October and November sales pace'; Toll's contract value fell 17% y/y. KBH's last order print was Q3 -12% (2,604) against an easy Q4 FY25 comp of 2,414 (-10%). The bar for KBH Q4 net orders is unsourced; the peer read implies roughly -15% to -25% y/y.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://stockanalysis.com/news/len-q4-fy2026-earnings-miss/",
+    "source_date": "2026-12-16",
+    "reaction_history_on_this_line": "Q3 FY26: orders -12% with an EPS beat, stock -2.96%. Q2 FY26: orders -4%, stock +16.65% on the BTO-model story. Q4 FY25: orders -10% plus a weak backlog and guide, stock -8.54%.",
+    "why_not_priced": "Partly priced: KBH is -5.2% over 5 days since Lennar's print, and LEN itself fell -5.5% and -3.1% on 12-17/12-18. If the read-across were fully priced, KBH Q4 revenue consensus would have moved by more than $1.59B to $1.53B, and preview copy would carry an order estimate. None that I found does. KBH's built-to-order model (74% of deliveries) differs from Lennar's spec-and-incentive model, and that difference is probably why the market has not fully transferred Lennar's miss.",
+    "independence": "Hovnanian release (https://www.sec.gov/Archives/edgar/data/0000357294/000175392626002308/ex991_1.htm, 2026-12-03) and Toll release (https://www.sec.gov/Archives/edgar/data/0000794170/000079417026000118/tol-10312026x8kexh991.htm, 2026-12-07) are separate documents from different builders and point the same way. The finding shares the Lennar document with finding 2.",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "KBH.json",
+    "text": "KBH gives its first FY2027 outlook in this release. Sell-side FY27 revenue consensus is about $5.5-5.7B, which implies roughly +10-13% over FY26's ~$5.04B, and it has been cut only 1.45% over 3 months. Peers that spoke after KBH's last call point the other way: Lennar guided FY27 deliveries to ~70,000 (-10%), Q1 ASP to $350K (-7%) and Q1 GM to ~11%, and halted buybacks. Mortgage rates are 7.15% (Freddie Mac, 12-17) against 6.21% a year ago, and NAHB HMI is 24, its lowest since April 2012. Offsets: KBH said in September it expects to enter FY27 with higher backlog than it entered FY26 (3,128 homes / $1.40B), and community count is +5%.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://finviz.com/news/434915/lennars-demand-air-pocket-a-42-miss-margin-collapse-and-a-70000-home-reset-for-2027",
+    "source_date": "2026-12-17",
+    "reaction_history_on_this_line": "The FY26 first guide on 2025-12-18 ($5.1-6.1B housing revenue, below FY25's $6.21B) took the stock -8.54% despite an EPS and revenue beat. The Q3 FY26 margin guide cut took it -2.96% despite an EPS beat.",
+    "why_not_priced": "If the market had marked FY27 to Lennar's reset, FY27 revenue estimates would show a cut of more than 1.45% over 3 months (Chartmill). Consensus still implies growth while the largest peer guides volume down 10%. The stock at 0.62x book already discounts a lot, which is why this finding is not larger. The FY27 consensus is single-source and possibly stale, so the size is capped.",
+    "independence": "FY27 consensus figures come from https://simplywall.st/stocks/ch/consumer-durables/brn-kbh/kb-home-shares/future and https://www.chartmill.com/stock/quote/KBH/estimates. The macro comes from the NAHB release (https://nahb.org/news-and-economics/press-releases/2026/12/housing-market-in-deep-freeze-as-2027-approaches, 2026-12-16) and Freddie Mac PMMS (https://www.morningstar.com/news/globe-newswire/9898330/mortgage-rates-fall-to-715). The finding shares the Lennar document with finding 1.",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "KBH.json",
+    "text": "KBH's West Coast segment was its only growing segment in Q3 (orders +8% on +25% community count; 22% backlog-value growth, about 50% of backlog value at $1.02B). The two regional series point against it. Census October new home sales in the West were -25.4% m/m and -16.1% y/y even as national sales rose 14.2% to 701K. NAHB's West HMI fell from 23 to 19 in December, the weakest region. Management had already cut the Q4 ASP guide from ~$500K to ~$480K on slow Southern California sales.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://eyeonhousing.org/2026/11/new-home-sales-increase-in-october-but-remain-below-last-years-pace/",
+    "source_date": "2026-11 (October data)",
+    "reaction_history_on_this_line": "No segment-level reaction history. The September SoCal-driven ASP cut was part of the -2.96% reaction.",
+    "why_not_priced": "This is a regional proxy that no KBH preview carries, and the macro tape read positive on the national +14.2% headline. It is a proxy, not company data, and the national series points the other way, so it is sized small. Net of the rest: Central (-26% orders) and Southeast (-21% order value) were already weak, so the West was what held total orders at -12%.",
+    "independence": "The NAHB December HMI regional detail (https://www.advisorperspectives.com/dshort/updates/2026/12/16/nahb-housing-market-index-builder-confidence-december-2026) is a different source pointing the same way. Segment data are from the KBH Q3 10-Q (https://s21.q4cdn.com/462588783/files/content_files/KBH-Q3-2026-10Q.pdf).",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "KBH.json",
+    "text": "The reported-quarter margin is largely locked in. 74% of deliveries are built-to-order, with the margin known before construction starts, and management said over 80% of Q4 deliveries were already in backlog at Q3. Q3 housing GM of 16.5% landed inside the 16.0-16.6% guide, and EPS beat $1.05 vs $0.88. Q4 EPS and GM are therefore likely inside or slightly above the guide against a bar that has drifted down ($1.19 EPS, $1.53B revenue below the $1.55B guide midpoint).",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://www.webull.com/news/15629057023886336",
+    "source_date": "2026-09-23",
+    "reaction_history_on_this_line": "This name sells EPS beats: Q3 FY26 beat ($1.05 vs $0.88) went -2.96%; Q4 FY25 beat ($1.92 vs $1.79) went -8.54%.",
+    "why_not_priced": "Mostly priced. It lands inside what the company guided, and the reaction history shows beats sold, so it is sized near zero.",
+    "independence": "The Q3 10-Q MD&A says BTO 'provides us with greater visibility into future deliveries and enhanced predictability of housing gross profit margins' (https://s21.q4cdn.com/462588783/files/content_files/KBH-Q3-2026-10Q.pdf).",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "KBH.json",
+    "text": "Positioning is set for a squeeze or 'less bad' reaction. Short interest is 8.18M shares (about 13.5% of shares) at 7.73 days to cover and rose into the 11-30 settlement. The stock is 2.8% above its 52-week low, -16.4% over 20 days and at about 0.62x Q3 book of $62.56. Skew is +3.36 (puts bid), the Dec 10 downgrades (Barclays to EW at $43, Wells UW at $43) are already out, and Q4 revenue consensus has drifted down. Any sign of stabilising orders or a backlog-supported FY27 guide meets a short base with 7-8 days to cover.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-23",
+    "source": "https://equibles.com/stocks/kbh/shortinterest",
+    "source_date": "2026-11-30 settlement (read 2026-12-22)",
+    "reaction_history_on_this_line": "June 2026 (Q2): a weak quarter (orders -4%, EPS $0.43) and a BTO story took the stock +16.65%, the only up move in 7 and the largest.",
+    "why_not_priced": "The skew and the run-up show the market positioned for downside. Positioning is a mechanism, not information, so it is sized as an offset to the negatives, not as a thesis.",
+    "independence": "Analyst actions: https://www.tipranks.com/news/the-fly/kb-home-downgraded-to-equal-weight-from-overweight-at-barclays. Rating mix: https://stockanalysis.com/stocks/kbh/forecast/.",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "KBH.json",
+    "text": "Balance sheet and capital return are tightening. Debt-to-capital rose to 35.7% from 30.3% at FY25 end, with $415M drawn on the revolver at Q3 and cash of $159M. S&P cut KBH to BB with a negative outlook in July 2026. Q3 buybacks slowed to $50M from $188.5M a year earlier, against $725M of authorisation remaining. Q3 land spend was $722M (+40% y/y) into a weakening market, so Q4 inventory or option-abandonment charges are possible. Lennar took $163M of impairments, halted buybacks and put its dividend under review. Asking what the money buys: community count is +5% and backlog +2%, which fits growth, not distress. Covenants have ample room (leverage 0.345 vs 0.60 max, tangible net worth $3.76B vs $2.82B). Q4 is seasonally cash-generative on peak deliveries. Net: a small negative, mainly the risk of a buyback pause or a charge.",
+    "lands_on": "capital_return",
+    "leg": null,
+    "resolves_by": "2026-12-22",
+    "source": "https://s21.q4cdn.com/462588783/files/content_files/KBH-Q3-2026-10Q.pdf",
+    "source_date": "2026-10 (Q3 10-Q for the quarter ended 2026-08-31)",
+    "reaction_history_on_this_line": "No clean history on this line. Q3 inventory-related charges were small ($3.0M) and were not what moved the stock.",
+    "why_not_priced": "It is buried in the 10-Q liquidity section, and the buyback slowdown is noted in one preview ('buyback trimmed to as much as $50 million while leverage edged higher'). It is sized small because the financing funds community growth and covenant room is wide.",
+    "independence": "The Lennar buyback halt and dividend review (https://finviz.com/news/434915/lennars-demand-air-pocket-a-42-miss-margin-collapse-and-a-70000-home-reset-for-2027) is a peer action, not KBH's.",
+    "i": 5
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "KBH.json",
+    "text": "Census November new home sales are released 2026-12-23, inside the exit window. October was 701K SAAR (+14.2% m/m, the highest of 2026) with the West -16.1% y/y. Direction is unknown, but it will move the group on the session that closes the window.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-23",
+    "source": "https://www.hud.gov/news/hud-no-26-098",
+    "source_date": "2026-11 (release notes next release 2026-12-23)",
+    "reaction_history_on_this_line": "None for KBH specifically.",
+    "why_not_priced": "The figure has not been released, so it has no sign to price. It is recorded so the judges know an in-window macro print exists.",
+    "independence": "none",
+    "i": 6
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "KBH.json",
+    "text": "The 2026-12-15 FINRA short-interest settlement, published around 2026-12-24, after the exit window. It could show a further build into the print; the model estimate is about 8.2M shares.",
+    "resolves_by": "2026-12-24",
+    "source": "https://equibles.com/stocks/kbh/shortinterest",
+    "i": 7
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "KBH.json",
+    "text": "A Motley Fool article on homebuilder stocks dated 2027-01 appeared in search results",
+    "source": "https://www.fool.com/investing/2026/01/11/why-investors-froze-out-lennar-stock-in-december",
+    "first_hunter_reason": "outside_window",
+    "i": 8
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "KBH.json",
+    "text": "D.R. Horton (orders -7%) and PulteGroup (orders -6%) in their most recent quarters, cited as peer context",
+    "source": "https://www.tikr.com/blog/lennar-sinks-8-on-steep-q4-miss-as-ceo-says-market-continued-to-materially-deteriorate",
+    "first_hunter_reason": "duplicate",
+    "i": 9
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "KBH.json",
+    "text": "Freddie Mac 30-year rate eased to 7.15% (12-17) from 7.23%: a marginal rate relief",
+    "source": "https://www.morningstar.com/news/globe-newswire/9898330/mortgage-rates-fall-to-715",
+    "first_hunter_reason": "duplicate",
+    "i": 10
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "KBH.json",
+    "text": "KBH-specific 8-Ks or press releases between 2026-10-08 (dividend) and 2026-12-08 (earnings-date notice): nothing else found",
+    "i": 11
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "KBH.json",
+    "text": "KBH fall 2026 community-level price cuts or incentive promotions: only an 8/31/26-dated rate-buydown page found",
+    "i": 12
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "KBH.json",
+    "text": "Sell-side estimate of KBH Q4 net orders: none sourced",
+    "i": 13
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "KBH.json",
+    "text": "December short-interest settlement: not yet published",
+    "i": 14
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "KBH.json",
+    "text": "Full Q3 call transcript on FY27 and buybacks: MarketBeat and Morningstar returned 403; only recaps read",
+    "i": 15
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "KBH.json",
+    "text": "Any article on KBH's reaction to Lennar's print specifically: none found",
+    "i": 16
+   }
+  ]
+ },
+ {
+  "id": "us/2026-12-22/SRXH",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "SRXH",
+   "event_date": "2026-12-22",
+   "session": "amc",
+   "as_of_utc": "2026-12-22T18:12:55+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-12-22",
+    "spot": 0.59,
+    "run_up_5d_pct": 5.55,
+    "run_up_20d_pct": -28.14,
+    "pct_from_52w_high": -96.7,
+    "pct_from_52w_low": 9.67,
+    "realised_vol_20d_annualised_pct": 105.6,
+    "avg_volume_20d": 432741
+   },
+   "cik": "0001471727",
+   "history": {
+    "moves": [
+     {
+      "event_date": "2026-08-19",
+      "session": "intraday",
+      "move_pct": 4.47
+     }
+    ],
+    "n": 1,
+    "basis": "8-K item 2.02 acceptance times (exact); 21 earlier print(s) excluded as filed under a former name on this CIK before 2026-06-18",
+    "median_abs_move_pct": 4.47,
+    "max_abs_move_pct": 4.47,
+    "up_count": 1,
+    "session_conflicts": 0
+   },
+   "event_plausibility": {
+    "verdict": "unknown",
+    "reason": "fewer than 3 prior prints to infer a cadence from"
+   },
+   "options": {
+    "status": "no_options_market"
+   },
+   "deadband_pct": 2.23,
+   "deadband_basis": "half the median of 1 prior reactions, floored at 1.5%",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": 4.47,
+   "expected_move_basis": "median historical reaction (no usable option chain)",
+   "baseline_quality": {
+    "options_usable": false,
+    "history_events": 1,
+    "history_usable": 1,
+    "event_plausibility": "unknown",
+    "priced_direction_available": false,
+    "tier": "thin",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "There is no bar. No consensus EPS or revenue estimate was found, the company gives no guidance (the Q3 FY26 release says no financial guidance is provided: https://www.sec.gov/Archives/edgar/data/0001471727/000149315226039162/ex99-1.htm), and the name trades on reported NAV per share against price. The informal reference points are the last reported NAV of $62.9M or $3.22/share at 2026-06-30 (current assets less liabilities, before deducting preferred stock) and the company's 2026-10-30 preliminary figure of about $34M of cash and Treasuries (https://www.stocktitan.net/news/SRXH/srx-global-reports-balance-sheet-and-buy-back-activity). Every finding is capped small because of this.",
+   "positioning_check": "No dated short-interest figure could be verified. The only aggregator data found is curvedtrading.com (403 on fetch; search snippet): about 2.7M shares short at the 2026-07-15 settlement, 1.0 days to cover, 17.2% borrow fee. The sweep row's ~1.6M shares, 8.1% of float, 2.3 days to cover is undated. Nasdaq's short-interest page returned 503. No option market exists (baseline options.status = no_options_market), so there is no skew. Run-up is +5.55% over 5 days and -28.14% over 20 days; the stock fell from $1.37 on 2026-10-13 to $0.59 (https://stockanalysis.com/stocks/srxh/history/). An activist 13D group holds 9.9% (2,001,274 shares). Average turnover is about $250k a day.",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "SRXH.json",
+    "text": "The 2026-12-17 8-K shows SRX issued 9,596 shares of Series D convertible preferred at $1,000 stated value (about $9.6M) to CERo Holdings' preferred holders to close the CERo deal. The Series D ranks senior to common and converts at $0.8312, or after stockholder approval at the lower of that and 95% of the lowest 5-day VWAP, with 15% dividends during a triggering event. Together with the Series C from 2026-08-27 (3,579 shares, $3.58M stated value, the same VWAP-reset feature), about $13.2M of senior, reset-convertible preferred sits ahead of a common market cap of about $12M. At $0.59 the Series D alone could convert into about 16-17M shares, against roughly 21M common outstanding. The deal also issued 671,141 common shares to Holdings and 425,000 to Arch Venture Fund, and SRX assumed unquantified Holdings liabilities. The FY release and 10-K will show the full capital structure, while the company's NAV metric (current assets less liabilities) does not deduct preferred.",
+    "lands_on": "financing",
+    "leg": null,
+    "resolves_by": "2026-12-23",
+    "source": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226057225/form8-k.htm",
+    "source_date": "2026-12-17",
+    "reaction_history_on_this_line": "The baseline has no trustworthy history (sweep flag). After the CERo closing release (2026-12-14) the stock fell from $0.63 to $0.56 on 2026-12-15 on 1.89M shares, about 4x normal volume. On the 8-K date (2026-12-17) it closed at $0.59 from $0.54. Both moves are from stockanalysis history.",
+    "why_not_priced": "Partly priced. The 8-K is public and the stock is down about 13% from $0.68 (2026-12-11). But no press release spelled out the Series D's $9.6M liquidation preference or its VWAP-reset conversion: the 12-14 CERo release described the deal as about $1M of stock plus debt cancellation (dealroom headline: '$1M stock deal forgiving $11.67M debt'). If the market had priced it, the stock would trade near cash net of preferred and burn rather than holding a 5% bounce over 5 days. On the financing question, the money buys a Phase 1 cell therapy (CER-1236, 7 patients dosed) with no revenue and new consolidated burn, not a corroborated ramp, so the sign is negative.",
+    "independence": "The Series C terms come from a separate document, the 2026-08-27 8-K (https://www.sec.gov/Archives/edgar/data/1471727/000149315226040642/form8-k.htm). The dealroom summary (https://dealroom.co/news/160631-srx-global-to-buy-cero-therapeutics-in-1m-stock-deal-forgiving-11-67m-de/) shows how the wire framed the deal without the preferred.",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "SRXH.json",
+    "text": "The FY release will report Sept 30 NAV on the company's own definition (current assets less liabilities, not deducting preferred). It should again sit far above the $0.59 spot. June 30 current assets were $65.2M and liabilities $2.4M. Q4 movements: about $1.0M dividend ($0.05 x ~20M shares), CERo note advances that stay a note receivable at 9/30 (CERo closed only 2026-12-11), the $2.8M CERo notes received for Series C (which adds to current assets because the preferred is equity), operating burn of about $3M, and marks on $2.1M of digital assets and $5.5M of equity securities (including a Smartkem stake). Expected headline NAV is roughly $2.6-3.0/share, against about $34M of cash and Treasuries at 2026-10-30, or about $1.70/share.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-23",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001471727/000149315226039162/ex99-1.htm",
+    "source_date": "2026-08-13",
+    "reaction_history_on_this_line": "The preliminary NAV release of 2026-07-08 ($3.07/share) closed +45.9% (https://www.rttnews.com/3665592/srx-global-reports-preliminary-net-asset-value-of-3-07-per-share-and-strong-cash-stock-up.aspx). The Q3 results of 2026-08-13 (NAV $3.22, above the preliminary figure) reportedly moved the stock about -0.5% to $1.83 (investing.com snippet, inconsistent page; snippet_only). Since then the NAV discount has only widened.",
+    "why_not_priced": "Largely priced: the stock has traded at a 70-80% discount to reported NAV since August, and repeating the headline did not close the gap at the Q3 print. A fresh NAV figure from a retail-held, thin name with a December tax-loss overhang could produce a short squeeze-style pop, as on 07-08. If the market fully trusted NAV, the price would not sit at about 35% of last disclosed cash.",
+    "independence": "The 2026-10-30 cash update (https://www.stocktitan.net/news/SRXH/srx-global-reports-balance-sheet-and-buy-back-activity) is a different document showing about $34M of cash and Treasuries after Q4. The 12-03 release (https://www.biopharmawatch.com/news/SRXH/srx-global-zero-cryptocurrency-exposure) shows zero crypto exposure since 10-30, so digital-asset marks are small. This finding shares its reading of the capital structure with finding 1, and that finding is the offset.",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "SRXH.json",
+    "text": "A large goodwill or intangible impairment is likely in the FY2026 10-K. At 2026-06-30 total stockholders' equity was $143.0M against $65.2M of current assets and $2.4M of liabilities, so about $80M sat in non-current assets, mostly from the stock-funded EMJX and prior mergers. Market cap at the 9/30 test date was only about $25-30M (price about $1.3-1.4 in early/mid October), which makes an annual-test impairment and a very large headline FY net loss probable. This is noncash and does not touch the company's NAV metric.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-23",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001471727/000149315226039162/ex99-1.htm",
+    "source_date": "2026-08-13",
+    "reaction_history_on_this_line": "No history on this line. The nine-month FY26 net loss of $19.1M was reported 2026-08-13 alongside the NAV headline, with a reported reaction of about -0.5% (snippet_only).",
+    "why_not_priced": "This is inference from the balance sheet: the impairment is unquantified and no filing announces it. The market cap already sits far below book, so the economic loss is priced. What is not priced is the headline: a FY net loss possibly approaching $100M on a name whose holders anchor on NAV. Sized as a one-off at a small fraction.",
+    "independence": "Same document as finding 2 (the Q3 release). The price history from stockanalysis gives the market cap at the test date. No company statement on impairment was found.",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "SRXH.json",
+    "text": "Activist pressure and a suspended buyback hang over the call. Kevin Egan and Lee Kiewiet (9.9%, 2,001,274 shares) filed a 13D on 2026-11-20 citing undervaluation and possible proposals including 'a sale of the Issuer as a whole or in parts'. On 12-10 they demanded three of five board seats, including EMJX founder Eric M. Jackson. On 11-24 the board 'temporarily' suspended the $20M, 10M-share buyback, and on 12-14 it promised an annual-meeting date 'in the near future'. The 12-22 call (questions pre-submitted to KCSA) is the first venue where management can announce resumed buybacks, a settlement, a strategic review or the meeting date.",
+    "lands_on": "capital_return",
+    "leg": null,
+    "resolves_by": "2026-12-23",
+    "source": "https://www.sec.gov/Archives/edgar/data/1471727/000092189526003228/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "source_date": "2026-11-20",
+    "reaction_history_on_this_line": "The 13D was filed 2026-11-19/20: the stock rose to $1.03 on 11-19, then fell to $0.80 on 11-20 on 1.09M shares. The buyback suspension (11-24) took it from $0.82 to $0.77 (stockanalysis history). The buyback/balance-sheet update of 10-30 was flat ($1.01).",
+    "why_not_priced": "This is inference: no document says the call will carry a capital-return or governance announcement. The 10-K ends the blackout that kept the buyback paused, but the board tied the suspension to its review of the 13D, not to the blackout. If the market expected a resumed buyback or a sale process, the stock would not trade at about 35% of cash.",
+    "independence": "Company response of 2026-12-14 (https://finviz.com/news/432982/srx-global-responds-to-stockholder-groups-december-10-press-release) and buyback suspension of 2026-11-24 (https://finviz.com/news/427074/srx-global-acknowledges-receipt-of-schedule-13d-filing-by-certain-stockholders). Both are company releases about the same contest.",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "SRXH.json",
+    "text": "On 2026-12-16 CERo received a conditional CIRM award of up to $8M for the CER-1236 trial (36 patients, 5 sites, 7 treated so far; completion expected 2027). Non-dilutive funding offsets part of the new consolidated burn behind finding 1, and management can be expected to feature it on the call.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-23",
+    "source": "https://www.stocktitan.net/news/SRXH/",
+    "source_date": "2026-12-16",
+    "reaction_history_on_this_line": "On the release day (2026-12-16) the stock closed at $0.54, down from $0.56 (stockanalysis history).",
+    "why_not_priced": "The award is public and the stock did not respond to it, so it is mostly priced. The award is conditional and milestone-paid. It could reappear inside a cash-runway statement on the call, which the market has not yet seen.",
+    "independence": "The 12-14 CERo closing release (https://finviz.com/news/433149/srx-global-and-cer-1236-llc-complete-acquisition-of-cero-therapeutics) gives trial status. It is the same company news flow.",
+    "i": 4
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "SRXH.json",
+    "text": "Resale registration deadlines for the Series D (file within 60 days of 2026-12-11) and the Arch/Holdings shares (within 45 days), plus the stockholder-approval vote that would switch on the Series C and D VWAP-reset conversion at the next annual meeting (date not yet announced). Dilution overhang that resolves after the window.",
+    "resolves_by": "2027-02-09",
+    "source": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226057225/form8-k.htm",
+    "i": 5
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "SRXH.json",
+    "text": "Form 10-K deadline 2026-12-29: if the 10-K is not filed alongside the release, an NT 10-K or late filing would land after the window.",
+    "resolves_by": "2026-12-29",
+    "source": "https://www.biopharmawatch.com/news/SRXH/srx-global-fiscal-fourth-quarter-conference-call",
+    "i": 6
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "SRXH.json",
+    "text": "Crypto marks on the Q4 FY balance sheet (BTC/ETH treasury suggested by the sweep row)",
+    "source": "https://www.biopharmawatch.com/news/SRXH/srx-global-zero-cryptocurrency-exposure",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 7
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "SRXH.json",
+    "text": "Smartkem (SMTK) 4.99% common stake plus convertible preferred, with Smartkem merging into Ferrox Critical Minerals",
+    "source": "https://www.quiverquant.com/news/SRX+Global+Announces+Portfolio+Company+Smartkem+to+Merge+with+Ferrox+Critical+Minerals",
+    "first_hunter_reason": "duplicate",
+    "i": 8
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "SRXH.json",
+    "text": "NYSE American listing risk (3.01 notice 2026-07-16; sub-$1 price)",
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001471727&type=&dateb=&owner=include&count=40",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 9
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "SRXH.json",
+    "text": "Any SRX news or filing dated 2026-12-18 to 2026-12-22 other than the call notice: none found (WebSearch; EDGAR filing list shows last 8-K on 2026-12-17).",
+    "i": 10
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "SRXH.json",
+    "text": "No NT 10-K and no 8-K item 2.02 for FY26 yet on EDGAR (browse-edgar list, 2026-12-22).",
+    "i": 11
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "SRXH.json",
+    "text": "Consensus estimates: none found; no analyst coverage located.",
+    "i": 12
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "SRXH.json",
+    "text": "The activist group's own 12-10 press release and 11-19 letter text: not retrievable, only the company's response.",
+    "i": 13
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "SRXH.json",
+    "text": "Dated short interest: curvedtrading 403, Nasdaq 503; only July 2026 aggregator data in snippets.",
+    "i": 14
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "SRXH.json",
+    "text": "Price reaction to the 2026-08-13 Q3 results: only an inconsistent investing.com snippet (-0.5%).",
+    "i": 15
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "SRXH.json",
+    "text": "Smartkem (SMTK) stake size and mark: undisclosed in the 2026-08-03 release; the Ferrox merger has no terms.",
+    "i": 16
+   }
+  ]
+ }
+]
