@@ -10,3 +10,13 @@ Window: entry at today's close; amc out at the next open, bmo out at 13:00 ET on
 | SRXH | amc | 47.6 | down | 4/5 | 46 | 41 | 45 | 50 | 42 |  |
 
 This is a forecasting exercise over public information, not investment advice.
+
+## Comparison with stage H and stage E-P (written after the views were published)
+
+| ticker | ens pct | side | agree | H evolving (hp.v5) p_up | H control (hp.v1) p_up | E-P panel_pct_signed | E-P selected |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| KBH | 86.6 | down | 5/5 | 35 (short, conf 65) | 38 | -78.0 | no (70-79 band) |
+| SRXH | 47.6 | down | 4/5 | 46 | 44 | -58.5 | no |
+
+- The ensemble and E-P disagree in sign on no name. Both put KBH and SRXH on the down side.
+- Same texts, independent runs. Stage H's hp.v5 arm against this stage's hp.v5 member: KBH 35 against 35 (both short at confidence 65), SRXH 46 against 42. Stage H's control (hp.v1) against this stage's hp.v1 member: KBH 38 against 40, SRXH 44 against 46. The sign agrees on all four pairs, with a mean |difference| of 2.0 points. That is two names, so it is an anecdote, not a reproducibility measure.
