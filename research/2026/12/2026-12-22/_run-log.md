@@ -19,3 +19,7 @@
 ## Edge hunt (panel) — 2026-12-22 amc / 2026-12-23 bmo — STARTED
 - Logged at 2026-12-22 18:13 UTC
 - Fired 18:06 UTC (13:06 ET), first command 18:07. api.nasdaq.com read-timeout / HTTP2 INTERNAL_ERROR on every attempt (edge_universe.py x4, curl x5), fourth run in a row; universe built by hand from earningswhispers 12-22/12-23, digrin 12-22/12-23 and the Yahoo 12-22 table (sources in universe.json). 18 sealed, 6 below the $200k floor (BLIN CTXR GWH JOB MFCO RIBT -> baselines/_below_floor/), 12 eligible, all amc 2026-12-22 (10 session_unresolved; no bmo 12-23 name cleared the floor). Option chains usable on KBH, DRUG, SIDU only. Plan: one edge-sweep, up to 12 unpriced-searchers (<=8 per turn), flatten live then paper, four judges, note, buy live then paper.
+
+## Edge hunt (panel) — sweep and wave
+- Logged at 2026-12-22 18:16 UTC
+- Sweep: 12 swept, 2 confirmed (KBH amc 12-22, SRXH amc 12-22, both company-sourced). Not hunted (unconfirmed, degrade order): ENGN, DRUG (cadence-only), LMNR AVXL ZENA DRVN GSHD SIDU BZAI (likely phantom), EPAC (company date 2027-01-05). Wave 1: 2 unpriced-searchers, KBH and SRXH, nothing shed by the cap of 20.
