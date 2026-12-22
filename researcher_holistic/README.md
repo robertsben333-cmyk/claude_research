@@ -135,3 +135,16 @@ playbook `hp.vN` (in `pick.json`). Judge a (definition, playbook) pair only on i
 resolved names, never pooled with stage E-P, stage D or each other.
 
 This is research, not investment advice.
+
+## Stage H-ENS: every version on the same names (2026-12-22)
+
+A sibling stage, `earnings-holistic-ensemble`, runs every frozen playbook version
+(hp.v1 to hp.v5) on the same names and aggregates them with
+`scripts/ensemble.py` (rule `ens.v1` in its docstring). It reads `playbook/versions/`
+only and never revises anything, so this stage's learning loop is untouched. Its outcomes
+and evaluation live in `analysis/ensemble/`. Two facts shaped it: hp.v5 has the same text
+as hp.v3 (a revert), so those two vote as one group and their disagreement measures
+run-to-run noise; and stage H ran each version on different days, so per-version
+"strengths" from stage H's own history are confounded with the days and are not used
+to weight the ensemble. Weights start equal and move only on the ensemble's own paired
+evidence.

@@ -466,6 +466,45 @@ edge_holistic:
     drift_t: 2.0
   recommend_cut_fixed: 65         # a fixed-threshold view reported for every version, whatever the playbook says
 
+edge_holistic_ensemble:
+  # Stage H-ENS (2026-12-22, operator's request: "a copy of stage H that runs v1 to v5 and
+  # aggregates them on their strengths and on how far they agree"). Every frozen stage H
+  # playbook version researches the SAME names on stage H's window; researcher_holistic/
+  # scripts/ensemble.py aggregates them. Stage H itself is untouched: this stage reads
+  # playbook/versions/, never current.md, and never revises anything. Research only, no
+  # orders. hp.v5 is a revert to hp.v3 (same text, new header), so the two run as separate
+  # researchers (a free reproducibility check: the noise floor for "agreement") and vote
+  # as ONE group. Provenance US-HE, never pooled with stage H.
+  output_dir: edge-holistic-ensemble
+  agent: holistic-researcher
+  names_from: edge-panel          # stage E-P's sweep and sealed baselines, same day (as stage H)
+  max_names: 8                    # x 5 members = 40 researchers, four turns of 10 before 15:35 ET
+  fire_et: "13:40"                # after E-P's sweep (published about 13:20-13:35 ET), before stage H (14:15)
+  max_in_flight: 10
+  max_launch_per_turn: 10         # two whole names per turn, so every member of a name gets the same clock
+  research_deadline_et: "15:35"
+  collect_deadline_et: "15:45"
+  too_late_et: "15:00"
+  places_orders: false
+  members: [hp.v1, hp.v2, hp.v3, hp.v4, hp.v5]
+  member_sha256:                  # the frozen versions; pick refuses if one moves on disk
+    hp.v1: 97f0f5ae8f8a69783dbf56a5fed825a1d4d0357ee5a85ec1000dbe12eefdc9b4
+    hp.v2: 5aee0b014af07d47cfddfe96df5bf5a7efc7463d868b99c00ca9aad05b54c365
+    hp.v3: dea24d9dd16cb47345add823514d63c51f741aefbd572ce48ff99696f94f7ac8
+    hp.v4: a709dff3af226433e099882e2661566e6f44e53caa5d259e56ea8acbe8480e79
+    hp.v5: 21990257f08bcbbebac28c87253c53380a3f8ffca221428135aa510b8cb703f3
+  aggregate:                      # ens.v1, fixed before any ensemble name resolved
+    # each member's lean as a percentile of its own TEXT's |lean| history (stage H's views
+    # and this stage's, run days before today); groups of identical text vote once; the
+    # ensemble is the weighted mean of the signed group percentiles
+    strong_pct: 80
+    min_side: 4                   # members on the ensemble's side with a non-zero lean
+    min_members: 4                # ok hunts needed before a name can be strong
+  weights:                        # "strengths": equal until every group has this much of its OWN
+    min_names: 30                 # resolved evidence in this stage (same names for all groups)
+    min_days: 5
+    step: 0.5                     # then w = 1 + step * clamp(-t, -1, 1): [0.5, 1.5], walk-forward
+
 japan_hunt:
   # Stage J. The same question as `edge_hunt`, asked of the Tokyo market, and
   # deliberately scored by the SAME scorer (researcher_us/scripts/edge_score.py) so
