@@ -55,3 +55,11 @@
 ## Edge hunt (panel v3b) — 2026-12-22 — DONE
 - Logged at 2026-12-22 18:37 UTC
 - 4/4 v3b judges ran on pinned agents (opus5, opus55, sonnet55, fable51), full coverage. Own history: KBH 57 short, SRXH 46 short; E-P scale: 56 / 46. 0 selected. vs E-P: KBH 78S/SRXH 58.5S, same sides, rho +1.0 on n=2 (meaningless). v3b fields on 2/2 hunts. Universe calendar copied from E-P (nasdaq unreachable). No orders, no shadow ledger. Note: edge-panel-v3b/edge-note.md.
+
+## Holistic ensemble — 2026-12-22 — STARTED
+- Logged at 2026-12-22 18:41 UTC
+- First scheduled fire (13:41 ET). Pick up to 8 names from E-P's sweep, 5 holistic-researchers per name (hp.v1-v5), collect by 15:45 ET, no orders.
+
+## Holistic ensemble — views
+- Logged at 2026-12-22 18:55 UTC
+- E-P's sweep.json was a bare list today (not the usual dict); ensemble.py pick now accepts both (smoke test passed). 2 names (KBH, SRXH, amc), 10/10 researchers complete. Strong: KBH down (ens 86.6, 5/5). SRXH-v1 received its brief as a file path to /tmp because of a launcher quoting slip; same text, no other files.
