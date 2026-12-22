@@ -47,3 +47,7 @@
 ## Edge hunt (panel) — step 6b buy
 - Logged at 2026-12-22 18:30 UTC
 - No name at panel_pct >= 80; top-up APPLIED in no-strong mode (cap 33%): KBH short (78). LIVE: equity $3,276, KBH sell 27 sent and filled @ 38.714 (31.9% of equity), order f281728b. PAPER: KBH sell 200 sent and filled @ 38.70 (32.9% of equity), order 49937cb9. SRXH not traded (58.5, at or below the 60 zero point). No unfilled entries, no refusals; exit 2026-12-23 at the open (amc).
+
+## Edge hunt (panel v3b) — panel STARTED
+- Logged at 2026-12-22 18:33 UTC
+- Both searchers returned (KBH, SRXH), search_complete true, v3b fields present on both. edge_score.py: 2 rankable. V2 grounded written before the print. 2 packs, four v3b judges.
