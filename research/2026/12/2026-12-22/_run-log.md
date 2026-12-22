@@ -35,3 +35,6 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-22 18:23 UTC
 - 2 packs (KBH, SRXH), four judges
+## Edge hunt (panel v3b) — sweep and wave
+- Logged at 2026-12-22 18:25 UTC
+- Sweep: 12 eligible, 2 confirmed (KBH amc 12-22, SRXH amc 12-22, company releases), 10 not reporting today (EPAC phantom: Q1 on 2027-01-05; LMNR DRUG ENGN GSHD DRVN AVXL ZENA SIDU BZAI no company date / already reported). Wave 1: 2 unpriced-searcher-v3b (KBH, SRXH), nothing shed.
