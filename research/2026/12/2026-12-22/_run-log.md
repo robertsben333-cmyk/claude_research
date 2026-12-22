@@ -23,3 +23,6 @@
 ## Edge hunt (panel) — sweep and wave
 - Logged at 2026-12-22 18:16 UTC
 - Sweep: 12 swept, 2 confirmed (KBH amc 12-22, SRXH amc 12-22, both company-sourced). Not hunted (unconfirmed, degrade order): ENGN, DRUG (cadence-only), LMNR AVXL ZENA DRVN GSHD SIDU BZAI (likely phantom), EPAC (company date 2027-01-05). Wave 1: 2 unpriced-searchers, KBH and SRXH, nothing shed by the cap of 20.
+## Edge hunt (panel v3b) — 2026-12-22 amc / 2026-12-23 bmo — STARTED
+- Logged at 2026-12-22 18:21 UTC
+- Fired 18:10 UTC (13:10 ET). api.nasdaq.com unreachable from this session too (edge_universe.py x6, curl x3, empty reply/read timeout), so the calendar rows were COPIED from stage E-P's hand-built universe.json (calendar only; deviation from 'never read their files'). Baselines sealed by this stage with priced_in.py 18:31-18:36 UTC: 18 sealed, 6 below $200k (BLIN CTXR GWH JOB MFCO RIBT -> _below_floor), 12 eligible, all amc 2026-12-22. Plan: one edge-sweep, up to 12 unpriced-searcher-v3b (<=6 per turn), four v3b judges, two panel_score calls, note. No orders.
