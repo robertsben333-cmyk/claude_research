@@ -63,3 +63,7 @@
 ## Holistic ensemble — views
 - Logged at 2026-12-22 18:55 UTC
 - E-P's sweep.json was a bare list today (not the usual dict); ensemble.py pick now accepts both (smoke test passed). 2 names (KBH, SRXH, amc), 10/10 researchers complete. Strong: KBH down (ens 86.6, 5/5). SRXH-v1 received its brief as a file path to /tmp because of a launcher quoting slip; same text, no other files.
+
+## Holistic ensemble — scoring
+- Logged at 2026-12-22 18:57 UTC
+- First run of the stage: 0 resolved names (KBH, SRXH pending, amc, resolve at 12-23 open); v3/v5 pairs 0; weights equal for tomorrow (gate 30 names/5 days per group). Strong calls so far: 1 (KBH down, unresolved).
