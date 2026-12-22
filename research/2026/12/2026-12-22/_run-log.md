@@ -15,3 +15,7 @@
 ## Stage EU — Europe ranking for 2026-12-23 — EMPTY
 - Logged at 2026-12-22 14:35 UTC
 - Universe empty: 0 scheduled, 0 eligible across all ten markets for event date 2026-12-23 (pre-Christmas; no market_closed flag). Calendar sources read: vendor, UK RNS, Yahoo x10, EQS, Inderes/Nasdaq fincal, Euronext Oslo; bankier.pl HTTP 403 (PL issuer calendar unread). Nothing hunted, scored or judged. ibkr_trade.py handoff refused (no edge-scores-panel.json), so no ibkr-handoff.json was written and the server buys nothing. Publishing to main (EARNINGS_DATA_BRANCH=main).
+
+## Edge hunt (panel) — 2026-12-22 amc / 2026-12-23 bmo — STARTED
+- Logged at 2026-12-22 18:13 UTC
+- Fired 18:06 UTC (13:06 ET), first command 18:07. api.nasdaq.com read-timeout / HTTP2 INTERNAL_ERROR on every attempt (edge_universe.py x4, curl x5), fourth run in a row; universe built by hand from earningswhispers 12-22/12-23, digrin 12-22/12-23 and the Yahoo 12-22 table (sources in universe.json). 18 sealed, 6 below the $200k floor (BLIN CTXR GWH JOB MFCO RIBT -> baselines/_below_floor/), 12 eligible, all amc 2026-12-22 (10 session_unresolved; no bmo 12-23 name cleared the floor). Option chains usable on KBH, DRUG, SIDU only. Plan: one edge-sweep, up to 12 unpriced-searchers (<=8 per turn), flatten live then paper, four judges, note, buy live then paper.
