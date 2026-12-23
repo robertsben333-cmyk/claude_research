@@ -23,3 +23,6 @@
 ## Edge hunt (panel v3b) — 2026-12-23 — STARTED
 - Logged at 2026-12-23 18:14 UTC
 - Fired 18:10 UTC (13:10 ET). Plan: universe (amc 12-23 + bmo 12-24) -> own sealed baselines -> one edge-sweep -> up to 20 unpriced-searcher-v3b (<=6 per turn) -> score -> four v3b judges -> two panel_score calls -> note. No orders. First universe fetch timed out on api.nasdaq.com; retrying.
+## Edge hunt (panel) — 2026-12-23 — universe sealed
+- Logged at 2026-12-23 18:15 UTC
+- api.nasdaq.com HTTP2 INTERNAL_ERROR / timeout / proxy disconnect on every attempt (edge_universe.py x4, curl x4), fifth run in a row; universe built by hand from stocktwits 12-23 (14 + DRUG 12-24), the stale Yahoo table, digrin and earningswhispers (sources in universe.json). nextearningsdate shows nothing on 23-24 Dec. 17 sealed 18:21-18:24 UTC, 7 below the $200k floor (BLIN GWH JOB MFCO RIBT UXIN YRD -> _below_floor), 10 eligible: BZAI CNTY CURR DRVN ENGN GSHD LMNR SIDU ZENA (amc 12-23) + DRUG (bmo 12-24, early-close day). Eight of the ten were event_confirmed false in yesterday's sweep; baseline cadence reads CNTY ENGN GSHD suspect. Only LMNR has an option-implied move. The sweep decides.
