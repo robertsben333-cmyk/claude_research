@@ -46,3 +46,7 @@
 ## Edge hunt (panel v3b) — 2026-12-23 — NOT RUN
 - Logged at 2026-12-23 18:39 UTC
 - edge_universe.py --window failed 17 times 18:11-18:38 UTC: api.nasdaq.com read timeouts / proxy errors through the agent proxy; WebFetch of the same URL returned HTTP 503; no FMP/Finnhub keys, so no fallback. No universe, no baselines, no sweep, no searchers, no judges. No substitute improvised and stage E-P's universe not read. Stage E-P's commit messages say its sweep confirmed 0 names for this holiday window. No orders (stage never places any).
+
+## Holistic ensemble — 2026-12-23 — STARTED
+- Logged at 2026-12-23 18:41 UTC
+- Fired 13:41 ET; E-P sweep on main; pick up to 8 names, 5 holistic-researchers each (hp.v1-v5), no orders.
