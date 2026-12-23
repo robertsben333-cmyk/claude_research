@@ -7,3 +7,11 @@
 ## Stage EU — Europe researcher — STARTED
 - Logged at 2026-12-23 14:32 UTC
 - Fired 14:31 UTC 2026-12-23 (15:31 Amsterdam). Sealing for event date 2026-12-24 (next European session; Christmas Eve, many venues shut - per-market market_closed decides). Plan: universe -> baselines -> provenance -> hunters in waves of 5 -> score -> four-judge panel -> note -> IBKR handoff. Publishing to main.
+
+## Stage EU — IBKR
+- Logged at 2026-12-23 14:35 UTC
+- mode: broker = IB Gateway on executor server (auth tws); this session only hands off. Last line: would refuse: IBKR_ENVIRONMENT is None but execution_eu.environment is 'live' (expected in the cloud session).
+
+## Stage EU — Europe ranking for 2026-12-24 — EMPTY
+- Logged at 2026-12-23 14:35 UTC
+- Universe empty: 0 scheduled, 0 eligible in all ten markets for event date 2026-12-24 (Christmas Eve). market_closed 'exchange holiday' for de se dk no fi it es pl (the es entry has not been checked: BME has traded on 24 Dec in past years). uk and fr open: vendor 0 rows, UK RNS calendar read 0, Yahoo calendar unavailable for uk and fr. Nothing hunted, scored or judged. ibkr_trade.py handoff refused (no edge-scores-panel.json), so no ibkr-handoff.json; the server buys nothing. Publishing to main (EARNINGS_DATA_BRANCH=main).
