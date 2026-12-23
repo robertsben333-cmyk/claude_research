@@ -38,3 +38,7 @@
 ## Edge hunt (panel) — 2026-12-23 — EMPTY
 - Logged at 2026-12-23 18:20 UTC
 - edge_score.py: 0 of 10 rankable (no hunt). edge_grounded_score.py ran (V2 written, nothing rankable). panel_packs.py: 0 packs, judges not launched, panel_score.py not run. edge_context.py ran. Note: edge-panel/edge-note.md.
+
+## Edge hunt (panel) — 6b buy
+- Logged at 2026-12-23 18:21 UTC
+- 18:21 UTC. LIVE plan/open and PAPER plan/open all refused with 'no edge-scores-panel.json: the panel has not been scored for this run' (0 names, 0 packs), so no orders were sent. status: LIVE equity $3,260.46, all cash; PAPER equity $23,464.62, all cash. Both accounts are flat into 12-24.
