@@ -50,3 +50,11 @@
 ## Holistic ensemble — 2026-12-23 — STARTED
 - Logged at 2026-12-23 18:41 UTC
 - Fired 13:41 ET; E-P sweep on main; pick up to 8 names, 5 holistic-researchers each (hp.v1-v5), no orders.
+
+## Holistic ensemble — 2026-12-23 — empty day
+- Logged at 2026-12-23 18:42 UTC
+- Stage E-P's sweep confirmed 0 of 10 names (Christmas window: 7 phantom, 3 unconfirmed), so pick took 0 names and no researcher was launched. collect wrote an empty ensemble.json and note.md.
+
+## Holistic ensemble — scoring
+- Logged at 2026-12-23 18:42 UTC
+- resolve: 0 new, 2 pending (KBH, SRXH from 12-22: Yahoo's 12-22 daily bar is still null, the 12-23 open exists; they resolve on a later fire), 0 in outcomes. v3=v5 reproducibility: 0 pairs. Strong calls so far: KBH short (12-22, unresolved). Weights for next run: equal (0 of 30 names per group).
