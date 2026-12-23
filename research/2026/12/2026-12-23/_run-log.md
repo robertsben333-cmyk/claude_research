@@ -15,3 +15,7 @@
 ## Stage EU — Europe ranking for 2026-12-24 — EMPTY
 - Logged at 2026-12-23 14:35 UTC
 - Universe empty: 0 scheduled, 0 eligible in all ten markets for event date 2026-12-24 (Christmas Eve). market_closed 'exchange holiday' for de se dk no fi it es pl (the es entry has not been checked: BME has traded on 24 Dec in past years). uk and fr open: vendor 0 rows, UK RNS calendar read 0, Yahoo calendar unavailable for uk and fr. Nothing hunted, scored or judged. ibkr_trade.py handoff refused (no edge-scores-panel.json), so no ibkr-handoff.json; the server buys nothing. Publishing to main (EARNINGS_DATA_BRANCH=main).
+
+## Edge hunt (panel) — 2026-12-23 — STARTED
+- Logged at 2026-12-23 18:10 UTC
+- Fired 18:06 UTC (13:06 ET; the routine prompt's 17:06 UTC is summer time). Plan: universe (window amc 12-23 + bmo 12-24) -> sealed baselines -> one edge-sweep -> up to 20 unpriced-searchers (<=8 per turn) -> 3s flatten live then paper -> score -> four judges -> note -> 6b buy live then paper.
