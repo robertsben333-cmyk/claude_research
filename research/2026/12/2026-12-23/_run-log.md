@@ -19,3 +19,7 @@
 ## Edge hunt (panel) — 2026-12-23 — STARTED
 - Logged at 2026-12-23 18:10 UTC
 - Fired 18:06 UTC (13:06 ET; the routine prompt's 17:06 UTC is summer time). Plan: universe (window amc 12-23 + bmo 12-24) -> sealed baselines -> one edge-sweep -> up to 20 unpriced-searchers (<=8 per turn) -> 3s flatten live then paper -> score -> four judges -> note -> 6b buy live then paper.
+
+## Edge hunt (panel v3b) — 2026-12-23 — STARTED
+- Logged at 2026-12-23 18:14 UTC
+- Fired 18:10 UTC (13:10 ET). Plan: universe (amc 12-23 + bmo 12-24) -> own sealed baselines -> one edge-sweep -> up to 20 unpriced-searcher-v3b (<=6 per turn) -> score -> four v3b judges -> two panel_score calls -> note. No orders. First universe fetch timed out on api.nasdaq.com; retrying.
