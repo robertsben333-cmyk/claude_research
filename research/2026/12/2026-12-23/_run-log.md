@@ -58,3 +58,7 @@
 ## Holistic ensemble — scoring
 - Logged at 2026-12-23 18:42 UTC
 - resolve: 0 new, 2 pending (KBH, SRXH from 12-22: Yahoo's 12-22 daily bar is still null, the 12-23 open exists; they resolve on a later fire), 0 in outcomes. v3=v5 reproducibility: 0 pairs. Strong calls so far: KBH short (12-22, unresolved). Weights for next run: equal (0 of 30 names per group).
+
+## Holistic research — 2026-12-23 — STARTED
+- Logged at 2026-12-23 19:16 UTC
+- Fired 14:16 ET; E-P sweep on main (0 of 10 confirmed); pick then learning step. No orders.
