@@ -23,6 +23,25 @@
 ## Edge hunt (panel v3b) — 2026-12-23 — STARTED
 - Logged at 2026-12-23 18:14 UTC
 - Fired 18:10 UTC (13:10 ET). Plan: universe (amc 12-23 + bmo 12-24) -> own sealed baselines -> one edge-sweep -> up to 20 unpriced-searcher-v3b (<=6 per turn) -> score -> four v3b judges -> two panel_score calls -> note. No orders. First universe fetch timed out on api.nasdaq.com; retrying.
+## Edge hunt (panel) — 2026-12-23 — universe sealed
+- Logged at 2026-12-23 18:15 UTC
+- api.nasdaq.com HTTP2 INTERNAL_ERROR / timeout / proxy disconnect on every attempt (edge_universe.py x4, curl x4), fifth run in a row; universe built by hand from stocktwits 12-23 (14 + DRUG 12-24), the stale Yahoo table, digrin and earningswhispers (sources in universe.json). nextearningsdate shows nothing on 23-24 Dec. 17 sealed 18:21-18:24 UTC, 7 below the $200k floor (BLIN GWH JOB MFCO RIBT UXIN YRD -> _below_floor), 10 eligible: BZAI CNTY CURR DRVN ENGN GSHD LMNR SIDU ZENA (amc 12-23) + DRUG (bmo 12-24, early-close day). Eight of the ten were event_confirmed false in yesterday's sweep; baseline cadence reads CNTY ENGN GSHD suspect. Only LMNR has an option-implied move. The sweep decides.
+
+## Edge hunt (panel) — 2026-12-23 — sweep
+- Logged at 2026-12-23 18:19 UTC
+- edge-sweep: 0 of 10 confirmed. Phantom 7 (BZAI CNTY CURR DRVN GSHD SIDU ZENA: results already out / 10-Qs held by restatements / semi-annual), unconfirmed 3 (ENGN, DRUG: cadence only, no company date; LMNR: no pre-announcement, Benzinga 2027-01-04). Sources in sweep.json. Wave: 0 hunted, 0 shed for budget; no searcher launched (unconfirmed names are not hunted, as on 12-22). provenance stamped US-P (us-searcher.v3).
+
+## Edge hunt (panel) — 3s flatten
+- Logged at 2026-12-23 18:19 UTC
+- 18:20 UTC. LIVE: mode ok, flatten: 0 positions held, nothing sent. PAPER: mode ok (execution.enabled true), flatten: 0 positions held, nothing sent. KBH (amc 12-22) was already sold at the open by stage E-PX on both accounts; no amc leg still held here.
+
+## Edge hunt (panel) — 2026-12-23 — EMPTY
+- Logged at 2026-12-23 18:20 UTC
+- edge_score.py: 0 of 10 rankable (no hunt). edge_grounded_score.py ran (V2 written, nothing rankable). panel_packs.py: 0 packs, judges not launched, panel_score.py not run. edge_context.py ran. Note: edge-panel/edge-note.md.
+
+## Edge hunt (panel) — 6b buy
+- Logged at 2026-12-23 18:21 UTC
+- 18:21 UTC. LIVE plan/open and PAPER plan/open all refused with 'no edge-scores-panel.json: the panel has not been scored for this run' (0 names, 0 packs), so no orders were sent. status: LIVE equity $3,260.46, all cash; PAPER equity $23,464.62, all cash. Both accounts are flat into 12-24.
 
 ## Edge hunt (panel v3b) — 2026-12-23 — NOT RUN
 - Logged at 2026-12-23 18:39 UTC
