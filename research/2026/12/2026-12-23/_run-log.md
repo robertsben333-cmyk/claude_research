@@ -26,3 +26,7 @@
 ## Edge hunt (panel) — 2026-12-23 — universe sealed
 - Logged at 2026-12-23 18:15 UTC
 - api.nasdaq.com HTTP2 INTERNAL_ERROR / timeout / proxy disconnect on every attempt (edge_universe.py x4, curl x4), fifth run in a row; universe built by hand from stocktwits 12-23 (14 + DRUG 12-24), the stale Yahoo table, digrin and earningswhispers (sources in universe.json). nextearningsdate shows nothing on 23-24 Dec. 17 sealed 18:21-18:24 UTC, 7 below the $200k floor (BLIN GWH JOB MFCO RIBT UXIN YRD -> _below_floor), 10 eligible: BZAI CNTY CURR DRVN ENGN GSHD LMNR SIDU ZENA (amc 12-23) + DRUG (bmo 12-24, early-close day). Eight of the ten were event_confirmed false in yesterday's sweep; baseline cadence reads CNTY ENGN GSHD suspect. Only LMNR has an option-implied move. The sweep decides.
+
+## Edge hunt (panel) — 2026-12-23 — sweep
+- Logged at 2026-12-23 18:19 UTC
+- edge-sweep: 0 of 10 confirmed. Phantom 7 (BZAI CNTY CURR DRVN GSHD SIDU ZENA: results already out / 10-Qs held by restatements / semi-annual), unconfirmed 3 (ENGN, DRUG: cadence only, no company date; LMNR: no pre-announcement, Benzinga 2027-01-04). Sources in sweep.json. Wave: 0 hunted, 0 shed for budget; no searcher launched (unconfirmed names are not hunted, as on 12-22). provenance stamped US-P (us-searcher.v3).
