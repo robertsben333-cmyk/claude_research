@@ -30,3 +30,11 @@
 ## Edge hunt (panel) — 2026-12-23 — sweep
 - Logged at 2026-12-23 18:19 UTC
 - edge-sweep: 0 of 10 confirmed. Phantom 7 (BZAI CNTY CURR DRVN GSHD SIDU ZENA: results already out / 10-Qs held by restatements / semi-annual), unconfirmed 3 (ENGN, DRUG: cadence only, no company date; LMNR: no pre-announcement, Benzinga 2027-01-04). Sources in sweep.json. Wave: 0 hunted, 0 shed for budget; no searcher launched (unconfirmed names are not hunted, as on 12-22). provenance stamped US-P (us-searcher.v3).
+
+## Edge hunt (panel) — 3s flatten
+- Logged at 2026-12-23 18:19 UTC
+- 18:20 UTC. LIVE: mode ok, flatten: 0 positions held, nothing sent. PAPER: mode ok (execution.enabled true), flatten: 0 positions held, nothing sent. KBH (amc 12-22) was already sold at the open by stage E-PX on both accounts; no amc leg still held here.
+
+## Edge hunt (panel) — 2026-12-23 — EMPTY
+- Logged at 2026-12-23 18:20 UTC
+- edge_score.py: 0 of 10 rankable (no hunt). edge_grounded_score.py ran (V2 written, nothing rankable). panel_packs.py: 0 packs, judges not launched, panel_score.py not run. edge_context.py ran. Note: edge-panel/edge-note.md.
