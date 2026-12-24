@@ -19,3 +19,7 @@
 ## Stage EU — Europe ranking for 2026-12-28 — EMPTY
 - Logged at 2026-12-24 14:40 UTC
 - 14:40 UTC. Sealed for event date 2026-12-28 (Mon), the first session after Christmas. Universe empty: 0 scheduled, 0 eligible, 0 hunted in all ten markets. uk market_closed (Boxing Day substitute bank holiday). The other nine are open, and the vendor plus the issuer calendars (EQS, Inderes, Nasdaq Nordic fincal, Euronext Oslo) read 0 rows for the date. Not read: Yahoo calendar in every market ('quote endpoint failed on every batch'), and pl bankier (HTTP 403). Nothing hunted, scored or judged. ibkr_trade.py handoff refused (no edge-scores-panel.json), so no ibkr-handoff.json was written and the server buys nothing. Publishing to main (EARNINGS_DATA_BRANCH=main).
+
+## Edge hunt (panel) — 2026-12-24 — STARTED
+- Logged at 2026-12-24 18:07 UTC
+- 18:07Z fired (13:07 NY, Christmas Eve: NYSE early close 13:00 ET, so step 6b's buy cannot run today). Plan: universe -> seal -> sweep -> searchers -> 3s flatten -> panel -> note.
