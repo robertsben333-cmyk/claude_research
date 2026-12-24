@@ -43,13 +43,16 @@ import random
 import statistics as st
 import time
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[2]
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
 YQ = "https://query1.finance.yahoo.com"
-ET = timezone(timedelta(hours=-4))  # every event in this sample is EDT
+# The zone, never a fixed offset: this was UTC-4 until 2026-12-24, so every intraday
+# column of a session from 2026-11-02 on was read one hour too early.
+ET = ZoneInfo("America/New_York")
 
 # The 2026-09-04 run re-hunted five of the 2026-09-07 names for the same 09-08
 # prints. Pooling both double-counts five events; the whole day is dropped.

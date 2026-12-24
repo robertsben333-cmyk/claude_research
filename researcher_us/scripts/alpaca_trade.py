@@ -72,6 +72,7 @@ import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "scripts"))
@@ -853,6 +854,27 @@ def fit_qty_after_refusal(api, body, ex, mc):
 
 # ---------------------------------------------------------------- plan
 
+READ_RETRY_SECONDS = 2
+
+
+def read_or_refuse(fn, what, ok, tries=3):
+    """Read something a size depends on, retry, and refuse rather than guess.
+
+    A failed read is not an answer. Until 2026-12-24 an unreadable account fell back
+    to `assumed_equity_usd` ($100,000, meant for a dry run with no account attached)
+    and unreadable positions counted as nothing held, both of which size a real book
+    on a number nobody measured."""
+    err = None
+    for i in range(tries):
+        got, err = fn()
+        if ok(got):
+            return got
+        if i < tries - 1:
+            time.sleep(READ_RETRY_SECONDS)
+    raise SystemExit(f"refusing to size a book: {what} could not be read "
+                     f"({err or 'unexpected answer'}). Nothing was sent.")
+
+
 def build_plan(run, api, ex, equity_override=None, book="auto", top=None,
                min_pct=None):
     book = book_for(run, book)
@@ -873,11 +895,12 @@ def build_plan(run, api, ex, equity_override=None, book="auto", top=None,
     if equity_override:
         equity, equity_src = float(equity_override), "--equity"
     if api.usable:
-        acct, err = api.account()
-        if acct and equity is None:
+        # With credentials the size comes from this account or there is no plan. The
+        # assumed equity below is for a run with no account attached at all.
+        acct = read_or_refuse(api.account, "the account",
+                              lambda x: bool(x) and x.get("equity") is not None)
+        if equity is None:
             equity, equity_src = float(acct["equity"]), "alpaca /v2/account"
-        elif not acct:
-            print(f"  ! /v2/account: {err}", file=sys.stderr)
     if equity is None:
         equity = ex.get("assumed_equity_usd")
         equity_src = "config execution.assumed_equity_usd"
@@ -957,8 +980,9 @@ def build_plan(run, api, ex, equity_override=None, book="auto", top=None,
         # earlier book (nothing in this stage sells) comes off the budget first, and
         # off the per-name cap of the same symbol.
         if api.usable:
-            pos, _ = api.call("GET", "/v2/positions")
-            for p in (pos if isinstance(pos, list) else []):
+            pos = read_or_refuse(lambda: api.call("GET", "/v2/positions"),
+                                 "the open positions", lambda x: isinstance(x, list))
+            for p in pos:
                 mv = abs(float(p.get("market_value") or 0))
                 held_usd[p["symbol"]] = mv
                 held_gross += mv
@@ -1173,12 +1197,38 @@ AUCTION_TIFS = {"cls": "the 16:00 ET closing auction",
                 "opg": "the 09:30 ET opening auction"}
 
 
-def held_qty(api, sym):
-    """How many shares of this symbol the account still holds, unsigned."""
+def held_signed(api, sym):
+    """Shares of this symbol the account holds, negative when short. 0.0 only when
+    the broker says there is no position (404); None when it could not be read."""
     if not api.usable:
         return None
-    pos, _ = api.position(sym)
-    return abs(float(pos.get("qty", 0))) if pos else 0.0
+    pos, err = api.position(sym)
+    if pos:
+        return float(pos.get("qty", 0))
+    return 0.0 if err and "404" in str(err) else None
+
+
+def newer_entry(leg):
+    """client_order_id of a submitted entry in the same symbol, entered after `leg`,
+    in any E or E-P run of this account; None if there is none.
+
+    A ticker comes back every quarter. Once a newer entry exists, the shares held under
+    that symbol say nothing about the old leg any more, so an exit for the old leg may
+    not act on them."""
+    day = leg.get("entry_date")
+    if not day:
+        return None                     # undated: nothing can be called newer than it
+    for pat in ("research/*/*/*/edge", "research/*/*/*/edge-panel"):
+        for run in glob.glob(str(REPO / pat)):
+            p = orders_path(run)
+            if not p.exists():
+                continue
+            for e in json.loads(p.read_text(encoding="utf-8")).get("entries", []):
+                if (e.get("submitted") and e.get("symbol") == leg.get("symbol")
+                        and e.get("client_order_id") != leg.get("client_order_id")
+                        and (e.get("entry_date") or "") > day):
+                    return e.get("client_order_id")
+    return None
 
 
 def fill_state(api, rec):
@@ -1224,6 +1274,9 @@ def verify_exits(api, runs, ex, submit, blocked, wait_s=0, fix=True, quiet=False
                    auction TIF -- this is not a failure and nothing is re-sent.
         UNFILLED   shares still held and every order for the leg is dead at the
                    broker. Nothing will ever sell this leg on its own.
+        other      shares are held under this symbol but they are not this leg's:
+                   the exits already filled the whole entry, the position is on the
+                   other side, or a newer run entered the symbol again. Never touched.
 
     With `fix`, an UNFILLED leg is re-sent at plain market, sized to what Alpaca
     reports is still held, under the same invariant cmd_close keeps: only when
@@ -1250,15 +1303,34 @@ def verify_exits(api, runs, ex, submit, blocked, wait_s=0, fix=True, quiet=False
             if not sent:
                 continue
             reports = [(x, fill_state(api, x)) for x in sent]
-            residual = held_qty(api, en["symbol"])
+            signed = held_signed(api, en["symbol"])
+            residual = None if signed is None else abs(signed)
             live = [x for x, r in reports if r is None or r.get("live")]
             filled = sum((r or {}).get("filled_qty") or 0 for _, r in reports)
+            # What this leg can still have open: what it bought (or shorted), less
+            # what its own exits filled. The account may hold more under the symbol.
+            leg_left, other = float(en["qty"]), None
+            if residual:
+                got = fill_state(api, en)
+                if got and not str(got["status"]).startswith("lookup failed"):
+                    leg_left = got["filled_qty"]
+                leg_left -= filled
+                if (signed > 0) != (en["side"] == "buy"):
+                    other = f"position is {signed:g} but this leg was a {en['side']}"
+                elif leg_left <= 0:
+                    other = "this leg's exits already filled all of it"
+                else:
+                    nw = newer_entry(en)
+                    if nw:
+                        other = f"entered again by {nw}"
             if residual is None:
                 verdict = "unknown"
             elif residual == 0:
                 verdict = "closed"
             elif live:
                 verdict = "working"
+            elif other:
+                verdict = "other"
             else:
                 verdict = "unfilled"
             row = {"run": run, "symbol": en["symbol"], "session": en.get("session"),
@@ -1269,6 +1341,8 @@ def verify_exits(api, runs, ex, submit, blocked, wait_s=0, fix=True, quiet=False
                                "time_in_force": x.get("time_in_force"),
                                **(r or {"status": "not checked"})}
                               for x, r in reports]}
+            if verdict == "other":
+                row["note"] = f"{other}; not this leg's position, left alone"
             if verdict == "working":
                 waiting = {x.get("time_in_force") for x in live
                            if x.get("time_in_force") in AUCTION_TIFS}
@@ -1298,7 +1372,8 @@ def verify_exits(api, runs, ex, submit, blocked, wait_s=0, fix=True, quiet=False
                     else:
                         cid = f"{client_id(run, en['symbol'], 'exit')}-v{len(sent) + 1}"
                         side = "sell" if en["side"] == "buy" else "buy"
-                        body = order_body(en["symbol"], int(residual), side, ex,
+                        body = order_body(en["symbol"], int(min(residual, leg_left)),
+                                          side, ex,
                                           moc=False, tif=mkt_tif)
                         rec = send(api, body, cid, True, None)
                         rec.update({"leg": "exit", "closes": en["client_order_id"],
@@ -1329,7 +1404,7 @@ def verify_exits(api, runs, ex, submit, blocked, wait_s=0, fix=True, quiet=False
         print(f"\nfill check over {len(runs)} run(s), {len(rows)} exit leg(s)")
         for r in rows:
             mark = {"closed": "ok", "working": "work", "unfilled": "UNFILLED",
-                    "unknown": "?"}[r["verdict"]]
+                    "unknown": "?", "other": "other"}[r["verdict"]]
             print(f"  {r['symbol']:8s}{(r['session'] or '?'):4s}{mark:9s}"
                   f"filled {r['filled_qty']:g}/{r['entry_qty']:g}"
                   f"  still held {r['residual_qty']}"
@@ -1561,10 +1636,10 @@ def auction_window(api, tif):
     clk, err = api.clock()
     if not clk:
         return False, f"clock unreachable: {err}"
-    # The clock's own timestamp carries the exchange offset, so read the local wall
-    # clock off it rather than assuming an offset here.
+    # New York wall clock through the zone, never a fixed offset (it was UTC-4 until
+    # 2026-12-24, an hour wrong all winter).
     now = datetime.fromisoformat(clk["timestamp"].replace("Z", "+00:00"))
-    local = now.astimezone(timezone(timedelta(hours=-4)))
+    local = now.astimezone(ZoneInfo("America/New_York"))
     mins = local.hour * 60 + local.minute
     if 9 * 60 + 28 <= mins < 19 * 60:
         return False, (f"{local:%H:%M} ET is inside Alpaca's opg rejection window "
@@ -2029,6 +2104,11 @@ def cmd_close(a, api, ex):
                             and (held > 0) != (e["side"] == "buy")):
                         reason = (f"position is {held:g} but this leg was a "
                                   f"{e['side']}; not this leg's position, left alone")
+                    elif not reason and held:
+                        nw = newer_entry(e)
+                        if nw:
+                            reason = (f"entered again by {nw}; the shares held are not "
+                                      "this leg's alone, left alone")
                 elif not reason:
                     reason = f"no open position at Alpaca ({err})"
             if qty is None and not reason:

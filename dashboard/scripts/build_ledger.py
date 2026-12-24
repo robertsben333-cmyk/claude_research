@@ -32,7 +32,7 @@ import sys
 import time
 import urllib.parse
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -47,7 +47,7 @@ import score_report as SR                                              # noqa: E
 PCT = SR.Percentiles()
 
 DATA = ROOT / "dashboard" / "data"
-ET = timezone(timedelta(hours=-4))
+ET = EX.ET      # America/New_York, daylight saving included; one definition
 
 # Buckets. Fixed edges rather than quantiles, so a bucket means the same thing
 # when tomorrow's names are added.
@@ -918,7 +918,6 @@ def account_block(api):
                       "intraday": True})
     return {"equity": live,
             "cash": rd(float(acct["cash"]), 2),
-            "account_number": acct.get("account_number"),
             "paper": api.is_paper, "endpoint": api.base,
             "curve": curve,
             "open_positions": [{"symbol": p["symbol"], "qty": float(p["qty"]),

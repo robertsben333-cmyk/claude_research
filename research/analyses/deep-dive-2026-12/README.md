@@ -88,10 +88,12 @@ De echte handelskosten vallen mee: live hooguit ongeveer 0,6% per transactie, ge
 
 De Europese live regel verdiende bruto +0,1% per naam [−3,2, +2,4] op 107 namen. Dat onderbouwt geen echt geld.
 
+**Hersteld op 24 december, op deze branch:** de klokfout, de twee ordercodefouten en het zichtbare rekeningnummer. Ook een mislukte positie-opvraag stopt nu de order in plaats van als "niets in bezit" te tellen. Niet hersteld: halve beursdagen, de onbereikbare Europese server en de meetelling van 21 oktober. De dashboardcijfers kloppen pas na een nieuwe opbouw vanaf `main`.
+
 ## Aanbevelingen, op volgorde
 
-1. **Herstel de klokfout en de twee ordercodefouten.** Trek daarna pas nieuwe conclusies over uitstapmomenten.
-2. **Verlaag het maximum per naam** van 50% naar 10 tot 20%, tot een voordeel is aangetoond.
+1. **Zet het herstel van de klokfout en de ordercodefouten op `main`.** Trek daarna pas nieuwe conclusies over uitstapmomenten.
+2. **Verlaag het maximum per naam** van 50% naar 10 tot 20%, tot een voordeel is aangetoond. *Besluit van de operator op 24 december: de inzet blijft zoals hij is.*
 3. **Pauzeer live handel in Europa** tot de server betrouwbaar verkoopt.
 4. **Test de top 12 vooraf geregistreerd.** Werkt het, dan vervalt tot 40% van de zoekopdrachten.
 5. **Leg na elke publicatie vast** wat omzet, winst en verwachting waren tegenover consensus. Dan is te zien of het panel de cijfers of de reactie verkeerd inschat.

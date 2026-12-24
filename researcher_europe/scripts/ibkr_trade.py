@@ -314,6 +314,12 @@ def account_prefix_ok(acct, environment):
     return acct.startswith("DU") if environment == "paper" else (acct.startswith("U") and not acct.startswith("DU"))
 
 
+def masked(acct):
+    """The account for logs and records: `U***`, never the number. This server's log is
+    pushed to a branch of a public repository."""
+    return re.sub(r"\d+", "***", acct or "")
+
+
 def connect(ex):
     acct = os.environ.get("IBKR_ACCOUNT_ID") or ""
     if ex.get("auth") == "tws":
@@ -328,12 +334,12 @@ def connect(ex):
     api.connect()
     seen = api.accounts()
     if acct not in seen:
-        raise SystemExit(f"IBKR_ACCOUNT_ID {acct!r} is not among the accounts this login sees ({len(seen)} account(s))")
+        raise SystemExit(f"IBKR_ACCOUNT_ID {masked(acct)!r} is not among the accounts this login sees ({len(seen)} account(s))")
     if len(seen) > 1 and not ex.get("allow_multi_account_login", False):
         raise SystemExit(f"this login sees {len(seen)} accounts; the strategy must run on a login "
                          "that reaches only its own account (execution_eu.allow_multi_account_login)")
     if not account_prefix_ok(acct, ex["environment"]):
-        raise SystemExit(f"account {acct} does not look like a {ex['environment']} account")
+        raise SystemExit(f"account {masked(acct)} does not look like a {ex['environment']} account")
     return api, acct
 
 
@@ -549,7 +555,7 @@ def cmd_mode(a, ex):
 def cmd_check(a, ex):
     api, acct = connect(ex)
     eq, ccy, gross = equity_of(api, acct)
-    print(f"connected ({ex.get('auth')}), account {acct} ({ex['environment']}), "
+    print(f"connected ({ex.get('auth')}), account {masked(acct)} ({ex['environment']}), "
           f"net liquidation {eq:,.2f} {ccy}, gross positions {gross:,.2f} {ccy}")
     for p in api.positions(acct):
         print(f"  holding {p.get('contractDesc') or p.get('ticker')}: {p.get('position')} "
@@ -623,7 +629,7 @@ def cmd_flatten(a, ex):
     working = [o for o in api.live_orders()
                if o.get("status") not in ("Filled", "Cancelled", "Inactive")]
     positions = [p for p in api.positions(acct) if (p.get("assetClass") or "STK") == "STK"]
-    print(f"account {acct}: {len(positions)} position(s), {len(working)} working order(s), "
+    print(f"account {masked(acct)}: {len(positions)} position(s), {len(working)} working order(s), "
           f"gross {gross:,.2f} {ccy}")
     sent, skipped = [], []
     if not a.submit:
@@ -668,7 +674,7 @@ def cmd_flatten(a, ex):
     left = [p for p in api.positions(acct)]
     for s in sent:
         s["fill"] = fills.get(s["order_id"])
-    record(a.run, "flatten", {"account": acct, "equity": eq, "base": ccy, "sent": sent,
+    record(a.run, "flatten", {"account": masked(acct), "equity": eq, "base": ccy, "sent": sent,
                               "skipped": skipped, "still_held": [p.get("contractDesc") for p in left]})
     print(f"flatten: {len(sent)} sent, {len(skipped)} skipped, {len(left)} position(s) still held")
     return 0 if not left else 3
@@ -748,7 +754,7 @@ def cmd_open(a, ex):
     fills = wait_fills(api, {s["order_id"] for s in sent}, int(ex["orders"].get("fill_wait_seconds", 120))) if sent else {}
     for s in sent:
         s["fill"] = fills.get(s["order_id"])
-    record(a.run, "open", {"account": acct, "meta": meta, "rule": p["panel_rule"], "sent": sent,
+    record(a.run, "open", {"account": masked(acct), "meta": meta, "rule": p["panel_rule"], "sent": sent,
                            "failed": failed, "not_taken": [{"ticker": d["ticker"], "reason": d["reason"]} for d in p["dropped"]]})
     print(f"open: {len(sent)} sent, {len(failed)} failed")
     return 0
@@ -790,7 +796,7 @@ def cmd_status(a, ex):
     if not a.offline:
         api, acct = connect(ex)
         eq, ccy, gross = equity_of(api, acct)
-        print(f"account {acct}: net liquidation {eq:,.2f} {ccy}, gross {gross:,.2f}")
+        print(f"account {masked(acct)}: net liquidation {eq:,.2f} {ccy}, gross {gross:,.2f}")
         for pos in api.positions(acct):
             print(f"  holding {pos.get('contractDesc')}: {pos.get('position')} @ {pos.get('mktPrice')} {pos.get('currency')}")
     return 0
