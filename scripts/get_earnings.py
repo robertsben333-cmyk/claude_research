@@ -120,10 +120,20 @@ _UA = {
 }
 
 
+def _redact(s):
+    """Drop API keys from an error text: these details are published in a public repo."""
+    for var in ("FMP_API_KEY", "FINNHUB_API_KEY"):
+        key = os.environ.get(var)
+        if key:
+            s = s.replace(key, f"<{var}>")
+    return s
+
+
 class SourceError(Exception):
     """A source could not be used. `.reason` is machine-readable."""
 
     def __init__(self, reason, detail):
+        detail = _redact(str(detail))
         super().__init__(f"{reason}: {detail}")
         self.reason = reason
         self.detail = detail
@@ -257,7 +267,7 @@ def fetch_day(d, order):
             continue
         except Exception as exc:  # unexpected shape change, keep going
             attempts.append({"source": name, "ok": False,
-                             "reason": "parse_error", "detail": str(exc)[:300]})
+                             "reason": "parse_error", "detail": _redact(str(exc))[:300]})
             continue
         attempts.append({"source": name, "ok": True, "rows": len(rows)})
         if rows:
