@@ -23,3 +23,9 @@
 ## Edge hunt (panel) — 2026-12-24 — STARTED
 - Logged at 2026-12-24 18:07 UTC
 - 18:07Z fired (13:07 NY, Christmas Eve: NYSE early close 13:00 ET, so step 6b's buy cannot run today). Plan: universe -> seal -> sweep -> searchers -> 3s flatten -> panel -> note.
+
+## Edge hunt (panel) — 2026-12-24 — EMPTY (calendar unavailable)
+- Logged at 2026-12-24 18:19 UTC
+- 18:08-18:19 UTC: edge_universe.py --window failed 7 times: nasdaq ReadTimeout, finnhub/fmp no_api_key. curl to api.nasdaq.com also timed out (network_blocked/timeout from this environment). No universe, no sweep, no searchers, no judges. No hand-built universe.
+- Step 3s: flatten live then paper, 0 positions held on each, nothing closed. Step 6b: plan refused on both accounts (no edge-scores-panel.json). The market was closed anyway (Christmas Eve early close 13:00 ET, before the 13:06 ET fire). Live equity $3,260.46 cash, paper $23,464.61 cash.
+- Note: the Routine prompt's 17:06 UTC is summer time; it fired 18:06 UTC. On half-days (early close 13:00 ET) a 13:06 ET fire can never reach step 6b.
