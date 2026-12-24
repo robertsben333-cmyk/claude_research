@@ -41,3 +41,7 @@
 ## Edge hunt (panel) — universe and baselines (supersedes EMPTY above)
 - Logged at 2026-12-24 18:23 UTC
 - 18:25Z. Nasdaq still timing out from this session. Took the calendar rows stage E-P v3b sourced from Stocktwits (its universe.json, URLs in edge-panel/universe.json): DRUG 12-24 amc, UXIN YRD ENGN CURR 12-28 bmo, every session vendor-estimated. Sealed own baselines (priced_in.py; UXIN/YRD/ENGN bars HTTPError on first try, ok on retry). UXIN $0.10m and YRD $0.05m turnover are below the $200k floor -> baselines/_below_floor, not hunted. Eligible: DRUG CURR ENGN; no option chains. Event check falls to the sweep. Buy impossible today (market closed 13:00 ET).
+
+## Edge hunt (panel v3b) — 2026-12-24 — EMPTY
+- Logged at 2026-12-24 18:26 UTC
+- 18:26Z. Sweep confirmed 0 of 3 (DRUG CURR ENGN): each rests only on the Stocktwits vendor row, with no company date notice (sweep.json). No searchers, 0 packs, no judges, panel_score.py not run, panel-history-v3b.json untouched. edge_score + edge_grounded_score run (nothing rankable). Note in edge-panel-v3b/edge-note.md. No orders (by design; market closed 13:00 ET).
