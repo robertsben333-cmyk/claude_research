@@ -61,3 +61,7 @@
 ## Holistic research — 2026-12-24 — STARTED
 - Logged at 2026-12-24 19:16 UTC
 - 19:17Z (14:17 ET, market closed 13:00 ET half day). E-P sweep confirmed 0 names; running pick, then learning step.
+
+## Holistic research — learning step
+- Logged at 2026-12-24 19:19 UTC
+- resolve: 4 name-arms (KBH, SRXH 12-22). Gate OPEN: hp.v5 89/30 names, 12/3 days; no drift alarm (60 pairs, diff -0.01, t -1.6). Reflector: keep hp.v5, no ops (KBH short right on facts, wrong on reaction; stale-consensus-gap pattern pre-registered, not acted on). Tomorrow runs hp.v5.
