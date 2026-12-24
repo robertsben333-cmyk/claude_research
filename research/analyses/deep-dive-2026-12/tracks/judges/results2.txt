@@ -1,0 +1,136 @@
+== A Opus 5 top quintile: is it selection? shuffle moves within day, max over the 15 subsets (v3)
+raw             O5 +6.35 p1 0.0007 family p 0.0020 | all4 +2.51 p 0.093 | O5-all4 +3.84 p 0.0037 family p 0.0393
+day-demeaned    O5 +5.21 p1 0.0003 family p 0.0023 | all4 +1.86 p 0.089 | O5-all4 +3.34 p 0.0047 family p 0.0427
+move/expected   O5 +0.65 p1 0.0017 family p 0.0250 | all4 +0.25 p 0.174 | O5-all4 +0.41 p 0.0100 family p 0.1217
+close-to-close  O5 +6.52 p1 0.0023 family p 0.0157 | all4 +2.98 p 0.120 | O5-all4 +3.55 p 0.0153 family p 0.2130
+ by threshold on own live pct (v3 / v2), Opus5 vs 4-panel, mean ret on side, n:
+  >=50 +2.47 (n 192, 59%, dm +2.05) | +1.97 (n 169, 57%, dm +1.55) | -0.29 (n 92, 53%, dm -0.65) | -0.20 (n 99, 47%, dm -0.64)
+  >=60 +3.55 (n 157, 62%, dm +2.96) | +3.14 (n 133, 59%, dm +2.66) | -0.72 (n 79, 51%, dm -1.21) | +0.08 (n 75, 52%, dm -0.39)
+  >=70 +4.04 (n 127, 60%, dm +3.37) | +3.87 (n 96, 61%, dm +3.07) | -0.59 (n 56, 48%, dm -1.23) | -0.20 (n 60, 50%, dm -0.69)
+  >=80 +6.35 (n 76, 70%, dm +5.21) | +3.64 (n 58, 59%, dm +2.43) | -0.52 (n 42, 48%, dm -1.34) | -0.64 (n 39, 41%, dm -0.97)
+  >=90 +6.41 (n 36, 72%, dm +4.68) | +6.36 (n 22, 64%, dm +5.10) | +1.12 (n 24, 50%, dm +0.20) | +1.21 (n 22, 45%, dm +0.42)
+  top20 v3_dev O5 5.17 all4 1.74
+  top20 v3_nov O5 6.46 all4 3.82
+  top20 v2 O5 -0.74 all4 -0.62
+  O5>=80 & panel>=80 44 6.02 | O5 only 32 6.82 | panel only 14 -3.85
+  sides of O5>=80: long 5.76 25 short 6.64 51
+
+== B replication on the Aug-Sep blind re-judge (other evidence, other brief; Opus-5-era and Sept hunts apart)
+US to 09-22 n 94 days 15: O5 rho -0.13 top20 +4.69% 73% (n 22); O55 rho -0.18 top20 +5.19% 74% (n 19); S55 rho -0.03 top20 +7.45% 89% (n 19); F51 rho -0.14 top20 +3.92% 70% (n 20); O5+O55 rho -0.14 top20 +5.26% 80% (n 20); O5+O55+S55+F51 rho -0.14 top20 +5.06% 79% (n 19)
+US all n 128 days 21: O5 rho -0.16 top20 +2.91% 70% (n 27); O55 rho -0.19 top20 +4.88% 78% (n 27); S55 rho -0.06 top20 +5.44% 81% (n 26); F51 rho -0.14 top20 +3.78% 67% (n 30); O5+O55 rho -0.17 top20 +3.86% 73% (n 26); O5+O55+S55+F51 rho -0.15 top20 +3.12% 69% (n 26)
+all regions n 189 days 34: O5 rho -0.14 top20 +2.40% 68% (n 38); O55 rho -0.16 top20 +1.48% 60% (n 40); S55 rho -0.04 top20 +2.46% 66% (n 38); F51 rho -0.12 top20 +3.19% 66% (n 38); O5+O55 rho -0.14 top20 +1.78% 63% (n 38); O5+O55+S55+F51 rho -0.12 top20 +2.52% 66% (n 38)
+
+== C p_up: Brier / log loss vs 0.5, calibration slope, extremising
+v3 strat n 374 days 23 base 0.46
+  O5         sd 7.6 mean 0.490 Brier 0.2462 gain*1e3 +3.78 [-4.26,+11.75] logloss gain*1e3 +7.69 [-8.68,+23.92] slope +0.76 [+0.07,+1.44] | 0.39>0.31 0.46>0.55 0.53>0.47 0.59>0.51
+  O55        sd 5.6 mean 0.498 Brier 0.2483 gain*1e3 +1.69 [-3.81,+7.19] logloss gain*1e3 +3.44 [-7.67,+14.58] slope +0.75 [-0.13,+1.59] | 0.43>0.37 0.48>0.49 0.53>0.52 0.57>0.47
+  S55        sd 5.3 mean 0.498 Brier 0.2476 gain*1e3 +2.37 [-2.65,+7.28] logloss gain*1e3 +4.83 [-5.31,+14.77] slope +0.91 [+0.05,+1.84] | 0.43>0.37 0.48>0.53 0.52>0.47 0.57>0.49
+  F51        sd 7.0 mean 0.491 Brier 0.2500 gain*1e3 +0.01 [-6.93,+6.63] logloss gain*1e3 +0.14 [-13.98,+13.64] slope +0.44 [-0.25,+1.08] | 0.40>0.38 0.46>0.54 0.53>0.45 0.58>0.49
+  meanP      sd 6.0 mean 0.494 Brier 0.2475 gain*1e3 +2.55 [-3.56,+8.42] logloss gain*1e3 +5.20 [-7.15,+17.06] slope +0.80 [-0.10,+1.61] | 0.42>0.36 0.47>0.48 0.52>0.51 0.57>0.49
+  mean logit sd 6.0 mean 0.494 Brier 0.2474 gain*1e3 +2.55 [-3.57,+8.44] logloss gain*1e3 +5.21 [-7.17,+17.10] slope +0.80 [-0.10,+1.60] | 0.42>0.37 0.47>0.47 0.52>0.51 0.57>0.49
+  searcher   sd 3.9 mean 0.501 Brier 0.2478 gain*1e3 +2.19 [-1.67,+5.89] logloss gain*1e3 +4.41 [-3.35,+11.84] slope +1.24 [+0.04,+2.49] | 0.45>0.33 0.49>0.54 0.52>0.51 0.55>0.46
+  extremise a=0: Brier gain vs a=1 *1e3 -2.55 [-8.42,+3.56] logloss -5.20 [-17.06,+7.15]
+  extremise a=1.5: Brier gain vs a=1 *1e3 -1.43 [-4.29,+1.30] logloss -2.82 [-8.90,+2.85]
+  extremise a=2: Brier gain vs a=1 *1e3 -4.42 [-10.04,+0.87] logloss -9.08 [-21.13,+2.32]
+  extremise a=2.5: Brier gain vs a=1 *1e3 -8.72 [-16.95,-0.96] logloss -18.59 [-36.62,-1.58]
+  extremise a=3: Brier gain vs a=1 *1e3 -14.05 [-24.69,-4.11] logloss -31.14 [-55.08,-8.38]
+  leave-one-day-out fitted a (intercept False) a 0.70..1.03: Brier gain vs mean p *1e3 -1.23 [-2.09,-0.42]
+  leave-one-day-out fitted a (intercept True) a 0.67..0.98: Brier gain vs mean p *1e3 -1.75 [-6.59,+2.29]
+v3 close n 374 days 23 base 0.481
+  O5         sd 7.6 mean 0.490 Brier 0.2490 gain*1e3 +1.00 [-8.00,+10.69] logloss gain*1e3 +2.00 [-16.29,+21.69] slope +0.56 [-0.18,+1.39] | 0.39>0.38 0.46>0.52 0.53>0.49 0.59>0.54
+  O55        sd 5.6 mean 0.498 Brier 0.2476 gain*1e3 +2.36 [-4.41,+9.53] logloss gain*1e3 +4.83 [-8.87,+19.36] slope +0.87 [-0.25,+1.89] | 0.43>0.39 0.48>0.52 0.53>0.54 0.57>0.49
+  S55        sd 5.3 mean 0.498 Brier 0.2507 gain*1e3 -0.73 [-6.72,+5.24] logloss gain*1e3 -1.46 [-13.57,+10.59] slope +0.36 [-0.71,+1.38] | 0.43>0.40 0.48>0.61 0.52>0.48 0.57>0.45
+  F51        sd 7.0 mean 0.491 Brier 0.2506 gain*1e3 -0.63 [-8.22,+7.23] logloss gain*1e3 -1.22 [-16.67,+14.66] slope +0.41 [-0.34,+1.24] | 0.40>0.43 0.46>0.52 0.53>0.50 0.58>0.49
+  meanP      sd 6.0 mean 0.494 Brier 0.2489 gain*1e3 +1.08 [-5.90,+8.36] logloss gain*1e3 +2.24 [-11.91,+16.99] slope +0.63 [-0.35,+1.65] | 0.42>0.40 0.47>0.52 0.52>0.52 0.57>0.49
+  mean logit sd 6.0 mean 0.494 Brier 0.2489 gain*1e3 +1.08 [-5.91,+8.38] logloss gain*1e3 +2.23 [-11.96,+17.00] slope +0.63 [-0.35,+1.65] | 0.42>0.40 0.47>0.51 0.52>0.53 0.57>0.49
+  searcher   sd 3.9 mean 0.501 Brier 0.2501 gain*1e3 -0.11 [-4.75,+4.61] logloss gain*1e3 -0.22 [-9.56,+9.30] slope +0.47 [-1.06,+1.89] | 0.45>0.39 0.49>0.60 0.52>0.47 0.55>0.46
+  extremise a=0: Brier gain vs a=1 *1e3 -1.08 [-8.36,+5.90] logloss -2.24 [-16.99,+11.91]
+  extremise a=1.5: Brier gain vs a=1 *1e3 -2.14 [-5.41,+1.19] logloss -4.30 [-11.24,+2.72]
+  extremise a=2: Brier gain vs a=1 *1e3 -5.81 [-12.16,+0.62] logloss -12.04 [-25.81,+1.81]
+  extremise a=2.5: Brier gain vs a=1 *1e3 -10.77 [-19.98,-1.38] logloss -23.02 [-43.76,-2.46]
+  extremise a=3: Brier gain vs a=1 *1e3 -16.72 [-28.56,-4.67] logloss -37.05 [-64.62,-9.76]
+  leave-one-day-out fitted a (intercept False) a 0.42..0.84: Brier gain vs mean p *1e3 -1.47 [-4.48,+1.24]
+  leave-one-day-out fitted a (intercept True) a 0.40..0.82: Brier gain vs mean p *1e3 -3.05 [-6.71,+0.41]
+v2 strat n 186 days 11 base 0.538
+  O5         sd 8.2 mean 0.502 Brier 0.2575 gain*1e3 -7.46 [-21.06,+5.14] logloss gain*1e3 -15.32 [-42.78,+10.34] slope -0.07 [-1.26,+0.78] | 0.41>0.55 0.48>0.50 0.55>0.55 0.62>0.53
+  O55        sd 5.9 mean 0.509 Brier 0.2573 gain*1e3 -7.32 [-14.62,+1.28] logloss gain*1e3 -14.90 [-29.65,+2.59] slope -0.63 [-1.93,+0.48] | 0.43>0.58 0.49>0.57 0.54>0.53 0.59>0.46
+  S55        sd 6.0 mean 0.510 Brier 0.2557 gain*1e3 -5.75 [-13.25,+3.26] logloss gain*1e3 -11.80 [-26.99,+6.51] slope -0.39 [-1.55,+0.72] | 0.44>0.56 0.50>0.57 0.54>0.50 0.59>0.50
+  F51        sd 7.3 mean 0.503 Brier 0.2577 gain*1e3 -7.69 [-18.48,+3.15] logloss gain*1e3 -15.79 [-37.66,+6.30] slope -0.26 [-1.42,+0.65] | 0.41>0.48 0.48>0.62 0.55>0.55 0.59>0.49
+  meanP      sd 6.5 mean 0.506 Brier 0.2565 gain*1e3 -6.46 [-15.75,+3.39] logloss gain*1e3 -13.20 [-31.99,+6.83] slope -0.33 [-1.64,+0.72] | 0.42>0.51 0.48>0.58 0.53>0.55 0.59>0.51
+  mean logit sd 6.5 mean 0.506 Brier 0.2565 gain*1e3 -6.47 [-15.79,+3.37] logloss gain*1e3 -13.23 [-32.06,+6.79] slope -0.32 [-1.64,+0.72] | 0.42>0.51 0.48>0.61 0.53>0.52 0.59>0.51
+  searcher   sd 4.1 mean 0.507 Brier 0.2533 gain*1e3 -3.26 [-8.52,+2.42] logloss gain*1e3 -6.63 [-17.23,+4.79] slope -0.60 [-2.32,+0.84] | 0.46>0.48 0.50>0.64 0.53>0.65 0.56>0.39
+  extremise a=0: Brier gain vs a=1 *1e3 +6.46 [-3.39,+15.75] logloss +13.20 [-6.83,+31.99]
+  extremise a=1.5: Brier gain vs a=1 *1e3 -6.00 [-10.62,-1.22] logloss -12.89 [-22.55,-2.79]
+  extremise a=2: Brier gain vs a=1 *1e3 -13.41 [-22.54,-4.04] logloss -29.74 [-49.37,-9.25]
+  extremise a=2.5: Brier gain vs a=1 *1e3 -21.88 [-35.26,-8.21] logloss -50.32 [-80.02,-18.75]
+  extremise a=3: Brier gain vs a=1 *1e3 -31.04 [-48.43,-13.29] logloss -74.36 [-114.41,-31.83]
+  leave-one-day-out fitted a (intercept False) a -0.56..0.11: Brier gain vs mean p *1e3 +3.79 [-9.04,+14.83]
+  leave-one-day-out fitted a (intercept True) a -0.58..0.07: Brier gain vs mean p *1e3 +0.98 [-10.49,+14.45]
+
+== D redundancy (v3)
+impact_sum spearman
+                           O5   O55   S55   F51
+ep_opus5_impact_sum     1.00  0.82  0.76  0.83
+ep_opus55_impact_sum    0.82  1.00  0.86  0.88
+ep_sonnet55_impact_sum  0.76  0.86  1.00  0.80
+ep_fable51_impact_sum   0.83  0.88  0.80  1.00
+p_up spearman
+                     O5   O55   S55   F51
+ep_opus5_p_up     1.00  0.83  0.77  0.86
+ep_opus55_p_up    0.83  1.00  0.88  0.90
+ep_sonnet55_p_up  0.77  0.88  1.00  0.83
+ep_fable51_p_up   0.86  0.90  0.83  1.00
+error corr p-y (dominated by the outcome): [0.996 0.995 0.997 0.999 0.998 0.997]
+corr of being right/wrong on direction
+           opus5  opus55  sonnet55  fable51
+opus5      1.00    0.68      0.58     0.70
+opus55     0.68    1.00      0.70     0.77
+sonnet55   0.58    0.70      1.00     0.65
+fable51    0.70    0.77      0.65     1.00
+mean corr pct 0.822 effective independent judges 1.15
+first component share 0.87
+all four same sign 0.67 of names; hit then 0.536
+v3b overlap n 92 days 9 | within-stage across-model corr EP 0.88 v3b 0.86 | same model across stages [0.51 0.65 0.58 0.58] | different model across stages 0.57 | panel mean across 0.64
+   EP 4      rho +0.087 [-0.07  0.25] top20 -1.49 n 19
+   v3b 4     rho -0.015 [-0.14  0.16] top20 +1.24 n 19
+   EP O5     rho +0.153 [-0.08  0.3 ] top20 +2.03 n 21
+   v3b O5    rho +0.016 [-0.13  0.15] top20 -4.43 n 19
+   8 judges  rho +0.059 [-0.06  0.19] top20 -0.54 n 19
+   O5 x2     rho +0.048 [-0.05  0.17] top20 +0.67 n 19
+unique information: regress moves/expected (day-demeaned) on 4 z-scored pct
+   O5 0.251 [-0.04  0.58]
+   O55 -0.082 [-0.54  0.3 ]
+   S55 -0.105 [-0.41  0.26]
+   F51 0.021 [-0.32  0.48]
+
+== E disagreement
+v3 sd pct effect on side return/expected per sd, given |score|: 0.101 [-0.167  0.315] | rho with |move|/expected 0.02 [-0.08  0.13]
+v3 sd p_up effect on side return/expected per sd, given |score|: 0.176 [0.044 0.333] | rho with |move|/expected 0.016 [-0.12  0.15]
+   v3 band 50-80: low sd +0.06 (56) high sd +2.17 (55)
+   v3 band 80-101: low sd +4.68 (29) high sd +2.59 (29)
+   v3 judges on the side 2: n 34 hit 62% mean +1.63
+   v3 judges on the side 3: n 83 hit 49% mean +0.03
+   v3 judges on the side 4: n 252 hit 54% mean +0.95
+v2 sd pct effect on side return/expected per sd, given |score|: 0.025 [-0.194  0.163] | rho with |move|/expected -0.132 [-0.3   0.15]
+v2 sd p_up effect on side return/expected per sd, given |score|: 0.009 [-0.214  0.209] | rho with |move|/expected -0.135 [-0.27  0.08]
+   v2 band 50-80: low sd +0.03 (30) high sd +0.15 (30)
+   v2 band 80-101: low sd +1.58 (20) high sd -2.97 (19)
+   v2 judges on the side 2: n 15 hit 20% mean -4.97
+   v2 judges on the side 3: n 30 hit 60% mean -0.22
+   v2 judges on the side 4: n 139 hit 47% mean -0.38
+
+== F drift
+O5 week: median |impact|, share own pct>=80, share long, mean p_up
+   42:0.55/12%/50%/50.2 43:0.90/17%/55%/50.3 44:0.92/27%/52%/50.4 45:1.68/33%/44%/49.1 46:1.40/19%/44%/48.4 47:1.20/13%/43%/48.7 48:1.20/11%/42%/49.0 49:1.62/40%/30%/46.9
+O55 week: median |impact|, share own pct>=80, share long, mean p_up
+   42:0.26/12%/56%/51.4 43:0.60/23%/55%/51.1 44:0.90/35%/56%/50.8 45:0.96/29%/49%/50.3 46:0.70/13%/46%/49.4 47:0.91/16%/49%/49.1 48:0.78/20%/60%/50.3 49:1.24/30%/30%/46.2
+S55 week: median |impact|, share own pct>=80, share long, mean p_up
+   42:0.35/16%/50%/50.3 43:0.50/20%/59%/51.1 44:0.70/27%/53%/51.1 45:0.90/33%/52%/50.6 46:0.60/15%/47%/49.3 47:0.84/17%/49%/49.5 48:0.56/11%/47%/49.1 49:1.25/40%/30%/47.3
+F51 week: median |impact|, share own pct>=80, share long, mean p_up
+   42:0.58/12%/53%/50.1 43:0.80/22%/58%/50.5 44:0.96/29%/53%/50.8 45:1.36/29%/42%/49.4 46:1.00/19%/47%/48.6 47:1.11/20%/41%/48.5 48:1.10/18%/47%/48.7 49:1.52/30%/40%/46.1
+up share by week {np.uint32(42): 0.59, np.uint32(43): 0.44, np.uint32(44): 0.56, np.uint32(45): 0.49, np.uint32(46): 0.47, np.uint32(47): 0.48, np.uint32(48): 0.4, np.uint32(49): 0.4} n {np.uint32(42): 32, np.uint32(43): 99, np.uint32(44): 95, np.uint32(45): 98, np.uint32(46): 99, np.uint32(47): 82, np.uint32(48): 45, np.uint32(49): 10}
+  daily rho vs time O5 SignificanceResult(statistic=np.float64(0.4006674082313682), pvalue=np.float64(0.028224742512310233)) 30 days
+  daily rho vs time O55 SignificanceResult(statistic=np.float64(0.18264738598442715), pvalue=np.float64(0.3340184714730011)) 30 days
+  daily rho vs time S55 SignificanceResult(statistic=np.float64(0.2738598442714127), pvalue=np.float64(0.1430792040956494)) 30 days
+  daily rho vs time F51 SignificanceResult(statistic=np.float64(0.22803114571746386), pvalue=np.float64(0.2255303033226444)) 30 days
+  daily rho vs time O5+O55+S55+F51 SignificanceResult(statistic=np.float64(0.28720800889877635), pvalue=np.float64(0.12383155684423584)) 30 days

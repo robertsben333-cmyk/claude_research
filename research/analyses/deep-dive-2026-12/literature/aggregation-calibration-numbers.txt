@@ -1,0 +1,90 @@
+names 374 days 23
+
+1. DEPENDENCE
+pct_signed mean pairwise r 0.822 equivalent independent n 1.15
+p_up logit mean pairwise r 0.845 equivalent independent n 1.13
+error (p_up-outcome) mean r 0.997 (mostly the shared outcome, not evidence of shared mistakes)
+all four same side 0.674 n 252
+single-judge hit [0.545 0.545 0.537 0.516] all four wrong 0.31 if independent 0.046
+
+2. AGGREGATORS (within-day rho to mv_strategy; top 20% by |score|, matched count)
+mean pct (live)                    rho +0.119 [0.02 0.22] d-vs-live [0. 0.] | top75: mean +2.51 [-0.6   5.78] med +3.46 drop3 +3.64 hit 0.56 days 20
+median = 50% trimmed (4 judges)    rho +0.099 [0.   0.21] d-vs-live [-0.04 -0.  ] | top75: mean +2.59 [-1.17  6.24] med +3.46 drop3 +3.73 hit 0.57 days 21
+mean log-odds p_up                 rho +0.106 [0.02 0.2 ] d-vs-live [-0.05  0.02] | top75: mean +3.73 [0.9  6.15] med +2.73 drop3 +3.50 hit 0.61 days 21
+unanimous min |pct|                rho +0.101 [0.01 0.19] d-vs-live [-0.05  0.01] | top75: mean +4.58 [1.91 7.7 ] med +3.84 drop3 +3.36 hit 0.61 days 19
+single opus5                       rho +0.122 [0.01 0.24] d-vs-live [-0.05  0.06] | top75: mean +6.23 [3.31 9.14] med +5.06 drop3 +5.00 hit 0.69 days 17
+single opus55                      rho +0.107 [0.01 0.22] d-vs-live [-0.06  0.04] | top75: mean +3.99 [0.14 7.73] med +4.11 drop3 +3.93 hit 0.57 days 20
+single sonnet55                    rho +0.078 [-0.02  0.19] d-vs-live [-0.11  0.04] | top75: mean +1.75 [-1.81  5.37] med +3.32 drop3 +2.62 hit 0.56 days 20
+single fable51                     rho +0.071 [-0.03  0.16] d-vs-live [-0.08 -0.01] | top75: mean +2.99 [-0.52  6.33] med +3.81 drop3 +4.14 hit 0.60 days 22
+
+3. RECALIBRATION / EXTREMISING  p = 1/(1+exp(-a*mean logodds)); Brier vs 0.25; stock-up
+best a on dev 0.65 on nov 1.05 all 0.85
+best a, day bootstrap 95% [0.1     1.72625]
+a=0.000 Brier dev 0.2500 nov 0.2500 all 0.2500 all minus coin +0.0000 [0. 0.]
+a=1.000 Brier dev 0.2489 nov 0.2454 all 0.2474 all minus coin -0.0026 [-0.0086  0.0032]
+a=1.485 Brier dev 0.2507 nov 0.2462 all 0.2488 all minus coin -0.0012 [-0.0107  0.0076]
+a=1.732 Brier dev 0.2521 nov 0.2473 all 0.2501 all minus coin +0.0001 [-0.0097  0.0094]
+a=0.650 Brier dev 0.2485 nov 0.2460 all 0.2475 all minus coin -0.0025 [-0.0063  0.0015]
+
+4. ABSTENTION: signed return of live panel by |panel_pct| kept share
+keep 10% n 37 days 16 mean +4.80 [ 0.6  10.11] median +6.74 hit 0.595 [0.42 0.82]
+keep 20% n 75 days 20 mean +2.51 [-0.49  5.71] median +3.46 hit 0.560 [0.45 0.67]
+keep 30% n 112 days 21 mean +3.37 [0.76 5.88] median +3.63 hit 0.589 [0.5  0.68]
+keep 50% n 187 days 22 mean +1.70 [-0.04  3.32] median +1.63 hit 0.556 [0.49 0.62]
+keep 100% n 374 days 23 mean +0.81 [-0.25  1.89] median +0.75 hit 0.535 [0.49 0.58]
+slope: points of signed return per 10 points of panel_pct 0.462 [-0.    0.94]
+
+5. DISAGREEMENT at fixed |panel_pct|: OLS signed return on |pct| and sd of judges
+points per +10 sd 0.29 [-0.95  1.28]
+
+6. DIVERSITY: correlation with the live panel mean
+v3b_pct_signed n 92 days 9 r 0.64
+h_evolving_p_up n 156 days 15 r 0.61
+h_control_p_up n 117 days 15 r 0.6
+searcher_sum n 374 days 23 r 0.77
+priced_lean n 367 days 23 r 0.08
+neg_runup n 367 days 23 r 0.06
+
+7. POWER AND COST
+ICC within day hit -0.015
+ICC within day signed ret -0.02
+ICC within day raw mv 0.006
+hit 0.55: one-sided 5%, 80% power: independent events n = 616
+hit 0.55: t>3 hurdle, 80% power: independent events n = 1473
+hit 0.575: one-sided 5%, 80% power: independent events n = 273
+hit 0.575: t>3 hurdle, 80% power: independent events n = 653
+hit 0.6: one-sided 5%, 80% power: independent events n = 152
+hit 0.6: t>3 hurdle, 80% power: independent events n = 366
+hit 0.65: one-sided 5%, 80% power: independent events n = 67
+hit 0.65: t>3 hurdle, 80% power: independent events n = 161
+mean |mv_strategy| all 8.77 median 5.98 top20 12.53 sd signed top20 17.03 all 12.47
+round-trip cost 0.25: break-even hit 0.514 (if wins and losses are equally large)
+round-trip cost 0.5: break-even hit 0.528 (if wins and losses are equally large)
+round-trip cost 1.0: break-even hit 0.557 (if wins and losses are equally large)
+round-trip cost 1.5: break-even hit 0.585 (if wins and losses are equally large)
+true mean net 1% per name: n for 80% power one-sided 5% at top20 sd = 1794
+true mean net 2% per name: n for 80% power one-sided 5% at top20 sd = 449
+true mean net 3% per name: n for 80% power one-sided 5% at top20 sd = 199
+true mean net 4% per name: n for 80% power one-sided 5% at top20 sd = 112
+names per run day in top20 3.26
+
+8. IS THE BEST SINGLE JUDGE REAL? (chosen after seeing section 2; best of 8 scores)
+mean pct (live)                    z +1.36 single p 0.088 family-wise p 0.274
+median = 50% trimmed (4 judges)    z +1.35 single p 0.093 family-wise p 0.275
+mean log-odds p_up                 z +2.18 single p 0.018 family-wise p 0.071
+unanimous min |pct|                z +2.63 single p 0.006 family-wise p 0.029
+single opus5                       z +3.45 single p 0.000 family-wise p 0.003
+single opus55                      z +2.29 single p 0.013 family-wise p 0.057
+single sonnet55                    z +0.88 single p 0.186 family-wise p 0.478
+single fable51                     z +1.73 single p 0.042 family-wise p 0.152
+opus5 top75 minus live top75 3.71 [1.23 6.87] overlap 50
+v2 n 186 days 11 top 37 {'opus5': np.float64(-0.99), 'opus55': np.float64(-0.1), 'sonnet55': np.float64(0.34), 'fable51': np.float64(0.47), 'panel mean': np.float64(-0.77), 'always short': np.float64(-0.35)}
+v3_dev n 217 days 11 top 43 {'opus5': np.float64(5.2), 'opus55': np.float64(4.83), 'sonnet55': np.float64(3.4), 'fable51': np.float64(2.92), 'panel mean': np.float64(1.58), 'always short': np.float64(-0.32)}
+v3_nov n 157 days 12 top 31 {'opus5': np.float64(7.24), 'opus55': np.float64(3.75), 'sonnet55': np.float64(1.32), 'fable51': np.float64(4.21), 'panel mean': np.float64(3.6), 'always short': np.float64(1.53)}
+
+9. CHECKS ON SECTION 8
+99.3% interval (7 alternatives to the live mean, Bonferroni) [0.58 8.25]
+short share: opus5 top75 0.67 live top75 0.6
+only opus5 picks 25 mean 7.58 | only live picks 25 mean -3.56
+opus5 real-time rule |pct|>=80: n 76 days 17 mean 6.35 median 5.69 drop3 5.15 [3.62 9.14]
+live mean real-time rule |pct|>=80: n 58 days 19 mean 3.64 median 6.49 drop3 5.18 [-0.77  7.89]
