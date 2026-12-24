@@ -1,0 +1,14 @@
+560 names 34 days 2026-10-14 2026-11-30
+M1 implied too high: sum|mv_close|/sum event_implied (pass: upper bound < 1) 347 0.82 [0.74, 0.92]
+M2a history fallback too low: same ratio on hist_median_abs, no usable implied (pass: lower bound > 1) 157 1.47 [1.26, 1.71] ; scale gap fallback/implied 1.79
+M2b judges beat history there: gamma deviance(1.09 x judge) - deviance(1.47 x hist) (pass: upper bound < 0) -0.39 [-0.70, -0.15] ; same with absolute error -0.48 [-1.07, 0.08]
+M3 judges do NOT beat implied where it exists: deviance(.81 x judge) - deviance(.82 x implied) (null holds if the interval contains 0 or is above it) -0.06 [-0.14, 0.00]
+M4 LONG straddle net of spread, every name, share of premium (rule-out holds: upper bound < 0) 354 -0.36 [-0.42, -0.30]
+M5 SHORT straddle net, atm_spread<=.10, residual vol k=1.0 (pass only if lower bound > 0 at BOTH k) 51 22 d 0.09 [0.01, 0.18] per-name sd 0.40 worst -1.06
+M5 SHORT straddle net, atm_spread<=.10, residual vol k=1.3 (pass only if lower bound > 0 at BOTH k) 51 22 d -0.01 [-0.10, 0.08] per-name sd 0.39 worst -1.06
+M5x expiry on the reaction day, payoff exact (pass: net lower bound > 0 AND >=3 run days): short gross 25 6 d 0.39 [0.29, 0.49] net 0.23 [0.14, 0.36]
+M6 pct>=60, 1/judge weights vs equal: day mean +2.10 vs +2.21, sd 5.6 vs 6.0, worst -11.9 vs -11.3, mean/sd diff +0.01 [-0.10, +0.13] (32 days; null holds if it contains 0)
+M6 pct>=60, gross scaled to 5% predicted day risk vs equal: day mean +1.89 vs +2.21, sd 4.5 vs 6.0, worst -7.4 vs -11.3, mean/sd diff +0.05 [-0.05, +0.14] (32 days; null holds if it contains 0)
+M6 pct>=80, 1/judge weights vs equal: day mean +3.06 vs +2.49, sd 9.5 vs 10.9, worst -18.9 vs -32.8, mean/sd diff +0.09 [-0.04, +0.18] (30 days; null holds if it contains 0)
+M6 pct>=80, gross scaled to 5% predicted day risk vs equal: day mean +1.41 vs +2.49, sd 6.1 vs 10.9, worst -15.4 vs -32.8, mean/sd diff +0.01 [-0.14, +0.12] (30 days; null holds if it contains 0)
+M7 panel_pct carries move size: within-day rho(panel_pct, judge size) (pass: lower bound > .2) +0.39 [+0.32, +0.46]

@@ -1,0 +1,46 @@
+== 1. What the v3b searchers found with free tools, by market cap (all v3b hunts, coverage only)
+284 hunts 24 days; whisper counts: hand-read to 11-30, text match after. On the hand-read days the match agrees on 116 of 118 (false hits 2 misses 0 )
+<0.3bn       n= 59 whisper number 14%  street next quarter 39%  street full year 66%  short interest 98%
+0.3-2bn      n= 73 whisper number 19%  street next quarter 47%  street full year 77%  short interest 99%
+2-10bn       n= 60 whisper number 58%  street next quarter 53%  street full year 80%  short interest 98%
+>10bn        n= 53 whisper number 64%  street next quarter 51%  street full year 85%  short interest 100%
+cap unknown  n= 39 whisper number 38%  street next quarter 38%  street full year 72%  short interest 100%
+ALL          n=284 whisper number 37%  street next quarter 46%  street full year 76%  short interest 99%
+
+== 2. Usable event-implied move in the sealed baseline (panel_all, coverage only)
+<0.3bn       19/119 = 16%
+0.3-2bn      107/206 = 52%
+2-10bn       166/211 = 79%
+>10bn        165/184 = 90%
+cap unknown  1/4 = 25%
+ALL          458/724 = 63%
+
+== 3. Searcher says free consensus numbers conflict (E-P v3 hunts, text match in "bar")
+<0.3bn       33/98 = 34%
+0.3-2bn      68/165 = 41%
+2-10bn       57/157 = 36%
+>10bn        43/114 = 38%
+cap unknown  2/4 = 50%
+ALL          203/538 = 38%
+
+== 4. Whisper gap, discovery days only
+pairs 31 days 6 above 27 equal 2 below 2 median gap % of consensus 4.9
+mv_strategy n 21 days 6 within-day rho gap vs raw move -0.098 95% [-0.67, 0.5]
+mv_close n 21 days 6 within-day rho gap vs raw move -0.146 95% [-0.8, 0.49]
+
+== 5. Searcher view "real bar above/below consensus", discovery days only, raw move
+mv_strategy n 84 days 8 rho 0.118 95% [-0.08, 0.37] {'above': (46, 0.21, -1.9), 'at': (16, 0.82, 0.18), 'below': (22, -6.68, -4.66)}
+mv_close n 84 days 8 rho 0.135 95% [-0.06, 0.34] {'above': (46, 0.82, -1.79), 'at': (16, 0.08, 0.79), 'below': (22, -8.15, -4.82)}
+-- below consensus against the rest
+mv_strategy diff -7.05 95% [-12.88, -2.77] | without the 3 largest moves -4.95 [-10.18, -0.45]
+mv_close diff -8.78 95% [-14.39, -4.33] | without the 3 largest moves -3.39 [-8.87, -0.24]
+-- is it already in the panel? traded window, raw move, by E-P side (descriptive)
+below n 22 mean signed panel pct E-P -29.3 v3b -3.1 {1: (5, 0.77, 5.69), -1: (17, -8.88, -4.68)}
+rest n 62 mean signed panel pct E-P -0.9 v3b -4.9 {1: (35, -2.16, -1.72), -1: (27, 3.64, -0.17)}
+below, per day: [('2026-11-16', 1, -28.2), ('2026-11-17', 4, -12.8), ('2026-11-18', 1, -4.7), ('2026-11-19', 6, -5.3), ('2026-11-24', 7, -5.7), ('2026-11-25', 1, 4.6), ('2026-11-30', 2, 2.2)]
+
+== 6. Panel return (mv signed by side, traded window) when free consensus conflicts, v3 discovery, panel_pct>=60
+panel_pct >= 0 conflict n 144 mean 1.44 median 0.7 | clean n 230 mean 0.42 median 0.76 | days 23 diff 1.02 95% [-1.74, 3.65]
+panel_pct >= 60 conflict n 53 mean 4.87 median 2.25 | clean n 80 mean 1.99 median 3.41 | days 21 diff 2.88 95% [-2.23, 8.2]
+
+Outcome comparisons tried in total: 8 (gap x2 exits, bar rank x2 exits, bar below against rest x2 exits, conflict x2 cuts)

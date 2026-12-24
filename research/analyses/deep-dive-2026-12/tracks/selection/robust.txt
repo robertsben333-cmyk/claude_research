@@ -1,0 +1,62 @@
+A. Against the live rule, paired day bootstrap, borrowable, gross. Ratio = mean/sd per day
+  v2 70+ equal cap 50           mean diff -0.00 [-1.40,+1.48] | per dollar traded +0.00 [-1.56,+1.64] | sd ratio 0.89 [+0.63,+1.20] | ratio -0.03 -> -0.04 [-0.24,+0.32]
+  v2 70+ equal cap 25           mean diff +0.06 [-1.38,+1.56] | per dollar traded +0.04 [-1.32,+1.39] | sd ratio 0.64 [+0.55,+0.74] | ratio -0.03 -> -0.04 [-0.18,+0.22]
+  v2 70+ equal cap 20           mean diff +0.09 [-1.49,+1.68] | per dollar traded +0.08 [-1.35,+1.36] | sd ratio 0.59 [+0.50,+0.67] | ratio -0.03 -> -0.03 [-0.18,+0.21]
+  v2 70+ equal cap 10           mean diff +0.17 [-1.90,+2.17] | per dollar traded +0.17 [-1.56,+1.59] | sd ratio 0.48 [+0.28,+0.59] | ratio -0.03 -> -0.01 [-0.25,+0.29]
+  v2 live rule, cap 25          mean diff -0.16 [-1.12,+0.69] | per dollar traded -0.30 [-1.58,+0.81] | sd ratio 0.88 [+0.69,+0.99] | ratio -0.03 -> -0.07 [-0.21,+0.13]
+  v2 live rule without top-up   mean diff +0.35 [+0.00,+1.06] | per dollar traded +0.40 [+0.00,+1.36] | sd ratio 0.96 [+0.82,+1.00] | ratio -0.03 -> 0.03 [+0.00,+0.24]
+  v3 70+ equal cap 50           mean diff -0.86 [-2.07,+0.29] | per dollar traded -1.25 [-2.69,+0.18] | sd ratio 0.85 [+0.70,+1.00] | ratio 0.63 -> 0.61 [-0.23,+0.17]
+  v3 70+ equal cap 25           mean diff -1.11 [-2.41,+0.11] | per dollar traded -0.91 [-2.34,+0.47] | sd ratio 0.73 [+0.60,+0.86] | ratio 0.63 -> 0.65 [-0.14,+0.16]
+  v3 70+ equal cap 20           mean diff -1.55 [-3.06,-0.13] | per dollar traded -0.89 [-2.45,+0.61] | sd ratio 0.64 [+0.50,+0.79] | ratio 0.63 -> 0.65 [-0.16,+0.15]
+  v3 70+ equal cap 10           mean diff -3.02 [-5.13,-0.97] | per dollar traded -1.18 [-2.86,+0.53] | sd ratio 0.35 [+0.26,+0.45] | ratio 0.63 -> 0.61 [-0.23,+0.14]
+  v3 live rule, cap 25          mean diff -1.41 [-2.84,-0.10] | per dollar traded -0.62 [-1.67,+0.48] | sd ratio 0.65 [+0.53,+0.80] | ratio 0.63 -> 0.67 [-0.11,+0.19]
+  v3 live rule without top-up   mean diff -0.55 [-1.40,+0.32] | per dollar traded +0.44 [-0.56,+1.71] | sd ratio 0.96 [+0.83,+1.05] | ratio 0.63 -> 0.58 [-0.20,+0.12]
+
+B. Adverse moves: names with signed return below -30%: 6 of 560 ; at >=70 and borrowable in v3: 0 of 81 ; |move| > 30% in all names 13
+
+C. Fat-tailed simulation: weights of a random v3 day, each name drawn from the centred signed returns of ALL 560 names (AMBR included). 250 days: median multiple / lose half
+pool all 560: n 560, sd 11.2%, min -75%        -0.5%        +0.0%        +0.5%        +1.0%        +1.5%        +2.0%
+  live rule, 100%      exposure 83%             x0.22/89%    x0.63/62%    x1.77/28%     x4.98/9%    x14.02/3%    x38.85/1%
+  live rule, 50%       exposure 41%             x0.53/57%    x0.88/20%     x1.48/4%     x2.48/0%     x4.16/0%     x6.95/0%
+  live rule, 25%       exposure 21%              x0.75/7%     x0.97/1%     x1.26/0%     x1.63/0%     x2.11/0%     x2.73/0%
+  70+ equal, cap 25    exposure 75%             x0.30/85%    x0.78/44%    x2.00/10%     x5.06/1%    x12.79/0%    x32.21/0%
+  70+ equal, cap 20    exposure 65%             x0.37/79%    x0.83/34%     x1.88/6%     x4.22/1%     x9.48/0%    x21.19/0%
+  70+ equal, cap 15    exposure 51%             x0.47/66%    x0.90/19%     x1.72/2%     x3.24/0%     x6.13/0%    x11.55/0%
+  70+ equal, cap 10    exposure 35%             x0.61/34%     x0.95/5%     x1.47/0%     x2.28/0%     x3.54/0%     x5.48/0%
+  70+ equal, cap 5     exposure 18%              x0.79/0%     x0.99/0%     x1.23/0%     x1.53/0%     x1.91/0%     x2.37/0%
+pool >=60, 185-208 names: n 208, sd 13.4%, min -77%        -0.5%        +0.0%        +0.5%        +1.0%        +1.5%        +2.0%
+  live rule, 100%      exposure 83%             x0.17/91%    x0.49/73%    x1.39/44%    x3.91/20%    x11.01/9%    x30.57/4%
+  live rule, 50%       exposure 41%             x0.50/63%    x0.83/31%    x1.40/11%     x2.34/3%     x3.93/0%     x6.56/0%
+  live rule, 25%       exposure 21%             x0.74/13%     x0.96/3%     x1.24/0%     x1.61/0%     x2.09/0%     x2.70/0%
+  70+ equal, cap 25    exposure 75%             x0.26/86%    x0.68/56%    x1.73/22%     x4.43/6%    x11.19/1%    x28.38/0%
+  70+ equal, cap 20    exposure 65%             x0.34/81%    x0.76/46%    x1.73/16%     x3.89/3%     x8.72/1%    x19.42/0%
+  70+ equal, cap 15    exposure 51%             x0.44/69%    x0.84/30%     x1.60/7%     x3.02/1%     x5.70/0%    x10.76/0%
+  70+ equal, cap 10    exposure 35%             x0.59/42%    x0.92/11%     x1.43/1%     x2.22/0%     x3.45/0%     x5.34/0%
+  70+ equal, cap 5     exposure 18%              x0.79/2%     x0.98/0%     x1.22/0%     x1.52/0%     x1.89/0%     x2.36/0%
+
+D. Run days needed for t = 2 if the net edge per dollar traded is 0.5 / 1 / 2 / 3%
+  live rule, 100%      [1248, 312, 78, 35]
+  70+ equal, cap 25    [812, 203, 51, 23]
+  70+ equal, cap 20    [833, 209, 53, 24]
+  70+ equal, cap 15    [857, 215, 54, 24]
+  70+ equal, cap 10    [829, 208, 52, 24]
+  70+ equal, cap 5     [829, 208, 52, 24]
+
+E. Refused shorts at >=80 in v3: {'sum': 13, 'size': 37}
+  run_date ticker  panel_pct     ret
+2026-11-02   CHGG       92.1   6.741
+2026-11-04   BYND       81.6   9.189
+2026-11-06   HAIN       99.4  -6.197
+2026-11-13   LNZA       84.6  31.745
+2026-11-16   RCAT       82.0  28.171
+2026-11-16    NXB       85.4  -2.941
+2026-11-16    TMS       82.5   6.580
+2026-11-16   IMDX       89.2  16.000
+2026-11-17   ICCM       83.5 -36.250
+2026-11-17   ENRD       74.2   6.557
+2026-11-18   ARBE       85.1  10.051
+2026-11-19   GRSD       81.1  25.214
+2026-11-24   NNOX       98.8   7.350
+2026-11-30   CANG       74.2  -2.797
+2026-11-30   AMBR       81.2 -75.110
+without AMBR mean 7.1

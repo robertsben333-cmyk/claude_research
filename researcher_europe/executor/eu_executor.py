@@ -28,6 +28,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -43,6 +44,16 @@ OPEN_GIVE_UP_LOCAL = "17:30"
 POLL_SECONDS = 120
 
 
+def scrub(text):
+    """No IBKR account number leaves this server: the log branch is in a public
+    repository. Catches the configured account and anything shaped like one, because
+    the broker library prints whole order objects."""
+    acct = os.environ.get("IBKR_ACCOUNT_ID") or ""
+    if acct:
+        text = text.replace(acct, re.sub(r"\d+", "***", acct))
+    return re.sub(r"\b(D?[UF])\d{6,9}\b", r"\1***", text)
+
+
 def now_ams():
     return datetime.now(timezone.utc).astimezone(AMS)
 
@@ -53,7 +64,7 @@ class Log:
         self.path = HOME / "logs" / f"{now_ams().date().isoformat()}.log"
 
     def __call__(self, msg):
-        line = f"{datetime.now(timezone.utc).isoformat(timespec='seconds')} {msg}"
+        line = f"{datetime.now(timezone.utc).isoformat(timespec='seconds')} {scrub(str(msg))}"
         print(line, flush=True)
         with self.path.open("a", encoding="utf-8") as f:
             f.write(line + "\n")
@@ -144,12 +155,13 @@ def push_log(repo, log, runs):
             git(work, "pull", "-q", "--ff-only", "origin", LOG_BRANCH, check=False)
         day = now_ams().date().isoformat()
         (work / "logs").mkdir(exist_ok=True)
-        shutil.copy(log.path, work / "logs" / f"{day}.log")
+        (work / "logs" / f"{day}.log").write_text(
+            scrub(log.path.read_text(encoding="utf-8")), encoding="utf-8")
         for r in runs:
             if r and (r / "ibkr-orders.json").exists():
                 dest = work / "orders" / f"{r.parent.name}-ibkr-orders.json"
                 dest.parent.mkdir(exist_ok=True)
-                shutil.copy(r / "ibkr-orders.json", dest)
+                dest.write_text(scrub((r / "ibkr-orders.json").read_text(encoding="utf-8")), encoding="utf-8")
         git(work, "add", "-A")
         if git(work, "diff", "--cached", "--quiet", check=False).returncode != 0:
             git(work, "-c", "user.name=eu-executor", "-c", "user.email=eu-executor@localhost",

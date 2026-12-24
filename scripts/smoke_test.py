@@ -925,6 +925,98 @@ def main():
               "left alone" in (_ex.get("HSAI", {}).get("reason") or ""),
               str(_ex.get("HSAI")))
 
+    # FAILED READS AND REUSED TICKERS (2026-12-24). An unreadable account used to size a
+    # live book on the $100,000 dry-run equity, and `verify --fix` re-sent an old leg's
+    # exit against whatever the account held under that ticker by then.
+    class _Unreadable:
+        usable, which, base, is_paper = True, "live", at.LIVE, False
+        def account(self):
+            return None, "TimeoutError: timed out"
+    _rs, at.READ_RETRY_SECONDS = at.READ_RETRY_SECONDS, 0
+    _lr, at.load_run = at.load_run, lambda run: ({"ranking": []}, {})
+    try:
+        at.build_plan("x/edge", _Unreadable(), ex, book="edge")
+        check("an unreadable account refuses the book, never $100,000", False, "sized")
+    except SystemExit as e:
+        check("an unreadable account refuses the book, never $100,000",
+              "could not be read" in str(e), str(e)[:80])
+    finally:
+        at.load_run = _lr
+    _tries = []
+    check("a read that fails once is retried",
+          at.read_or_refuse(lambda: (_tries.append(1), (([] if len(_tries) > 1 else None),
+                                                        "HTTP 500"))[1],
+                            "x", lambda v: isinstance(v, list)) == []
+          and len(_tries) == 2)
+    at.READ_RETRY_SECONDS = _rs
+
+    def _verify(held, exit_filled, newer=None, side="buy", pos_err="HTTP 404: none"):
+        """One old leg of 10 shares whose exit is dead, one account state."""
+        with tempfile.TemporaryDirectory() as tmp:
+            repo, at_repo = Path(tmp), at.REPO
+            def put(day, entry, exits):
+                d = repo / "research" / day[:4] / day[5:7] / day / "edge-panel"
+                d.mkdir(parents=True)
+                (d / "alpaca-orders.json").write_text(json.dumps(
+                    {"entries": [entry], "exits": exits, "log": []}))
+                return str(d)
+            leg = {"symbol": "FCEL", "session": "amc", "submitted": True, "qty": 10}
+            old = put("2026-10-20", {**leg, "side": side, "client_order_id": "old",
+                                     "entry_date": "2026-10-20", "exit_date": "2026-10-21"},
+                      [{"closes": "old", "submitted": True, "client_order_id": "old-x",
+                        "symbol": "FCEL", "time_in_force": "day"}])
+            if newer:
+                put("2027-01-20", {**leg, "side": newer, "client_order_id": "new",
+                                   "entry_date": "2027-01-20", "exit_date": "2027-01-21"}, [])
+
+            class _Api:
+                usable, sent = True, []
+                def clock(self):
+                    return {"timestamp": "2027-01-21T10:00:00-05:00", "is_open": True}, None
+                def position(self, sym):
+                    return ({"symbol": sym, "qty": str(held)}, None) if held else (None, pos_err)
+                def call(self, method, path, body=None):
+                    x = path.endswith("old-x")
+                    return {"status": "expired" if x else "filled", "qty": "10",
+                            "filled_qty": str(exit_filled if x else 10)}, None
+                def submit(self, body):
+                    self.sent.append((body["side"], int(body["qty"])))
+                    return {"id": "o", "status": "accepted"}, None
+            api = _Api()
+            api.sent = []
+            at.REPO = repo
+            try:
+                rows = at.verify_exits(api, [old], ex, True, None, quiet=True)
+            finally:
+                at.REPO = at_repo
+            return rows[0]["verdict"], api.sent
+
+    check("verify --fix still rescues a leg's own unsold shares",
+          _verify(7, 3) == ("unfilled", [("sell", 7)]), str(_verify(7, 3)))
+    check("verify --fix sends no more than this leg has left",
+          _verify(50, 3) == ("unfilled", [("sell", 7)]), str(_verify(50, 3)))
+    check("verify --fix never adds to a position on the other side",
+          _verify(-10, 0) == ("other", []), str(_verify(-10, 0)))
+    check("verify --fix never sells a newer long of a ticker that came back",
+          _verify(10, 0, newer="buy") == ("other", []), str(_verify(10, 0, newer="buy")))
+    check("verify --fix leaves a position alone once the leg's exits filled it",
+          _verify(10, 10) == ("other", []), str(_verify(10, 10)))
+    check("verify calls an unreadable position unknown, not closed",
+          _verify(0, 0, pos_err="HTTP 500: x") == ("unknown", [])
+          and _verify(0, 10) == ("closed", []))
+
+    # The New York clock, winter and summer: 09:30 is 14:30 UTC in December.
+    import edge_exit as _ee                                       # noqa: E402
+    from datetime import datetime as _dt, timezone as _tz
+    check("the exit grid reads New York time in winter and in summer",
+          [_dt(2026, m, 9, h, 30, tzinfo=_tz.utc).astimezone(_ee.ET).strftime("%H:%M")
+           for m, h in ((9, 13), (12, 14))] == ["09:30", "09:30"])
+    check("no US price script carries a fixed UTC offset for New York",
+          not any("timedelta(hours=-4)" in open(os.path.join(REPO, *f), encoding="utf-8").read()
+                  for f in (("researcher_us", "scripts", "edge_exit.py"),
+                            ("researcher_us", "scripts", "alpaca_trade.py"),
+                            ("dashboard", "scripts", "build_ledger.py"))))
+
     check("both opening modes are reachable by the opg guard, auction orders or not",
           all(at.exit_placement("amc", _auc(m, on)) == "open"
               for m in ("auction_split", "amc_open") for on in (True, False)))
@@ -2496,6 +2588,15 @@ def main():
     check("config and IBKR_ENVIRONMENT must agree", "must say the same" in it.guard(dict(ex, enabled=True), True))
     os.environ["IBKR_ENVIRONMENT"] = "paper"
     check("no account id refuses", "IBKR_ACCOUNT_ID" in it.guard(dict(ex, enabled=True), True))
+    # The log branch of this public repository carried the live account number until
+    # 2026-12-24.
+    check("an account number is masked in records and prints",
+          it.masked("U1234567") == "U***" and it.masked("DU1234567") == "DU***")
+    sys.path.insert(0, os.path.join(REPO, "researcher_europe", "executor"))
+    import eu_executor as _exe                                    # noqa: E402
+    check("the server log scrubs an account number and keeps contract ids",
+          _exe.scrub("account U1234567 (live) account='DU7654321' conId=48880615")
+          == "account U*** (live) account='DU***' conId=48880615")
     for k, v in _saved.items():
         os.environ.pop(k, None)
         if v is not None:

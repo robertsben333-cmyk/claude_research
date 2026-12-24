@@ -1,0 +1,48 @@
+109 names 15 mornings; actions {'exit_open': 45, 'exit_1000': 19, 'exit_limit': 28, 'exit_close': 8, 'none': 9}
+--- review minus static, by group
+all                                                n=109 d=15 mean  -0.02 [ -0.86, +0.91] t -0.03 med  +0.00 drop3  -0.10 >0  34% sd   3.9
+amc                                                n= 64 d=12 mean  -0.70 [ -1.96, +0.41] t -1.07 med  +0.00 drop3  -0.48 >0  16% sd   4.0
+bmo                                                n= 45 d=12 mean  +0.96 [ -0.16, +2.07] t +1.56 med  +0.89 drop3  +0.30 >0  60% sd   3.6
+departs from static                                n= 67 d=14 mean  -0.03 [ -1.45, +1.46] t -0.03 med  +0.27 drop3  -0.17 >0  55% sd   5.0
+amc departs                                        n= 25 d= 9 mean  -1.79 [ -5.06, +0.97] t -1.07 med  +0.00 drop3  -1.34 >0  40% sd   6.4
+bmo departs                                        n= 42 d=11 mean  +1.02 [ -0.17, +2.27] t +1.52 med  +1.02 drop3  +0.32 >0  64% sd   3.8
+--- levels (panel side, from 13:30 entry)
+amc always exit_open                               n= 64 d=12 mean  +2.90 [ +1.08, +4.69] t +2.96 med  +3.40 drop3  +1.87 >0  64% sd  10.4
+amc always exit_1000                               n= 64 d=12 mean  +2.62 [ -0.00, +4.97] t +1.92 med  +2.30 drop3  +1.08 >0  61% sd  13.7
+amc always exit_1300                               n= 64 d=12 mean  +3.83 [ +0.44, +6.91] t +2.17 med  +1.58 drop3  +2.01 >0  56% sd  16.4
+amc always exit_close                              n= 64 d=12 mean  +4.15 [ +0.73, +7.09] t +2.39 med  +3.25 drop3  +2.23 >0  59% sd  16.3
+amc exit_open minus exit_1300                      n= 64 d=12 mean  -0.93 [ -2.60, +0.81] t -1.02 med  +0.77 drop3  +0.34 >0  58% sd   9.5
+amc exit_close minus exit_1300                     n= 64 d=12 mean  +0.32 [ -0.59, +1.16] t +0.69 med  -0.09 drop3  +0.20 >0  48% sd   3.2
+amc exit_close minus exit_open                     n= 64 d=12 mean  +1.25 [ -0.65, +3.06] t +1.25 med  -1.17 drop3  -0.05 >0  42% sd  10.1
+bmo always exit_open                               n= 45 d=12 mean  +3.40 [ -1.87, +8.23] t +1.24 med  +0.86 drop3  +0.96 >0  56% sd  12.9
+bmo always exit_1000                               n= 44 d=11 mean  +1.76 [ -3.12, +6.46] t +0.66 med  +0.24 drop3  +0.07 >0  52% sd  13.6
+bmo always exit_1300                               n= 45 d=12 mean  +1.74 [ -3.56, +5.91] t +0.69 med  +0.85 drop3  +0.62 >0  51% sd  13.4
+bmo always exit_close                              n= 45 d=12 mean  +1.31 [ -3.79, +5.32] t +0.54 med  -0.55 drop3  -0.07 >0  47% sd  14.2
+bmo exit_open minus exit_1300                      n= 45 d=12 mean  +1.66 [ -0.03, +3.20] t +1.92 med  +0.96 drop3  +0.75 >0  60% sd   6.0
+bmo exit_close minus exit_1300                     n= 45 d=12 mean  -0.44 [ -1.23, +0.38] t -0.99 med  +0.02 drop3  -0.12 >0  51% sd   3.5
+bmo exit_close minus exit_open                     n= 45 d=12 mean  -2.10 [ -3.92, -0.18] t -2.05 med  -0.41 drop3  -1.11 >0  40% sd   6.8
+--- limits: 14 unfilled of 28
+--- release_read
+all reads vs open      within-morning rho +0.44 p 0.000 n 94 mornings 12
+all reads vs close     within-morning rho +0.31 p 0.004 n 94 mornings 12
+all reads vs open->close within-morning rho -0.08 p 0.474 n 94 mornings 12
+all reads gap(read-open) vs open->close within-morning rho -0.10 p 0.386 n 94 mornings 12
+all reads: open->close on the side of (read-open)  n= 94 d=12 mean  -0.31 [ -2.52, +2.59] t -0.23 med  -0.83 drop3  -0.83 >0  43% sd   9.7
+all reads: same, |read-open| >= 5                  n= 46 d=11 mean  -0.11 [ -3.00, +4.52] t -0.06 med  -1.65 drop3  -1.34 >0  37% sd  10.6
+all reads: read supports position: position open->close n= 72 d=12 mean  -0.46 [ -3.11, +1.84] t -0.35 med  -0.76 drop3  -0.60 >0  43% sd  10.6
+all reads: read against position: position open->close n= 22 d=10 mean  -2.18 [ -4.92, +0.07] t -1.63 med  -1.40 drop3  -0.40 >0  36% sd   6.1
+blind only vs open      within-morning rho +0.38 p 0.001 n 83 mornings 12
+blind only vs close     within-morning rho +0.21 p 0.066 n 83 mornings 12
+blind only vs open->close within-morning rho -0.07 p 0.562 n 83 mornings 12
+blind only gap(read-open) vs open->close within-morning rho -0.06 p 0.634 n 83 mornings 12
+blind only: open->close on the side of (read-open) n= 83 d=12 mean  -0.18 [ -2.75, +3.17] t -0.11 med  -0.80 drop3  -0.77 >0  43% sd  10.1
+blind only: same, |read-open| >= 5                 n= 41 d=11 mean  +0.10 [ -3.12, +5.26] t +0.05 med  -1.85 drop3  -1.27 >0  37% sd  11.2
+blind only: read supports position: position open->close n= 64 d=12 mean  -0.41 [ -3.43, +2.36] t -0.27 med  -1.02 drop3  -0.57 >0  41% sd  11.0
+blind only: read against position: position open->close n= 19 d=10 mean  -3.15 [ -6.01, -0.58] t -2.16 med  -2.78 drop3  -1.23 >0  26% sd   5.8
+expected open->close vs realised within-morning rho -0.07 p 0.501 n 99 mornings 13
+expected open->10:00 vs realised within-morning rho -0.12 p 0.271 n 94 mornings 12
+--- after-open fade signed by the gap, stage M prices, |gap|>=2
+amc open->10:00                                    n= 56 d=12 mean  +1.12 [ +0.19, +2.05] t +2.23 med  +2.14 drop3  +0.84 >0  62% sd   6.8
+amc open->close                                    n= 56 d=12 mean  +2.86 [ +0.80, +5.10] t +2.50 med  +2.56 drop3  +2.56 >0  64% sd   9.7
+bmo open->10:00                                    n= 32 d=11 mean  -0.01 [ -1.54, +1.78] t -0.01 med  +0.67 drop3  +0.41 >0  56% sd   4.8
+bmo open->close                                    n= 32 d=11 mean  -1.08 [ -5.33, +3.19] t -0.45 med  +1.74 drop3  +1.47 >0  56% sd  10.8

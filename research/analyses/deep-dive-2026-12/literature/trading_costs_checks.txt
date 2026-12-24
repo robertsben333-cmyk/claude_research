@@ -1,0 +1,41 @@
+v3 discovery names 374 days 23 | pct>=70 96 names 21 days | not refused by Alpaca 83 20
+
+A. ONE-SIDE impact = Y*sigma*sqrt(order/ADV), Y=1, sigma = 20-day realised vol a day. In % of the position. A model, not a measurement.
+daily sigma median 3.75%; ADV median $35.5m, share under $1m a day 14%
+  equity $    3,300 name 10%: median 0.01  p90 0.15  round trip mean 0.10  share of names held back by the 1%-of-ADV limit 0%
+  equity $    3,300 name 33%: median 0.02  p90 0.27  round trip mean 0.16  share of names held back by the 1%-of-ADV limit 2%
+  equity $   23,500 name 10%: median 0.03  p90 0.35  round trip mean 0.22  share of names held back by the 1%-of-ADV limit 6%
+  equity $   23,500 name 33%: median 0.06  p90 0.41  round trip mean 0.30  share of names held back by the 1%-of-ADV limit 14%
+  equity $  100,000 name 10%: median 0.06  p90 0.42  round trip mean 0.32  share of names held back by the 1%-of-ADV limit 14%
+  equity $  100,000 name 33%: median 0.12  p90 0.42  round trip mean 0.41  share of names held back by the 1%-of-ADV limit 22%
+  equity $  500,000 name 10%: median 0.14  p90 0.44  round trip mean 0.45  share of names held back by the 1%-of-ADV limit 25%
+  equity $  500,000 name 33%: median 0.24  p90 0.53  round trip mean 0.57  share of names held back by the 1%-of-ADV limit 43%
+  equity $2,000,000 name 10%: median 0.24  p90 0.53  round trip mean 0.59  share of names held back by the 1%-of-ADV limit 47%
+  equity $2,000,000 name 33%: median 0.32  p90 0.57  round trip mean 0.72  share of names held back by the 1%-of-ADV limit 64%
+
+B. GROWTH-OPTIMAL FRACTION per name (one bet at a time), pct>=70, 0.5% round trip
+  not refused: n 83 days 20 net mean +3.36% [+0.29, +6.71] sd 16.5% day-clustered se 1.64  mean/var 1.24  Kelly on the sample itself 0.87  shrink factor m2/(m2+se2) 0.81 -> 0.70
+     Kelly fraction over day bootstraps: p5 0.19 median 0.91 p95 2.00
+     if the true net edge is 0%: optimal fraction 0.00
+     if the true net edge is 1%: optimal fraction 0.35
+     if the true net edge is 2%: optimal fraction 0.62
+     if the true net edge is 3%: optimal fraction 0.82
+  all, with refused shorts: n 96 days 21 net mean +3.37% [+0.67, +6.37] sd 16.4% day-clustered se 1.44  mean/var 1.26  Kelly on the sample itself 0.89  shrink factor m2/(m2+se2) 0.84 -> 0.75
+     Kelly fraction over day bootstraps: p5 0.27 median 0.90 p95 2.00
+     if the true net edge is 0%: optimal fraction 0.00
+     if the true net edge is 1%: optimal fraction 0.35
+     if the true net edge is 2%: optimal fraction 0.63
+     if the true net edge is 3%: optimal fraction 0.83
+  What a day-level shift means: judged against a prior edge of 0 with sd 1 or 2 points (normal shrinkage of the mean)
+     prior sd 1%: posterior net edge +0.94%  optimal fraction 0.33  half of it 0.17
+     prior sd 2%: posterior net edge +2.04%  optimal fraction 0.63  half of it 0.32
+
+C. TAIL of the traded window, every v3 name as a long and as a short (no selection)
+  long: 1% worst -33.2  5% worst -18.6  worst -53.8  share losing 20%+ 4.0%  30%+ 1.9%
+  short: 1% worst -31.5  5% worst -19.2  worst -75.1  share losing 20%+ 4.5%  30%+ 1.3%
+  n 374 days 23
+  high-vol half: |move| >= 20 in 12.5% of 184
+  low-vol half: |move| >= 20 in 4.4% of 183
+  under $3m a day: n 66  up 20%+ 6.1%  down 20%+ 10.6%
+  $3-25m: n 89  up 20%+ 9.0%  down 20%+ 3.4%
+  over $25m: n 212  up 20%+ 2.4%  down 20%+ 1.9%

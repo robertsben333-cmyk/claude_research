@@ -1,0 +1,76 @@
+quoted spread at entry, % of mid, orders with a quote: 77 days 26
+          count   25%   50%    75%    max
+cap                                      
+<0.3bn     14.0  0.51  9.19  29.07  33.45
+0.3-10bn   49.0  0.17  0.42  11.04  30.62
+>10bn      14.0  0.47  2.35   6.27  15.42
+                               count    50%    75%
+dollar_vol                                        
+(0.0, 2000000.0]                12.0  21.49  29.26
+(2000000.0, 10000000.0]         13.0   0.34   0.57
+(10000000.0, 50000000.0]        19.0   0.61  13.71
+(50000000.0, 1000000000000.0]   33.0   0.66   5.66
+v2
+live >=80                  per day +0.07 sd 5.6 t +0.04 up 5/11 names 39  per name -0.64 drop3 -1.28
+>=60 all                   per day +0.22 sd 5.0 t +0.15 up 6/11 names 75  per name +0.08 drop3 -0.21
+H1: >=60 & 0.3-10bn        per day +2.17 sd 4.9 t +1.48 up 7/11 names 39  per name +3.46 drop3 +1.75
+>=60 & not Technology      per day +0.34 sd 4.5 t +0.25 up 6/11 names 58  per name +0.12 drop3 -0.35
+>=60 & side agrees 5d      per day +1.21 sd 3.8 t +1.05 up 5/11 names 30  per name +1.71 drop3 +0.63
+  H1 minus live per day +2.11 t +1.63
+v3_dev
+live >=80                  per day +3.35 sd 5.7 t +1.95 up 6/11 names 34  per name +2.92 drop3 +0.81
+>=60 all                   per day +3.81 sd 4.2 t +2.99 up 9/11 names 79  per name +3.59 drop3 +2.09
+H1: >=60 & 0.3-10bn        per day +5.97 sd 6.7 t +2.95 up 9/11 names 62  per name +4.64 drop3 +2.77
+>=60 & not Technology      per day +5.68 sd 5.5 t +3.45 up 8/11 names 52  per name +5.24 drop3 +3.02
+>=60 & side agrees 5d      per day +4.57 sd 5.6 t +2.70 up 9/11 names 36  per name +5.12 drop3 +2.32
+  H1 minus live per day +2.62 t +1.09
+v3_nov
+live >=80                  per day +1.25 sd 13.3 t +0.33 up 5/12 names 24  per name +4.65 drop3 +8.84
+>=60 all                   per day +1.52 sd 6.4 t +0.82 up 6/12 names 54  per name +2.49 drop3 +4.08
+H1: >=60 & 0.3-10bn        per day +1.77 sd 5.1 t +1.20 up 6/12 names 20  per name +4.17 drop3 -0.75
+>=60 & not Technology      per day +2.88 sd 6.9 t +1.45 up 7/12 names 42  per name +4.47 drop3 +3.96
+>=60 & side agrees 5d      per day +2.56 sd 10.7 t +0.83 up 6/12 names 34  per name +5.34 drop3 +6.04
+  H1 minus live per day +0.51 t +0.14
+
+sd of ret at >=60, v3 15.1  share mid-cap 0.62
+50 names >=60: gap detectable with 80% power, two-sided 5%: 12.3 points; group mean (mid caps): 7.6
+100 names >=60: gap detectable with 80% power, two-sided 5%: 8.7 points; group mean (mid caps): 5.4
+200 names >=60: gap detectable with 80% power, two-sided 5%: 6.2 points; group mean (mid caps): 3.8
+400 names >=60: gap detectable with 80% power, two-sided 5%: 4.4 points; group mean (mid caps): 2.7
+
+day bootstrap 95% CI of (group minus rest); medians of group / rest
+mid_cap  v2      >=0 +1.9 [-0.1,+4.0] n95/91 med -0.1/-1.5 | >=60 +7.0 [+3.4,+9.4] n39/36 med +2.3/-3.7
+mid_cap  v3      >=0 +2.9 [+0.2,+5.5] n239/133 med +1.6/-1.0 | >=60 +3.5 [-1.8,+9.2] n82/50 med +3.2/+2.9
+mid_cap  v3_nov  >=0 +1.2 [-3.3,+5.4] n79/76 med +1.3/+0.2 | >=60 +2.5 [-5.4,+9.7] n20/33 med +3.4/+4.5
+nontech  v2      >=0 +0.6 [-3.2,+4.9] n155/31 med -0.5/-2.1 | >=60 +0.2 [-3.4,+5.6] n58/17 med +0.6/-0.7
+nontech  v3      >=0 +2.5 [-0.0,+5.5] n275/99 med +0.8/-0.7 | >=60 +6.0 [+1.5,+10.8] n94/39 med +3.4/+2.5
+nontech  v3_nov  >=0 +1.2 [-2.4,+6.1] n116/41 med +0.3/+1.4 | >=60 +8.9 [-0.6,+19.5] n42/12 med +4.3/-0.1
+agree5   v2      >=0 +1.7 [-0.1,+3.3] n86/100 med -0.6/-1.3 | >=60 +2.7 [-1.5,+7.4] n30/45 med +1.2/-2.0
+agree5   v3      >=0 +2.2 [-0.7,+4.8] n183/184 med +1.0/+0.3 | >=60 +4.4 [-2.3,+10.5] n70/61 med +3.9/+1.6
+agree5   v3_nov  >=0 +2.5 [-4.6,+7.2] n84/73 med +1.1/+0.1 | >=60 +7.7 [-7.5,+18.6] n34/20 med +6.7/-2.1
+is_long  v2      >=0 +0.8 [-1.9,+4.0] n100/86 med -0.2/-1.3 | >=60 +3.3 [-3.2,+9.4] n43/32 med +1.7/-2.1
+is_long  v3      >=0 -0.8 [-3.4,+1.9] n178/196 med -0.1/+2.5 | >=60 -3.3 [-8.8,+2.2] n59/74 med -0.7/+4.9
+is_long  v3_nov  >=0 -3.1 [-7.3,+1.5] n69/88 med -0.7/+3.0 | >=60 -8.9 [-18.0,+1.0] n17/37 med -5.9/+6.6
+is_amc   v2      >=0 +1.3 [-2.2,+4.4] n90/96 med -0.5/-1.1 | >=60 +2.5 [-2.0,+7.3] n41/34 med +1.4/-1.6
+is_amc   v3      >=0 +0.0 [-2.1,+2.4] n208/166 med +0.8/+0.6 | >=60 +0.2 [-4.9,+6.2] n79/54 med +3.0/+3.1
+is_amc   v3_nov  >=0 +0.6 [-2.9,+4.7] n71/86 med -0.3/+1.3 | >=60 +0.6 [-10.8,+11.2] n25/29 med +0.2/+4.5
+bigmove  v2      >=0 -1.1 [-4.4,+2.5] n64/121 med -2.4/+0.1 | >=60 +0.9 [-4.8,+5.7] n41/33 med -0.7/+0.9
+bigmove  v3      >=0 +3.2 [+0.9,+5.5] n188/131 med +2.4/-1.0 | >=60 +0.7 [-4.8,+7.6] n89/26 med +3.0/+2.5
+bigmove  v3_nov  >=0 +1.9 [-1.0,+5.1] n52/62 med +0.1/-0.8 | >=60 +0.6 [-6.6,+9.9] n24/15 med +3.2/+3.8
+chain_ok v2      >=0 +0.7 [-1.3,+2.9] n127/59 med +0.1/-1.3 | >=60 +1.0 [-3.2,+7.6] n55/20 med +1.0/-1.4
+chain_ok v3      >=0 +0.6 [-2.2,+3.4] n242/125 med +0.7/+0.8 | >=60 +0.2 [-7.5,+8.5] n90/41 med +2.4/+6.0
+chain_ok v3_nov  >=0 -1.7 [-5.6,+2.9] n85/72 med -1.4/+2.6 | >=60 -2.2 [-12.9,+9.7] n26/28 med -2.1/+6.6
+
+panel side minus shorting the SAME names, per name (equals twice the longs, zero for the shorts); then drop 3 largest
+v2     >= 0 -0.45 [-3.29,+2.38] t-0.33 n186 d11 drop3 -0.09
+v2     >=60 +1.70 [-5.05,+8.46] t+0.52 n75 d11 drop3 +1.21
+v2     >=80 +0.29 [-10.31,+10.89] t+0.06 n39 d11 drop3 -0.81
+v3_dev >= 0 +1.74 [-1.01,+4.50] t+1.31 n217 d11 drop3 +0.95
+v3_dev >=60 +3.52 [-0.25,+7.28] t+1.93 n79 d11 drop3 +1.62
+v3_dev >=80 +6.34 [+0.86,+11.81] t+2.40 n34 d11 drop3 +2.17
+v3_nov >= 0 -1.56 [-3.18,+0.06] t-1.99 n157 d12 drop3 -1.17
+v3_nov >=60 -2.27 [-6.21,+1.68] t-1.19 n54 d10 drop3 -1.64
+v3_nov >=80 -3.95 [-7.23,-0.66] t-2.49 n24 d8 drop3 -0.34
+v3     >= 0 +0.36 [-1.51,+2.22] t+0.40 n374 d23 drop3 +0.23
+v3     >=60 +1.17 [-1.86,+4.20] t+0.80 n133 d21 drop3 +0.01
+v3     >=80 +2.08 [-2.15,+6.32] t+1.02 n58 d19 drop3 -0.50

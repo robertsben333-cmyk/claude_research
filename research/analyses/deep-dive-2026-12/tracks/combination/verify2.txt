@@ -1,0 +1,69 @@
+C4 per day (days with a rest): rho top12, rho rest, return top12, return rest
+  2026-10-29 12 8 +0.20 -0.83  +5.6 -12.3
+  2026-10-30 12 8 +0.15 -0.02  -1.7 -1.5
+  2026-11-02 12 7 +0.11 -0.46  +0.5 +0.2
+  2026-11-03 12 8 +0.44 -0.14  +5.3 -4.7
+  2026-11-04 12 8 +0.05 +0.24  -2.5 +5.4
+  2026-11-05 12 8 +0.15 +0.05  +5.7 +1.4
+  2026-11-06 12 7 +0.43 -0.05  +10.6 -3.4
+  2026-11-09 12 8 -0.03 +0.19  +3.3 +1.4
+  2026-11-10 12 7 +0.18 +0.61  +3.6 +4.9
+  2026-11-11 12 8 -0.44 -0.26  -2.1 -0.0
+  2026-11-12 12 8 +0.48 +0.24  +3.3 -0.0
+  2026-11-13 12 8 +0.40 -0.02  +8.2 -1.5
+  2026-11-16 12 5 +0.16 -0.10  +4.7 -5.0
+  2026-11-17 12 8 +0.15 -0.19  +0.9 -4.2
+  2026-11-18 12 8 -0.15 -0.07  -1.4 -1.3
+  2026-11-19 12 8 +0.66 -0.43  +4.5 -2.0
+  2026-11-23 12 8 +0.16 -0.55  +4.0 -10.5
+  2026-11-24 12 7 -0.12 +0.21  -0.4 -1.0
+  2026-12-01 12 8 -0.34 -0.21  -3.9 -0.8
+  2026-12-02 12 8 -0.07 -0.38  -4.2 -3.4
+  2026-12-03 12 8 +0.45 -0.50  +6.9 -1.7
+  2026-12-07 12 5 -0.02 +0.90  -0.9 +3.0
+  2026-12-08 12 5 -0.22 -0.30  -7.2 -4.0
+  2026-12-09 12 7 +0.68 -0.57  +11.4 -7.8
+Dec rho diff leaving out one day ['01:+0.60', '02:+0.52', '03:+0.41', '07:+0.60', '08:+0.56', '09:+0.39']
+rest alone, all v3: rho CI
+   top12 0.171 [0.07 0.28]
+   rest -0.148 [-0.28 -0.01]
+same split for other scores on the same names (rho top12 / rest)
+   searcher_sum disc [(237, np.float64(0.198)), (137, np.float64(-0.066))]
+   searcher_sum dec [(123, np.float64(0.152)), (41, np.float64(-0.418))]
+   searcher_p_up disc [(237, np.float64(0.164)), (137, np.float64(-0.103))]
+   searcher_p_up dec [(123, np.float64(0.172)), (41, np.float64(-0.285))]
+   v3b_pct_signed disc [(64, np.float64(-0.031)), (28, np.float64(-0.152))]
+   v3b_pct_signed dec [(120, np.float64(-0.009)), (35, np.float64(-0.159))]
+confounds: who is in the rest
+        dollar_vol  market_cap_usd  realised_vol_20d  expected_move  n_findings  panel_pct  atm_spread
+top                                                                                                   
+False  50797071.88    4.833125e+09              45.7           8.76         8.0      37.75        0.24
+True   31214298.24    1.753099e+09              57.2          11.26         8.0      51.80        0.26
+        amc   opt
+top              
+False  0.57  0.59
+True   0.57  0.68
+  C4 return within options quoted: 196 v 105/24d mean +1.45 v -1.74 hit 55% v 45% med +1.3 v -1.4 | GAP +3.20 [+0.2,+6.6] within-day perm p 0.033 | cap20 +2.08 ex3 +2.48 LOO-day [+2.4,+4.0]
+  C4 return within no options: 92 v 73/23d mean +3.97 v -2.50 hit 64% v 48% med +2.8 v -0.6 | GAP +6.46 [+2.8,+10.3] within-day perm p 0.002 | cap20 +5.24 ex3 +6.12 LOO-day [+5.5,+7.2]
+  C4 return within amc: 163 v 101/21d mean +1.37 v -1.61 hit 57% v 45% med +1.4 v -1.4 | GAP +2.98 [-0.5,+6.4] within-day perm p 0.039 | cap20 +2.33 ex3 +2.33 LOO-day [+1.8,+3.6]
+  C4 return within bmo: 125 v 77/24d mean +3.41 v -2.63 hit 58% v 48% med +1.6 v +0.0 | GAP +6.04 [+1.7,+10.0] within-day perm p 0.004 | cap20 +4.22 ex3 +4.77 LOO-day [+5.0,+6.7]
+  C4 return within turnover above median: 137 v 92/24d mean +0.03 v -1.16 hit 52% v 46% med +0.2 v -0.9 | GAP +1.20 [-1.6,+3.9] within-day perm p 0.453 | cap20 +0.92 ex3 +0.44 LOO-day [+0.7,+2.2]
+  C4 return within turnover below: 150 v 79/24d mean +4.23 v -2.87 hit 63% v 47% med +3.4 v -1.3 | GAP +7.10 [+2.7,+11.2] within-day perm p 0.000 | cap20 +5.08 ex3 +6.22 LOO-day [+6.2,+7.9]
+  C4 return within longs: 139 v 90/24d mean +1.22 v -2.07 hit 55% v 43% med +0.8 v -1.2 | GAP +3.29 [+0.0,+6.6] within-day perm p 0.027 | cap20 +2.91 ex3 +3.59 LOO-day [+2.6,+3.8]
+  C4 return within shorts: 149 v 88/24d mean +3.23 v -2.03 hit 60% v 49% med +3.0 v +0.0 | GAP +5.26 [+1.1,+9.2] within-day perm p 0.001 | cap20 +3.35 ex3 +4.35 LOO-day [+4.5,+6.0]
+C4 vs close-to-close move: 360 v 178/37d mean +1.74 v -2.42 hit 54% v 46% med +0.8 v -0.7 | GAP +4.16 [+1.1,+7.2] within-day perm p 0.000 | cap20 +3.13 ex3 +4.19 LOO-day [+3.4,+4.6]
+pooled v3 (contains discovery)
+C1: n 279/29d new +0.167 [+0.04,+0.30] ref +0.181 [+0.05,+0.31] diff -0.014 [-0.08,+0.05]; mean daily diff -0.025, days better 10/24
+C1b: n 240/29d new +0.194 [+0.08,+0.31] ref +0.191 [+0.04,+0.33] diff +0.003 [-0.08,+0.09]; mean daily diff -0.034, days better 8/19
+C5: n 538/37d new +0.083 [-0.00,+0.17] ref +0.084 [-0.01,+0.18] diff -0.000 [-0.07,+0.07]; mean daily diff +0.006, days better 16/31
+C5b p_up: n 538/37d new +0.073 [-0.00,+0.15] ref +0.084 [-0.01,+0.18] diff -0.010 [-0.07,+0.05]; mean daily diff -0.014, days better 15/31
+C7: n 247/23d new -0.030 [-0.19,+0.14] ref +0.042 [-0.11,+0.22] diff -0.072 [-0.13,-0.02]; mean daily diff -0.060, days better 5/17
+C3: 184 v 95/29d mean +2.98 v +0.40 hit 57% v 55% med +1.6 v +1.6 | GAP +2.58 [-1.2,+6.2] within-day perm p 0.195 | cap20 +1.95 ex3 +1.15 LOO-day [+1.9,+3.7]
+C3 leaving out H exactly 50: 184 v 75/28d mean +2.98 v +0.51 hit 57% v 55% med +1.6 v +1.3 | GAP +2.47 [-1.9,+6.8] within-day perm p 0.232 | cap20 +1.83 ex3 +0.82 LOO-day [+1.7,+3.8]
+  names with H exactly 50: 20
+C3 Dec leaving out H exactly 50: 79 v 31/13d mean +3.16 v -0.93 hit 61% v 42% med +2.9 v -1.8 | GAP +4.10 [-3.7,+9.9] within-day perm p 0.203 | cap20 +4.37 ex3 +5.30 LOO-day [+2.6,+6.2]
+C2 threshold 3 dec: 35 v 8/11d mean +3.26 v +0.98 hit 60% v 50% med +2.6 v -1.5 | GAP +2.28 [-15.5,+13.9] within-day perm p 0.646 | cap20 +3.52 ex3 +5.23 LOO-day [-3.0,+6.5]
+C2 threshold 7 dec: 15 v 28/11d mean +3.57 v +2.45 hit 67% v 54% med +4.2 v +1.8 | GAP +1.12 [-5.2,+6.2] within-day perm p 0.820 | cap20 +1.92 ex3 +1.60 LOO-day [-0.8,+2.9]
+within-day overlap, all v3: EP/H 0.56 EP/C 0.56 EP/v3b 0.59 H/C 0.64 v3b/H 0.64
+days to detect a 0.02 gain (80% power, two-sided) from the C1 interval width: disc 494 dec 581
+unequal skill: best weighting of r1=.18 and r2=0..18 at overlap .6: [(0, 1.25), (0.05, 1.08), (0.108, 1.0), (0.15, 1.04), (0.18, 1.12)]

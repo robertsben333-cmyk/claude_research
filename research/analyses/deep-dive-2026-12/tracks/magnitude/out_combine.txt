@@ -1,0 +1,34 @@
+
+## usable implied: scored 251 names, 24 days (first 6 days burn-in). Negative difference = better than "implied x const"
+  implied x const              deviance 0.793 diff +0.000 [+0.000, +0.000] | MAE 5.93 diff +0.00 [+0.00, +0.00] | medAE 4.47 | rho +0.367
+  hist x const                 deviance 1.287 diff +0.494 [+0.298, +0.755] | MAE 6.87 diff +0.93 [+0.48, +1.41] | medAE 5.09 | rho +0.087
+  judge x const                deviance 0.795 diff +0.002 [-0.035, +0.034] | MAE 5.99 diff +0.06 [-0.10, +0.21] | medAE 4.38 | rho +0.336
+  searcher x const             deviance 0.814 diff +0.021 [-0.024, +0.059] | MAE 6.08 diff +0.14 [-0.05, +0.30] | medAE 4.63 | rho +0.299
+  implied fit                  deviance 0.801 diff +0.008 [+0.002, +0.015] | MAE 6.00 diff +0.07 [-0.00, +0.15] | medAE 4.48 | rho +0.367
+  implied+judge                deviance 0.819 diff +0.026 [-0.030, +0.083] | MAE 6.33 diff +0.40 [-0.01, +0.86] | medAE 5.16 | rho +0.344
+  implied+judge+rv+hist        deviance 0.834 diff +0.041 [-0.020, +0.099] | MAE 6.61 diff +0.67 [+0.22, +1.12] | medAE 5.25 | rho +0.373
+  geo mean(implied,judge) x c  deviance 0.782 diff -0.011 [-0.031, +0.006] | MAE 5.89 diff -0.04 [-0.16, +0.07] | medAE 4.13 | rho +0.362
+
+## no usable implied: scored 131 names, 22 days (first 6 days burn-in). Negative difference = better than "hist x const"
+  hist x const                 deviance 1.750 diff +0.000 [+0.000, +0.000] | MAE 6.85 diff +0.00 [+0.00, +0.00] | medAE 4.15 | rho +0.291
+  judge x const                deviance 1.260 diff -0.490 [-0.924, -0.185] | MAE 6.65 diff -0.20 [-0.93, +0.44] | medAE 4.87 | rho +0.366
+  searcher x const             deviance 1.222 diff -0.528 [-0.979, -0.208] | MAE 6.61 diff -0.24 [-1.01, +0.43] | medAE 5.01 | rho +0.382
+  hist+rv                      deviance 1.382 diff -0.368 [-0.685, -0.113] | MAE 7.01 diff +0.16 [-0.55, +0.90] | medAE 4.61 | rho +0.300
+  judge+hist+rv                deviance 1.327 diff -0.422 [-0.803, -0.140] | MAE 7.00 diff +0.15 [-0.78, +1.08] | medAE 5.15 | rho +0.330
+
+## Is the judges' gain only in badly quoted chains? partial within-day rho: rank of judge/implied against |move|/implied (>0 = the disagreement is informative)
+  all             n 323 days 30 judges +0.120 [+0.002, +0.244]  searcher +0.089 [-0.016, +0.208]
+  spread<=.15     n 113 days 28 judges +0.239 [+0.013, +0.444]  searcher +0.194 [-0.038, +0.419]
+  spread .15-.35  n 128 days 29 judges +0.044 [-0.183, +0.286]  searcher +0.009 [-0.195, +0.229]
+  spread>.35      n  82 days 27 judges +0.144 [-0.071, +0.373]  searcher +0.076 [-0.155, +0.315]
+  dte<=7          n 168 days 29 judges +0.045 [-0.113, +0.191]  searcher +0.043 [-0.109, +0.182]
+  dte>7           n 155 days 25 judges +0.044 [-0.144, +0.220]  searcher +0.040 [-0.113, +0.180]
+  v2              n 120 days 11 judges +0.208 [+0.012, +0.441]  searcher +0.197 [-0.005, +0.456]
+  v3_dev          n 149 days 11 judges +0.104 [-0.045, +0.261]  searcher +0.033 [-0.073, +0.145]
+  v3_nov          n  54 days  8 judges -0.034 [-0.316, +0.201]  searcher +0.001 [-0.244, +0.231]
+
+## realised/implied by judge/implied ratio
+   (0.0, 0.9] 50 24 mean ratio 0.73 [0.55,0.93] median 0.49 median spread 0.34
+   (0.9, 1.0] 56 21 mean ratio 0.68 [0.54,0.87] median 0.60 median spread 0.22
+   (1.0, 1.1] 129 26 mean ratio 0.85 [0.73,0.99] median 0.69 median spread 0.20
+   (1.1, 9.0] 88 25 mean ratio 0.99 [0.86,1.16] median 0.84 median spread 0.14

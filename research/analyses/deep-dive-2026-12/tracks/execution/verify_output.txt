@@ -1,0 +1,88 @@
+=== 1 CLOCK (check that does not use the scorebord: the 16:00 grid price must equal the daily close)
+ reaction day to 10-30: n 156 |hr_24-mv_close| median 0.00, within 0.1 point 72%
+ reaction day from 11-02: n 516 |hr_24-mv_close| median 1.09, within 0.1 point 7%
+ winter names whose mv_strategy was built from the wrong clock (not in scorebord-frozen): [('2026-11-13', 'CREX', 'bmo', 63.5, 4.831), ('2026-11-16', 'NXB', 'amc', 85.4, -2.941), ('2026-11-19', 'MOG.A', 'bmo', 13.5, 1.154), ('2026-11-20', 'BLRX', 'bmo', 52.9, 3.03), ('2026-11-20', 'THCH', 'bmo', 58.6, -0.0), ('2026-11-23', 'VALN', 'bmo', 40.5, 2.017)] of 519
+ stage M open vs ledger open, amc, 11-03..11-12: n 38 days 6 mean abs error 1.74 median 0.41 over 1 point 42% max 7.8
+ stage M open vs ledger open, bmo, 11-03..11-12: n 21 days 5 mean abs error 3.36 median 2.12 over 1 point 57% max 9.5
+=== 2 FILLS: is each hand-copied price in the run log next to its ticker?
+ priced fills 137 not found: []
+ equity.json entries that differ from the plan file: [('2026-11-17|live', 2900.76, 2882.49), ('2026-11-17|paper', 21479.48, 21303.36)]
+ live book minus score, $-weighted, all since 11-11: n 15 days 15 mean -0.10 [-0.59, +0.32] median +0.13 drop3 +0.08 | equal-day mean -0.04 t -0.20 | right 8
+    same, equal per book: n 15 days 15 mean -0.04 [-0.47, +0.33] median +0.13 drop3 +0.08 | equal-day mean -0.04 t -0.20 | right 8
+ live book minus score, $-weighted, Nov: n 7 days 7 mean +0.19 [-0.33, +0.75] median +0.28 drop3 +0.14 | equal-day mean +0.25 t 0.88 | right 4
+    same, equal per book: n 7 days 7 mean +0.25 [-0.25, +0.79] median +0.28 drop3 +0.14 | equal-day mean +0.25 t 0.88 | right 4
+ live book minus score, $-weighted, DECEMBER: n 8 days 8 mean -0.35 [-1.06, +0.18] median -0.04 drop3 +0.03 | equal-day mean -0.30 t -1.03 | right 4
+    same, equal per book: n 8 days 8 mean -0.30 [-0.89, +0.15] median -0.04 drop3 +0.03 | equal-day mean -0.30 t -1.03 | right 4
+ paper book minus score, $-weighted, all since 11-11: n 17 days 17 mean -0.70 [-1.93, +0.53] median +0.26 drop3 -0.14 | equal-day mean -0.35 t -0.45 | right 9
+    same, equal per book: n 17 days 17 mean -0.35 [-1.80, +1.15] median +0.26 drop3 -0.14 | equal-day mean -0.35 t -0.45 | right 9
+ paper book minus score, $-weighted, Nov: n 9 days 9 mean -0.75 [-2.66, +1.30] median +0.26 drop3 +0.37 | equal-day mean +0.01 t 0.01 | right 5
+    same, equal per book: n 9 days 9 mean +0.01 [-2.13, +2.26] median +0.26 drop3 +0.37 | equal-day mean +0.01 t 0.01 | right 5
+ paper book minus score, $-weighted, DECEMBER: n 8 days 8 mean -0.64 [-2.27, +0.66] median +0.02 drop3 +0.28 | equal-day mean -0.74 t -0.79 | right 4
+    same, equal per book: n 8 days 8 mean -0.74 [-2.64, +0.78] median +0.02 drop3 +0.28 | equal-day mean -0.74 t -0.79 | right 4
+ live, equal per book, 95% t-interval -0.49 to +0.41, n 15; per book [0.28, 0.7, -0.12, 1.44, -0.95, -0.13, 0.53, -0.32, -2.1, 0.25, -0.22, 0.13, 0.3, 0.35, -0.79]
+ books left out: [('live', '2026-12-22', -1.5), ('paper', '2026-10-28', -0.4), ('paper', '2026-12-22', -0.8)]
+=== 3 GROSS RETURN of traded names, panel_pct>=80, four judges
+ all: n 86 days 30 mean +2.88 [+0.16, +5.73] median +1.66 drop3 +1.78 | equal-day mean +3.05 t 1.86 | right 46
+ v2 (to 10-28): n 26 days 7 mean +1.71 [-2.70, +5.42] median -0.35 drop3 -1.26 | equal-day mean +1.27 t 0.65 | right 13
+ v3_dev: n 31 days 11 mean +2.88 [-0.85, +7.95] median +2.80 drop3 +0.55 | equal-day mean +4.08 t 1.69 | right 17
+ v3_nov: n 10 days 5 mean +6.14 [-2.77, +12.24] median +2.53 drop3 -5.18 | equal-day mean +3.87 t 0.65 | right 5
+ v3_dec: n 19 days 7 mean +2.75 [-6.50, +9.72] median +2.60 drop3 +1.20 | equal-day mean +2.62 t 0.61 | right 11
+ v3 without December: n 41 days 16 mean +3.68 [+0.08, +7.86] median +2.80 drop3 +1.40 | equal-day mean +4.01 t 1.69 | right 22
+ v3 all: n 60 days 23 mean +3.38 [-0.32, +7.07] median +2.70 drop3 +1.81 | equal-day mean +3.59 t 1.74 | right 33
+ HOLDOUT v3_dec, every name >=80 (untradable included): n 22 days 7 mean +3.51 [-4.08, +9.30] median +3.71 drop3 +2.32 | equal-day mean +3.40 t 0.85 | right 14
+ HOLDOUT v3_dec longs: n 12 days 5 mean +0.59 [-11.58, +10.88] median +0.57 drop3 -2.89 | equal-day mean -0.36 t -0.07 | right 6
+ HOLDOUT v3_dec shorts: n 7 days 5 mean +6.46 [-1.46, +14.39] median +4.82 drop3 -0.68 | equal-day mean +6.99 t 1.55 | right 5
+ reference: ALL panel names, ret on the panel side, v3 to 11-30: n 374 days 23 mean +0.81 [-0.20, +1.89] median +0.75 drop3 +0.76 | equal-day mean +0.18 t 0.25 | right 200
+ reference: ALL panel names, ret on the panel side, v3_dec: n 164 days 14 mean +0.49 [-1.89, +3.03] median +0.87 drop3 +0.02 | equal-day mean +1.30 t 1.17 | right 87
+ paper books at score prices: n 32 mean 2.38 sd 10.19 t 1.32; books for t=2 at 0.5% cost 118 (a 50% chance), for 80% power 231
+   to 11-30: books 24 mean +3.23 sd 9.1
+   December: books 8 mean -0.17 sd 13.4
+=== 4 PAPER vs LIVE open exits
+ paper minus live, our side: n 27 days 13 mean -0.73 [-3.33, +1.15] median +0.24 drop3 -0.34 | equal-day mean -1.63 t -1.37 | right 14
+  abs median 3.57 >2 points 20 max 12.5
+=== 6 OPEN EXIT live vs score open
+ all live legs (+ worse): n 27 days 13 mean +0.57 [-0.13, +1.61] median -0.00 drop3 +0.17 | equal-day mean +0.54 t 1.10 | right 10
+ >=1m: n 23 days 12 mean -0.02 [-0.33, +0.30] median -0.00 drop3 -0.04 | equal-day mean -0.07 t -0.39 | right 8
+ <1m: n 4 days 4 mean +3.96 [+0.00, +8.33] median +2.37 drop3 +0.00 | equal-day mean +3.96 t 1.51 | right 2
+  <1m legs [(('2026-11-16', 'STEM'), 0.0, 579985), (('2026-11-17', 'FEAM'), 0.0, 521287), (('2026-12-02', 'TLYS'), 4.7, 520715), (('2026-12-14', 'CSBR'), 11.1, 35755)] worst three >=1m [(1.6, 'AMBA'), (2.2, 'OXM'), (2.7, 'S')]
+ DECEMBER all: n 17 days 7 mean +0.99 [-0.01, +2.87] median -0.00 drop3 +0.39 | equal-day mean +1.30 t 1.66 | right 8
+  within 0.1% 11 of 27 paper-side check, thin legs on paper: [(('2026-11-16', 'STEM'), 2.1), (('2026-11-17', 'FEAM'), 5.3), (('2026-12-02', 'TLYS'), 4.3), (('2026-12-14', 'CSBR'), 0.0)]
+=== 5 SHORTS that were refused
+ shorts >=80 on book days 51 days 21 not placed 15
+   2026-10-28 MVIS -3.586 1728290 ['not shortable at Alpaca']
+   2026-11-02 CHGG 6.741 471324 ['not shortable at Alpaca']
+   2026-11-04 BYND 9.189 6975564 ['not shortable at Alpaca']
+   2026-11-06 HAIN -6.197 331308 ['not shortable at Alpaca']
+   2026-11-16 RCAT 28.171 21311423 ['not shortable at Alpaca']
+   2026-11-16 NXB -2.941 49113 ['turnover $0.05m below the $0.2m floor']
+   2026-11-16 TMS 6.58 360362 ['not shortable at Alpaca']
+   2026-11-16 IMDX 16.0 301224 ['not shortable at Alpaca']
+   2026-11-17 ICCM -36.25 96575 ['not shortable at Alpaca', 'turnover $0.10m below the $0.2m floor']
+   2026-11-18 ARBE 10.051 332909 ['not shortable at Alpaca']
+   2026-11-24 NNOX 7.35 1269305 ['not shortable at Alpaca']
+   2026-11-30 AMBR -75.11 64115 ['not shortable at Alpaca']
+   2026-12-09 SKIL 1.618 73890 ['not shortable at Alpaca']
+   2026-12-14 EH 17.137 2725206 ['not shortable at Alpaca']
+   2026-12-14 HYFT 6.143 160629 ['not shortable at Alpaca']
+ longs >=80 on book days not placed: []
+ not lendable: n 14 days 11 mean -0.87 [-18.63, +10.15] median +6.66 drop3 +6.46 | equal-day mean -5.24 t -0.64 | right 10
+ not lendable >=200k: n 10 days 8 mean +9.14 [+1.80, +14.07] median +8.27 drop3 +4.30 | equal-day mean +7.20 t 2.41 | right 8
+ any refused >=200k, before December: n 9 days 7 mean +8.26 [+0.31, +13.49] median +7.35 drop3 +3.35 | equal-day mean +5.78 t 1.90 | right 7
+ DECEMBER refused >=200k: n 1 days 1 mean +17.14 [+17.14, +17.14] median +17.14 drop3 +nan | equal-day mean +17.14 t nan | right 1
+ DECEMBER refused <200k: n 2 days 2 mean +3.88 [+1.62, +6.14] median +3.88 drop3 +nan | equal-day mean +3.88 t nan | right 2
+ refused >=100k: n 11 days 8 mean +8.87 [+2.05, +13.20] median +7.35 drop3 +4.53 | equal-day mean +6.51 t 2.38 | right 9
+ refused >=500k: n 5 days 5 mean +11.65 [+2.75, +21.55] median +9.19 drop3 +1.88 | equal-day mean +11.65 t 2.20 | right 4
+ refused >=1m: n 5 days 5 mean +11.65 [+2.75, +21.55] median +9.19 drop3 +1.88 | equal-day mean +11.65 t 2.20 | right 4
+ traded shorts: n 36 days 19 mean +3.04 [-1.31, +7.68] median +2.70 drop3 +0.36 | equal-day mean +3.99 t 1.76 | right 20
+  same split on the shorts that WERE traded, under 1m:
+   traded <1m: n 5 days 5 mean +4.95 [-8.92, +19.30] median +4.82 drop3 -1.14 | equal-day mean +4.95 t 0.60 | right 3
+ ALL shorts >=80, >=200k: n 50 days 24 mean +4.70 [+0.48, +8.97] median +5.42 drop3 +2.87 | equal-day mean +5.48 t 2.52 | right 31
+ ALL shorts >=80, <200k: n 9 days 7 mean -4.20 [-31.27, +13.36] median +4.82 drop3 +6.95 | equal-day mean -8.95 t -0.67 | right 6
+=== 7 MISSED
+  [('2026-11-27', 'bmo', '82.9', '1', '-3.612')]
+  [('2026-11-27', 'bmo', '98.4', '-1', '4.452')]
+  [('2026-11-30', 'amc', '75.6', '1', '10.439')]
+  10-21 >=80 8 -9.042250000000001
+=== 8 EQUITY
+  paper ('2026-10-19', 11200.86) ('2026-12-23', 23464.62) total +109.5% dd -14.8% books 34 up 18 t 1.75 sd 8.5 no best3 +34.1% no worst3 +216.7% December -6.3%
+  live ('2026-11-13', 2700.0) ('2026-12-23', 3260.46) total +20.8% dd -18.4% books 16 up 8 t 0.68 sd 9.4 no best3 -18.2% no worst3 +73.8% December -8.0%
