@@ -37,3 +37,7 @@
 - 18:08-18:19 UTC: edge_universe.py --window failed 7 times: nasdaq ReadTimeout, finnhub/fmp no_api_key. curl to api.nasdaq.com also timed out (network_blocked/timeout from this environment). No universe, no sweep, no searchers, no judges. No hand-built universe.
 - Step 3s: flatten live then paper, 0 positions held on each, nothing closed. Step 6b: plan refused on both accounts (no edge-scores-panel.json). The market was closed anyway (Christmas Eve early close 13:00 ET, before the 13:06 ET fire). Live equity $3,260.46 cash, paper $23,464.61 cash.
 - Note: the Routine prompt's 17:06 UTC is summer time; it fired 18:06 UTC. On half-days (early close 13:00 ET) a 13:06 ET fire can never reach step 6b.
+
+## Edge hunt (panel) — universe and baselines (supersedes EMPTY above)
+- Logged at 2026-12-24 18:23 UTC
+- 18:25Z. Nasdaq still timing out from this session. Took the calendar rows stage E-P v3b sourced from Stocktwits (its universe.json, URLs in edge-panel/universe.json): DRUG 12-24 amc, UXIN YRD ENGN CURR 12-28 bmo, every session vendor-estimated. Sealed own baselines (priced_in.py; UXIN/YRD/ENGN bars HTTPError on first try, ok on retry). UXIN $0.10m and YRD $0.05m turnover are below the $200k floor -> baselines/_below_floor, not hunted. Eligible: DRUG CURR ENGN; no option chains. Event check falls to the sweep. Buy impossible today (market closed 13:00 ET).
