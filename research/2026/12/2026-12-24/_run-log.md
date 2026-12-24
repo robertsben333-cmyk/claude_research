@@ -23,3 +23,7 @@
 ## Edge hunt (panel) — 2026-12-24 — STARTED
 - Logged at 2026-12-24 18:07 UTC
 - 18:07Z fired (13:07 NY, Christmas Eve: NYSE early close 13:00 ET, so step 6b's buy cannot run today). Plan: universe -> seal -> sweep -> searchers -> 3s flatten -> panel -> note.
+
+## Edge hunt (panel v3b) — 2026-12-24 — STARTED
+- Logged at 2026-12-24 18:12 UTC
+- 18:12Z fired (13:10 NY, Christmas Eve early close 13:00 ET). Plan: universe -> seal -> sweep -> v3b searchers -> panel (v3b judges) -> note. No orders.
