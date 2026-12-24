@@ -6,6 +6,7 @@ model: claude-opus-5-5
 effort: high
 maxTurns: 90
 color: purple
+omitClaudeMd: true
 ---
 
 <!-- GENERATED from unpriced-hunter.md by scripts/sync_hunter_core.py with the frontmatter above replaced; edit the source, not this copy -->

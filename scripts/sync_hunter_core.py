@@ -20,6 +20,10 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CORE = os.path.join(REPO, "config", "hunter-core.md")
 AGENTS = os.path.join(REPO, ".claude", "agents")
 
+# Searchers and judges carry `omitClaudeMd: true` (2026-12-24): the project file used to
+# quote outcomes, and hunts of December 2026 cited it as evidence. They work from their own
+# definition and the files they are handed. Needs Claude Code 2.1.271 or later.
+
 # Every hunter that runs live, in every region. The corpus hunter is the sealed
 # backtest's arm and is left as it was, so archived results stay reproducible.
 HUNTERS = [
@@ -43,6 +47,7 @@ VARIANTS = {
     # stay identical to stage E's hunter.
     "unpriced-searcher.md": ("unpriced-hunter.md", {
         "name": "unpriced-searcher",
+        "omitClaudeMd": "true",
         "model": "claude-opus-5-5",
         "description": ("Stage E-P. The unpriced-hunter run as the evidence SEARCHER for a "
                         "four-model judging panel, with the same search and output contract and "
@@ -56,6 +61,7 @@ VARIANTS = {
     # searcher model is the only thing that differs from stage E-P's searcher.
     "unpriced-searcher-fable.md": ("unpriced-hunter.md", {
         "name": "unpriced-searcher-fable",
+        "omitClaudeMd": "true",
         "model": "claude-fable-5-1",
         "description": ("Stage E-PF. The stage E-P searcher, byte for byte, run on Fable 5.1 "
                         "instead of Opus 5.5 so the searcher model is the only thing that "
@@ -71,6 +77,7 @@ VARIANTS = {
     # peers. Same model as stage E-P's searcher, so the prompt is the variable.
     "unpriced-searcher-v3b.md": ("unpriced-hunter.md", {
         "name": "unpriced-searcher-v3b",
+        "omitClaudeMd": "true",
         "model": "claude-opus-5-5",
         "description": ("Stage E-P v3b. The stage E-P searcher on Opus 5.5 with a second "
                         "addendum that searches for the reaction, not only the quarter, with an "
@@ -192,7 +199,7 @@ def render_judge(name, model, body, intl=False, ipo=False, v3b=False):
                 "a signed impact_sum per company. Read and Write only; one instance per model per "
                 "day; give it the packs file and the output path." % model)
     return ("---\nname: %s\ndescription: %s\ntools: Read, Write\nmodel: %s\neffort: high\n"
-            "maxTurns: 60\ncolor: cyan\n---\n\n" % (name[:-3], desc, model)) + \
+            "maxTurns: 60\ncolor: cyan\nomitClaudeMd: true\n---\n\n" % (name[:-3], desc, model)) + \
         (V3B_PANEL_NOTE if v3b else IPO_PANEL_NOTE if ipo else INTL_PANEL_NOTE if intl else PANEL_NOTE) \
         + body.strip() + "\n"
 
@@ -209,6 +216,8 @@ def render_variant(src_text, fields, src_name, addendum=None):
     for line in m.group(1).split("\n"):
         key = line.split(":", 1)[0]
         lines.append("%s: %s" % (key, fields[key]) if key in fields else line)
+    present = {line.split(":", 1)[0] for line in lines}
+    lines += ["%s: %s" % (k, v) for k, v in fields.items() if k not in present]
     body = src_text[m.end():].lstrip("\n")
     if addendum:
         if END not in body:

@@ -6,6 +6,7 @@ model: claude-sonnet-5-5
 effort: high
 maxTurns: 60
 color: cyan
+omitClaudeMd: true
 ---
 
 <!-- GENERATED from config/panel-judge-ipo.md by scripts/sync_hunter_core.py; edit the source, not this copy -->

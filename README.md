@@ -67,7 +67,7 @@ docs/ROUTINES.md    the schedule, the cost table, and how to change either
 INDEX.md            generated archive index
 archive/            retired: the backtest, stage N, and stages 1-4 with their ledger
                     and PREDICTIONS.csv — see archive/README.md
-CLAUDE.md           what a fresh Routine session needs to know
+CLAUDE.md           what every session needs; docs/claude/ holds the detail per stage
 ```
 
 ## Running it by hand

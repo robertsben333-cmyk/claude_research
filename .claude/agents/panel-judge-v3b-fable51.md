@@ -6,6 +6,7 @@ model: claude-fable-5-1
 effort: high
 maxTurns: 60
 color: cyan
+omitClaudeMd: true
 ---
 
 <!-- GENERATED from config/panel-judge-v3b.md by scripts/sync_hunter_core.py; edit the source, not this copy -->
