@@ -29,7 +29,8 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
-from get_earnings import next_trading_day    # NYSE calendar, holidays included
+from get_earnings import (SourceError, fetch_finnhub, fetch_fmp,  # noqa: E402
+                          next_trading_day)    # NYSE calendar, holidays included
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from share_class import collapse            # noqa: E402
@@ -71,6 +72,48 @@ def fetch(d):
     return ((json.loads(r.read()).get("data") or {}).get("rows") or [])
 
 
+FALLBACKS = (("finnhub", fetch_finnhub), ("fmp", fetch_fmp))
+TIME = {v: k for k, v in SESSION.items()}
+
+
+def eps_text(v):
+    """A number as Nasdaq writes it, "$1.20" or "($0.12)": every reader expects its text."""
+    if v is None or isinstance(v, str):
+        return v
+    return f"(${-v:.2f})" if v < 0 else f"${v:.2f}"
+
+
+def fetch_any(d):
+    """(rows, source) for one date: Nasdaq, or a keyed provider when Nasdaq fails.
+
+    On 2026-12-22 and 12-23 api.nasdaq.com did not answer for a whole run and there was
+    nothing behind it. An empty Nasdaq answer is an answer, a day without reporters, and
+    is NOT replaced. The fallbacks carry no market cap and Finnhub no company name, so
+    share classes may stay unfolded; the rows are otherwise in Nasdaq's shape.
+    """
+    try:
+        return fetch(d), "nasdaq"
+    except Exception as exc:                       # any failure: timeout, 403, bad JSON
+        first = exc
+    tried = [f"nasdaq: {type(first).__name__}"]
+    for name, fn in FALLBACKS:
+        try:
+            got = fn(date.fromisoformat(d))
+        except SourceError as exc:
+            tried.append(f"{name}: {exc.reason}")
+            continue
+        except Exception as exc:
+            tried.append(f"{name}: {type(exc).__name__}")
+            continue
+        if not got:                                # cannot tell "none" from "no coverage"
+            tried.append(f"{name}: no rows")
+            continue
+        return [{"symbol": r["symbol"], "name": r["name"], "time": TIME[r["session"]],
+                 "marketCap": r["market_cap_usd"], "epsForecast": eps_text(r["eps_estimate"]),
+                 "noOfEsts": r["analyst_count"]} for r in got if r["symbol"]], name
+    sys.exit(f"no calendar for {d}. " + "; ".join(tried))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -101,9 +144,12 @@ def main():
     else:
         sys.exit("give --date or --window")
 
-    rows, out = [], []
+    rows, out, sources = [], [], {}
     for d, want in plan:
-        day_rows = fetch(d)
+        day_rows, src = fetch_any(d)
+        sources[d] = src
+        if src != "nasdaq":
+            print(f"NOTE: Nasdaq did not answer for {d}; calendar from {src}", file=sys.stderr)
         rows.extend(day_rows)
         for r in day_rows:
             sess = SESSION.get(r.get("time"), "unknown")
@@ -118,7 +164,7 @@ def main():
                 "company": (r.get("name") or "").strip(),
                 "event_date": d,
                 "session": sess,
-                "session_source": "nasdaq calendar" if sess != "unknown" else "unresolved",
+                "session_source": f"{src} calendar" if sess != "unknown" else "unresolved",
                 "market_cap_usd": cap,
                 "eps_forecast": r.get("epsForecast") or None,
                 "n_estimates": r.get("noOfEsts") or None,
@@ -137,7 +183,9 @@ def main():
         "window": [{"date": d, "session": s} for d, s in plan] if a.window else None,
         "session_filter": "window" if a.window else a.session,
         "resolved_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "source": "api.nasdaq.com/api/calendar/earnings",
+        "source": ("api.nasdaq.com/api/calendar/earnings"
+                   if set(sources.values()) <= {"nasdaq"} else "see calendar_sources"),
+        "calendar_sources": sources,
         "rows_on_calendar": len(rows),
         "count": len(out),
         "unknown_session_included": a.include_unknown,
