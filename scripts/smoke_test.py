@@ -123,6 +123,21 @@ def main():
         check(rel, bool(fm.get("name") == expected and fm.get("description")),
               f"name/description mismatch (name={fm.get('name')!r})")
 
+    # The project file is loaded into most subagents. It grew to 2,488 lines and quoted
+    # outcomes that hunters then cited; the detail lives in docs/claude/ since 2026-12-24.
+    proj = open(os.path.join(REPO, "CLAUDE.md"), encoding="utf-8").read()
+    n_lines = len(proj.splitlines())
+    check("CLAUDE.md stays under 200 lines", n_lines < 200, f"{n_lines} lines")
+    docs = os.path.join(REPO, "docs", "claude")
+    named = {n for n in re.findall(r"`(?:docs/claude/)?([a-z-]+\.md)`", proj)}
+    gone = sorted(n for n in named if not os.path.exists(os.path.join(docs, n)))
+    check("every document CLAUDE.md names exists in docs/claude/", bool(named) and not gone, str(gone))
+    seeing = [os.path.basename(p) for p in
+              glob.glob(os.path.join(REPO, ".claude/agents/panel-judge-*.md"))
+              + glob.glob(os.path.join(REPO, ".claude/agents/unpriced-searcher*.md"))
+              if "\nomitClaudeMd: true\n" not in open(p, encoding="utf-8").read().split("\n---\n", 1)[0] + "\n"]
+    check("judges and searchers start without the project file", not seeing, str(seeing))
+
     check("config/pipeline.yaml parses",
           bool(yaml.safe_load(open(os.path.join(REPO, "config/pipeline.yaml")))))
 

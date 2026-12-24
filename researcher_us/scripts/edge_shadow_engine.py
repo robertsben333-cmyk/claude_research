@@ -528,12 +528,14 @@ _leak = [None]
 
 
 def context_tickers():
-    """Tickers CLAUDE.md names. Every agent in this repo gets that file in its context,
-    and it quotes outcomes (NAVN fell 18.4%, DLTH +23.20%), so a scorer cannot be blind
-    to those names. Excluding them is conservative: some are named without an outcome."""
+    """Tickers the project instructions name or named. Until 2026-12-24 CLAUDE.md quoted
+    outcomes (NAVN fell 18.4%, DLTH +23.20%) and every agent had it in context, so items
+    scored before then are not blind to those names. That text now lives in docs/claude/,
+    which is read here too, so the exclusion list is unchanged. Excluding them is
+    conservative: some are named without an outcome."""
     if _leak[0] is None:
-        p = REPO / "CLAUDE.md"
-        txt = p.read_text(encoding="utf-8") if p.exists() else ""
+        paths = [REPO / "CLAUDE.md"] + sorted((REPO / "docs" / "claude").glob("*.md"))
+        txt = "\n".join(p.read_text(encoding="utf-8") for p in paths if p.exists())
         _leak[0] = set(re.findall(r"(?<![A-Za-z0-9])[A-Z]{1,5}(?:\.[A-Z])?(?![A-Za-z0-9])", txt))
     return _leak[0]
 
@@ -544,7 +546,7 @@ LEAK_WORDS = re.compile(r"CLAUDE\.md|project instructions", re.I)
 def exclusion(it):
     """Why an item may not enter a fit, or None."""
     if it["ticker"] in context_tickers():
-        return "ticker named in CLAUDE.md, which every agent's context carries"
+        return "ticker named in the project instructions (CLAUDE.md, now docs/claude/)"
     if LEAK_WORDS.search(it.get("score_basis") or ""):
         return "the scorer said it saw something about this name in its context"
     return None
