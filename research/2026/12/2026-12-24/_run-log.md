@@ -11,3 +11,11 @@
 ## Stage EU — Europe researcher — STARTED
 - Logged at 2026-12-24 14:32 UTC
 - 2026-12-24T14:32:30Z fired 2026-12-24 (Thu). Next European trading day after Christmas is 2026-12-28 (Mon); sealing for EVENT-DATE 2026-12-28 pending per-market market_closed in universe.json. Plan: universe -> seal -> hunters in waves of 5 -> edge_score -> panel -> note -> IBKR handoff. Publishing to main (EARNINGS_DATA_BRANCH pinned).
+
+## Stage EU — IBKR
+- Logged at 2026-12-24 14:32 UTC
+- mode: broker = IB Gateway on executor server (auth tws); this session only hands off. Last line: would refuse: IBKR_ENVIRONMENT is None but execution_eu.environment is 'live' (expected in the cloud session).
+
+## Stage EU — Europe ranking for 2026-12-28 — EMPTY
+- Logged at 2026-12-24 14:40 UTC
+- 14:40 UTC. Sealed for event date 2026-12-28 (Mon), the first session after Christmas. Universe empty: 0 scheduled, 0 eligible, 0 hunted in all ten markets. uk market_closed (Boxing Day substitute bank holiday). The other nine are open, and the vendor plus the issuer calendars (EQS, Inderes, Nasdaq Nordic fincal, Euronext Oslo) read 0 rows for the date. Not read: Yahoo calendar in every market ('quote endpoint failed on every batch'), and pl bankier (HTTP 403). Nothing hunted, scored or judged. ibkr_trade.py handoff refused (no edge-scores-panel.json), so no ibkr-handoff.json was written and the server buys nothing. Publishing to main (EARNINGS_DATA_BRANCH=main).
