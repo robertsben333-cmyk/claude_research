@@ -24,6 +24,14 @@
 - Logged at 2026-12-24 18:07 UTC
 - 18:07Z fired (13:07 NY, Christmas Eve: NYSE early close 13:00 ET, so step 6b's buy cannot run today). Plan: universe -> seal -> sweep -> searchers -> 3s flatten -> panel -> note.
 
+## Edge hunt (panel v3b) — 2026-12-24 — STARTED
+- Logged at 2026-12-24 18:12 UTC
+- 18:12Z fired (13:10 NY, Christmas Eve early close 13:00 ET). Plan: universe -> seal -> sweep -> v3b searchers -> panel (v3b judges) -> note. No orders.
+
+## Edge hunt (panel v3b) — universe and baselines
+- Logged at 2026-12-24 18:19 UTC
+- 18:19Z. Nasdaq calendar unreachable (read timeout x6, curl x4; no Finnhub/FMP keys): SUBSTITUTE universe from Stocktwits embedded calendar, sources in universe.json. Window DRUG (12-24 amc), UXIN YRD ENGN CURR (12-28 bmo). Sealed 5 baselines; UXIN ($0.10m) and YRD ($0.05m) below the $200k turnover floor -> _below_floor. Eligible 3: DRUG CURR ENGN. Baseline flags: DRUG cadence_implausible, ENGN fits_cadence but last print 2026-11-12 (46d), CURR no history. Sweep next.
+
 ## Edge hunt (panel) — 2026-12-24 — EMPTY (calendar unavailable)
 - Logged at 2026-12-24 18:19 UTC
 - 18:08-18:19 UTC: edge_universe.py --window failed 7 times: nasdaq ReadTimeout, finnhub/fmp no_api_key. curl to api.nasdaq.com also timed out (network_blocked/timeout from this environment). No universe, no sweep, no searchers, no judges. No hand-built universe.
