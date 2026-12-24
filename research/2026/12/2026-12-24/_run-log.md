@@ -49,3 +49,11 @@
 ## Edge hunt (panel) — 2026-12-24 — DONE: 0 confirmed, nothing hunted
 - Logged at 2026-12-24 18:28 UTC
 - 18:3xZ sweep (edge-sweep, 1 agent): DRUG CURR ENGN all event_confirmed=false (Stocktwits-only date, no company source, session unsettled), 0 phantom. 0 searchers launched (unconfirmed names are not rankable), 0 packs, no judges, no panel_score, no V2. 3s: live and paper 0 positions held, nothing closed. 6b: plan refused on both accounts (no edge-scores-panel.json) and the market was closed since 13:00 ET. Live $3,260.46, paper $23,464.61, both all cash. Stage E <RUN>/edge absent.
+
+## Holistic ensemble — 2026-12-24 — EMPTY
+- Logged at 2026-12-24 18:42 UTC
+- 18:45Z (13:45 ET). Stage E-P sweep on main confirmed 0 of 3 (DRUG CURR ENGN, Stocktwits-only dates; Nasdaq calendar timed out). pick: 0 names x 5 members = 0 researchers. Market closed 13:00 ET (Christmas Eve half day), so no entry possible either. Scoring step only.
+
+## Holistic ensemble — scoring
+- Logged at 2026-12-24 18:42 UTC
+- resolve: KBH and SRXH (12-22 amc) resolved now Yahoo filled the 12-22 bar; 2 names / 1 day. KBH strong short (86.6, 5/5) wrong: 38.70 -> 39.01 (+0.8%). SRXH (47.6, 4/5 short) 0.603 -> 0.525 (-12.9%). v3=v5 sign 2/2, mean |diff| 5.5. Weights equal tomorrow (gate 30 names/5 days, progress 2/1). Noise.
