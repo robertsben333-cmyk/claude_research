@@ -43,3 +43,11 @@
 ## Holistic ensemble — 2026-12-25 — STARTED
 - Logged at 2026-12-25 18:41 UTC
 - 2026-12-25T18:41:36Z fired (Christmas, NYSE closed). Plan: pick from E-P sweep; E-P logged no universe (nasdaq timeout, holiday), so expect an empty day, then scoring step 5.
+
+## Holistic ensemble — 2026-12-25 — EMPTY (holiday, no sweep)
+- Logged at 2026-12-25 18:42 UTC
+- 18:42 UTC: pick exit 3, no E-P sweep (E-P logged no universe). Fallback edge_universe.py --window also failed (nasdaq ReadTimeout; finnhub/fmp no_api_key). NYSE closed (Christmas). 0 names, 0 researchers. Running step 5 only.
+
+## Holistic ensemble — scoring
+- Logged at 2026-12-25 18:42 UTC
+- resolve: 0 new, 0 pending, 2 in outcomes (KBH, SRXH from 12-22). Strong so far 1 (KBH, wrong, -0.8%). v3=v5 sign 2/2, mean |diff| 5.5. Weights equal for next run (needs 30 names/5 days per group).
