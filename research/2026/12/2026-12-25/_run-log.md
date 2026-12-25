@@ -39,3 +39,7 @@
 ## Edge hunt (panel v3b) — 2026-12-25 — EMPTY (holiday, calendar unavailable)
 - Logged at 2026-12-25 18:12 UTC
 - 18:12 UTC: edge_universe.py --window and --date 2026-12-28 --session bmo --include-unknown both failed (nasdaq ReadTimeout; finnhub/fmp no_api_key). NYSE closed (Christmas). 0 universe, 0 sweep, 0 v3b searchers, 0 packs, 0 judges, panel_score not run, panel-history-v3b.json untouched. No alpaca calls. edge_grounded_score.py ran on edge-panel-v3b (see note).
+
+## Holistic ensemble — 2026-12-25 — STARTED
+- Logged at 2026-12-25 18:41 UTC
+- 2026-12-25T18:41:36Z fired (Christmas, NYSE closed). Plan: pick from E-P sweep; E-P logged no universe (nasdaq timeout, holiday), so expect an empty day, then scoring step 5.
