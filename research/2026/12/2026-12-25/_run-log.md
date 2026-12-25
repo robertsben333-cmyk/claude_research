@@ -31,3 +31,7 @@
 ## Edge hunt (panel) — 6b
 - Logged at 2026-12-25 18:10 UTC
 - plan/open refused on live and on paper (no edge-scores-panel.json); NYSE closed. status: live equity $3,260.46 all cash, paper $23,464.61 all cash, 0 positions.
+
+## Edge hunt (panel v3b) — STARTED
+- Logged at 2026-12-25 18:11 UTC
+- 2026-12-25T18:11:16Z fired on 2026-12-25 (Christmas, NYSE closed). Plan: universe --window into edge-panel-v3b/, sweep, ≤20 v3b searchers (≤6/turn), v3b panel, two panel_score calls, note. No orders.
