@@ -15,3 +15,12 @@
 - One day is not a result, and an empty one is not a day at all.
 
 _This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone._
+
+## Recheck on 2026-12-25 (Christmas fire), still empty
+
+- The Routine fired again on 2026-12-25 at 14:31 UTC. The next European session is still **2026-12-28**, so the 2026-12-24 universe already covered it. To resume rather than restart, `eu_universe.py --date 2026-12-28` was re-run into `universe-recheck-2026-12-25.json`. The original `universe.json` was left as it was.
+- Result: 0 scheduled, 0 eligible and 0 hunted in every market. The UK is still `market_closed` (Boxing Day substitute) and the other nine markets are open.
+- **This closes yesterday's gap. Yahoo firm dates read (`state: read`) in all nine open markets**: de 179 dated symbols, fr 131, se 245, dk 52, no 120, fi 83, it 71, es 45 and pl 35. Not one is dated for 2026-12-28. The issuer calendars read 0 for the date again (EQS, Inderes, Nasdaq Nordic fincal, Euronext Oslo). **Poland's bankier calendar is still HTTP 403.**
+- No baselines, hunters, panel or handoff were run. No `ibkr-handoff.json` exists for 2026-12-28, so the executor's server buys nothing.
+
+_This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone._

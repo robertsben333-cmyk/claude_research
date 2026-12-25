@@ -11,3 +11,11 @@
 ## Stage EU — Europe researcher — STARTED
 - Logged at 2026-12-25 14:32 UTC
 - 2026-12-25T14:32:16Z fired on 2026-12-25 (Christmas; EU markets closed today). Plan: universe for next open European session (expected 2026-12-28, check market_closed per market), seal, hunt in waves of 5, score, panel, note, IBKR handoff. Publishing to main (EARNINGS_DATA_BRANCH=main).
+
+## Stage EU — IBKR
+- Logged at 2026-12-25 14:34 UTC
+- ibkr_trade.py mode: broker=IB Gateway on the executor's server (auth tws); cloud only hands over. (Local mode line notes IBKR_ENVIRONMENT unset here, expected: no gateway in this session.) No flatten/open/check called.
+
+## Stage EU — Europe researcher — 2026-12-28 (recheck, empty)
+- Logged at 2026-12-25 14:34 UTC
+- Sealed-for date 2026-12-28 (next open EU session; 12-25 holiday everywhere, 12-26 Saturday, UK closed 12-28). Yesterday's fire already published an empty 2026-12-28 run; re-ran eu_universe.py into europe/universe-recheck-2026-12-25.json: 0 scheduled/eligible/hunted in all ten. Yahoo firm dates read in all 9 open markets this time (failed on 12-24); issuer calendars read 0; bankier (pl) HTTP 403. No hunters, panel or ibkr-handoff.json. Published to main.
