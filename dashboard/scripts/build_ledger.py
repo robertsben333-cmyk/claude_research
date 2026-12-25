@@ -1245,6 +1245,9 @@ def main():
         trades = trades or old.get("trades", [])
         open_eps = open_eps or old.get("open_positions", [])
         account = account or old.get("account")
+        # A build without broker keys carries the old block, and with it the account
+        # number that older builds wrote. This page is public.
+        account = {k: v for k, v in (account or {}).items() if k != "account_number"} or None
         problems.append(f"broker unreachable, kept the previous build's trades: {broker_err}")
 
     all_eps = trades + open_eps
