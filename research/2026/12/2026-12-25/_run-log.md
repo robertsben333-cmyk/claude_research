@@ -55,3 +55,11 @@
 ## Holistic research — 2026-12-25 — STARTED
 - Logged at 2026-12-25 19:16 UTC
 - 2026-12-25T19:16:17Z fired (Christmas, NYSE closed). Plan: pick from E-P sweep (E-P logged no universe, expect exit 3), fallback universe once, then learning step.
+
+## Holistic research — 2026-12-25 — EMPTY (holiday, no sweep)
+- Logged at 2026-12-25 19:18 UTC
+- 19:18 UTC: pick exit 3 (no E-P sweep; E-P logged no universe). Fallback edge_universe.py --window: no calendar (nasdaq ReadTimeout; finnhub/fmp no_api_key). NYSE closed (Christmas). 0 names, 0 researchers, no recommendations.
+
+## Holistic research — learning step
+- Logged at 2026-12-25 19:18 UTC
+- resolve 0 new, 8 pending, 525 in outcomes. Gate OPEN: 89/30 names, 12/3 days on hp.v5; drift alarm no (60 pairs, diff -0.01, t -1.6). Reflector: keep (no new resolutions since 12-24 keep). Version tomorrow: hp.v5.
