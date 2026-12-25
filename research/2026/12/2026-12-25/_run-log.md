@@ -51,3 +51,7 @@
 ## Holistic ensemble — scoring
 - Logged at 2026-12-25 18:42 UTC
 - resolve: 0 new, 0 pending, 2 in outcomes (KBH, SRXH from 12-22). Strong so far 1 (KBH, wrong, -0.8%). v3=v5 sign 2/2, mean |diff| 5.5. Weights equal for next run (needs 30 names/5 days per group).
+
+## Holistic research — 2026-12-25 — STARTED
+- Logged at 2026-12-25 19:16 UTC
+- 2026-12-25T19:16:17Z fired (Christmas, NYSE closed). Plan: pick from E-P sweep (E-P logged no universe, expect exit 3), fallback universe once, then learning step.
