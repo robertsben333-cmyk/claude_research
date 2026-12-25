@@ -27,3 +27,7 @@
 ## Edge hunt (panel) — 2026-12-25 — EMPTY (holiday, calendar unavailable)
 - Logged at 2026-12-25 18:09 UTC
 - 18:07-18:12 UTC: edge_universe.py --window failed 3x and --date 2026-12-28 --session bmo 1x (nasdaq ReadTimeout; finnhub/fmp no_api_key), so there is no universe. NYSE closed (Christmas). 12-28 bmo Stocktwits rows (UXIN YRD ENGN CURR) were already swept unconfirmed on 12-24 and are not re-hunted. 0 sweep, 0 searchers, 0 packs, 0 judges. Step 3s: live and paper each held 0 positions, nothing closed. Step 6b follows the note: no edge-scores-panel.json, market closed.
+
+## Edge hunt (panel) — 6b
+- Logged at 2026-12-25 18:10 UTC
+- plan/open refused on live and on paper (no edge-scores-panel.json); NYSE closed. status: live equity $3,260.46 all cash, paper $23,464.61 all cash, 0 positions.
