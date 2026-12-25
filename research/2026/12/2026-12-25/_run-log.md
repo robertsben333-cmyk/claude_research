@@ -35,3 +35,7 @@
 ## Edge hunt (panel v3b) — STARTED
 - Logged at 2026-12-25 18:11 UTC
 - 2026-12-25T18:11:16Z fired on 2026-12-25 (Christmas, NYSE closed). Plan: universe --window into edge-panel-v3b/, sweep, ≤20 v3b searchers (≤6/turn), v3b panel, two panel_score calls, note. No orders.
+
+## Edge hunt (panel v3b) — 2026-12-25 — EMPTY (holiday, calendar unavailable)
+- Logged at 2026-12-25 18:12 UTC
+- 18:12 UTC: edge_universe.py --window and --date 2026-12-28 --session bmo --include-unknown both failed (nasdaq ReadTimeout; finnhub/fmp no_api_key). NYSE closed (Christmas). 0 universe, 0 sweep, 0 v3b searchers, 0 packs, 0 judges, panel_score not run, panel-history-v3b.json untouched. No alpaca calls. edge_grounded_score.py ran on edge-panel-v3b (see note).
