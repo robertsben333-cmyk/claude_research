@@ -19,3 +19,7 @@
 ## Stage EU — Europe researcher — 2026-12-28 (recheck, empty)
 - Logged at 2026-12-25 14:34 UTC
 - Sealed-for date 2026-12-28 (next open EU session; 12-25 holiday everywhere, 12-26 Saturday, UK closed 12-28). Yesterday's fire already published an empty 2026-12-28 run; re-ran eu_universe.py into europe/universe-recheck-2026-12-25.json: 0 scheduled/eligible/hunted in all ten. Yahoo firm dates read in all 9 open markets this time (failed on 12-24); issuer calendars read 0; bankier (pl) HTTP 403. No hunters, panel or ibkr-handoff.json. Published to main.
+
+## Edge hunt (panel) — STARTED
+- Logged at 2026-12-25 18:07 UTC
+- 2026-12-25T18:07:33Z fired on 2026-12-25 (Christmas, NYSE closed). Plan: universe --window into edge-panel/, sweep, ≤20 searchers, 3s flatten live then paper, panel, note, 6b (open will refuse a closed market).
