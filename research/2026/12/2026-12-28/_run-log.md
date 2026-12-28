@@ -39,3 +39,7 @@
 ## Edge hunt (panel) — 2026-12-28 — EMPTY (sweep confirmed 0 of 10)
 - Logged at 2026-12-28 18:22 UTC
 - 18:22Z Sweep: 0 confirmed, 3 phantom (LMNR 2027-01-11, DAVA no date, LNAI delisted), 7 unconfirmed (DRUG DRVN CNTY ZENA RR BZAI OPHI). 0 searchers, 0 packs, 0 judges, panel_score not run, panel-history untouched. edge_score/V2/context ran (all 'no hunt'). Note published; 6b follows.
+
+## Edge hunt (panel) — 6b
+- Logged at 2026-12-28 18:22 UTC
+- 18:22Z plan and open refused on live and paper: no edge-scores-panel.json (0 confirmed names). Nothing sent. Status: live equity $3,260.46, all cash; paper equity $23,464.61, all cash. Stage E's edge/ is absent, so no comparison.
