@@ -47,3 +47,7 @@
 ## Edge hunt (panel v3b) — universe and baselines
 - Logged at 2026-12-28 18:22 UTC
 - 18:22Z edge_universe.py --window failed x6 (nasdaq ReadTimeout; finnhub/fmp no key); curl --http1.1 also timed out (proxy ~30s). Substitute universe from embedded data of https://stocktwits.com/markets/calendar/2026-12-28 (After Hours): ZENA RR DRUG LNAI BZAI CNTY DAVA LMNR DRVN OPHI; 12-29 Pre-Market empty. Built independently of stage E-P's files. Baselines sealed by priced_in.py: LNAI only 1 usable bar (no tape); OPHI $0.19m/day below the $200k floor -> _below_floor. Only LMNR has an option chain (impl 9.16%). Cadence verdicts: CNTY suspect (41d after last print), BZAI/DAVA/DRUG/OPHI/ZENA cadence_implausible, RR unknown, DRVN/LMNR fits_cadence.
+
+## Edge hunt (panel v3b) — 2026-12-28 — EMPTY (sweep confirmed 0 of 10)
+- Logged at 2026-12-28 18:28 UTC
+- 18:28Z Own sweep: 0 confirmed, 3 phantom (LMNR 2027-01-11, ZENA FY ends 12-31, LNAI delisting), 7 unconfirmed (RR DRUG DRVN CNTY BZAI DAVA OPHI; OPHI also below floor). 0 unpriced-searcher-v3b, 0 packs, 0 judges, panel_score.py not run (neither call); panel-history-v3b.json untouched. edge_score/V2 (before first print)/context ran, all 'no hunt'. No orders, no alpaca_trade.py call. Note published.
