@@ -19,3 +19,7 @@
 ## Stage EU — Europe ranking for 2026-12-29 — EMPTY
 - Logged at 2026-12-28 14:44 UTC
 - 14:44 UTC. Sealed for event date 2026-12-29 (Tue). Universe empty: 0 scheduled, 0 eligible, 0 hunted in all ten markets; market_closed null in all ten (UK closed today 12-28, open tomorrow). Vendor read 4,394 rows. Issuer calendars (UK RNS, EQS, Inderes, Nasdaq Nordic fincal, Euronext Oslo) read 0 for the date. Not read: Yahoo firm dates in every market ('quote endpoint failed on every batch'), pl bankier HTTP 403. ibkr_trade.py handoff refused (no edge-scores-panel.json), so no ibkr-handoff.json and the server buys nothing. One retry of the universe follows to close the Yahoo gap. Publishing to main (EARNINGS_DATA_BRANCH=main).
+
+## Stage EU — 2026-12-29 recheck, still empty
+- Logged at 2026-12-28 14:54 UTC
+- 14:54 UTC. Re-ran eu_universe.py into europe/universe-recheck-2026-12-28.json: 0 scheduled/eligible/hunted in all ten. Yahoo firm dates failed again in every market (2 of 2 tries this fire). bankier (pl) HTTP 403. No handoff. Corrected the note's vendor count to 4,572 primary rows. Published to main.
