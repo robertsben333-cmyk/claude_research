@@ -43,3 +43,7 @@
 ## Edge hunt (panel) — 6b
 - Logged at 2026-12-28 18:22 UTC
 - 18:22Z plan and open refused on live and paper: no edge-scores-panel.json (0 confirmed names). Nothing sent. Status: live equity $3,260.46, all cash; paper equity $23,464.61, all cash. Stage E's edge/ is absent, so no comparison.
+
+## Edge hunt (panel v3b) — universe and baselines
+- Logged at 2026-12-28 18:22 UTC
+- 18:22Z edge_universe.py --window failed x6 (nasdaq ReadTimeout; finnhub/fmp no key); curl --http1.1 also timed out (proxy ~30s). Substitute universe from embedded data of https://stocktwits.com/markets/calendar/2026-12-28 (After Hours): ZENA RR DRUG LNAI BZAI CNTY DAVA LMNR DRVN OPHI; 12-29 Pre-Market empty. Built independently of stage E-P's files. Baselines sealed by priced_in.py: LNAI only 1 usable bar (no tape); OPHI $0.19m/day below the $200k floor -> _below_floor. Only LMNR has an option chain (impl 9.16%). Cadence verdicts: CNTY suspect (41d after last print), BZAI/DAVA/DRUG/OPHI/ZENA cadence_implausible, RR unknown, DRVN/LMNR fits_cadence.
