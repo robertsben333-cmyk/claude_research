@@ -51,3 +51,11 @@
 ## Edge hunt (panel v3b) — 2026-12-28 — EMPTY (sweep confirmed 0 of 10)
 - Logged at 2026-12-28 18:28 UTC
 - 18:28Z Own sweep: 0 confirmed, 3 phantom (LMNR 2027-01-11, ZENA FY ends 12-31, LNAI delisting), 7 unconfirmed (RR DRUG DRVN CNTY BZAI DAVA OPHI; OPHI also below floor). 0 unpriced-searcher-v3b, 0 packs, 0 judges, panel_score.py not run (neither call); panel-history-v3b.json untouched. edge_score/V2 (before first print)/context ran, all 'no hunt'. No orders, no alpaca_trade.py call. Note published.
+
+## Holistic ensemble — 2026-12-28 — STARTED
+- Logged at 2026-12-28 18:42 UTC
+- 13:42 ET fire. pick on E-P sweep: 0 confirmed names, empty day; running scoring step only.
+
+## Holistic ensemble — scoring
+- Logged at 2026-12-28 18:42 UTC
+- Empty day (E-P sweep 0 of 10 confirmed). Resolved 0 new; 2 names/1 day in outcomes; v3=v5 sign 2/2; strong calls so far 1 (KBH short, wrong); weights equal for tomorrow.
