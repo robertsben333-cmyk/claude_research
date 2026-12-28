@@ -59,3 +59,7 @@
 ## Holistic ensemble — scoring
 - Logged at 2026-12-28 18:42 UTC
 - Empty day (E-P sweep 0 of 10 confirmed). Resolved 0 new; 2 names/1 day in outcomes; v3=v5 sign 2/2; strong calls so far 1 (KBH short, wrong); weights equal for tomorrow.
+
+## Holistic research — 2026-12-28 — STARTED
+- Logged at 2026-12-28 19:16 UTC
+- 19:16Z (14:16 ET) fire. E-P sweep confirmed 0 of 10; running pick, then learning step.
