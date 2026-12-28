@@ -31,3 +31,7 @@
 ## Edge hunt (panel v3b) — 2026-12-28 — STARTED
 - Logged at 2026-12-28 18:13 UTC
 - 18:13Z fired (13:10 ET). Plan: universe --window, seal own baselines, own edge-sweep, <=20 unpriced-searcher-v3b (<=6 per turn), score, four v3b judges, panel_score twice (E-P scale dry-run, then panel-history-v3b), note. No orders. Writes only to edge-panel-v3b/.
+
+## Edge hunt (panel) — universe and baselines
+- Logged at 2026-12-28 18:13 UTC
+- 18:13Z edge_universe.py --window failed x7 (nasdaq ReadTimeout; finnhub/fmp no key). Substitute universe from https://stocktwits.com/markets/calendar/2026-12-28 (After Hours, US): ZENA RR DRUG LNAI BZAI CNTY DAVA LMNR DRVN OPHI; 12-29 Pre-Market empty. Baselines sealed by priced_in.py: ZENA bars_failed, LNAI 1 bar (no tape); OPHI $0.19m/day below the $200k floor -> _below_floor. Only LMNR has an option chain. Step 3s ran already: live and paper each 0 positions held, nothing closed.
