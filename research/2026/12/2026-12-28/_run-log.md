@@ -11,3 +11,11 @@
 ## Stage EU — Europe researcher — STARTED
 - Logged at 2026-12-28 14:32 UTC
 - 2026-12-28T14:32:44Z fired 2026-12-28 (Mon; UK closed, Boxing Day substitute). Sealing for EVENT-DATE 2026-12-29 (Tue), pending per-market market_closed in universe.json. Plan: universe -> seal -> hunters in waves of 5 -> edge_score -> panel -> note -> IBKR handoff. Publishing to main (EARNINGS_DATA_BRANCH pinned).
+
+## Stage EU — IBKR
+- Logged at 2026-12-28 14:32 UTC
+- ibkr_trade.py mode: broker=IB Gateway on the executor's server (auth tws); cloud only hands over. Last line: would refuse: IBKR_ENVIRONMENT is None but execution_eu.environment is 'live' (expected: no gateway here). No flatten/open/check called.
+
+## Stage EU — Europe ranking for 2026-12-29 — EMPTY
+- Logged at 2026-12-28 14:44 UTC
+- 14:44 UTC. Sealed for event date 2026-12-29 (Tue). Universe empty: 0 scheduled, 0 eligible, 0 hunted in all ten markets; market_closed null in all ten (UK closed today 12-28, open tomorrow). Vendor read 4,394 rows. Issuer calendars (UK RNS, EQS, Inderes, Nasdaq Nordic fincal, Euronext Oslo) read 0 for the date. Not read: Yahoo firm dates in every market ('quote endpoint failed on every batch'), pl bankier HTTP 403. ibkr_trade.py handoff refused (no edge-scores-panel.json), so no ibkr-handoff.json and the server buys nothing. One retry of the universe follows to close the Yahoo gap. Publishing to main (EARNINGS_DATA_BRANCH=main).
