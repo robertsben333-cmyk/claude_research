@@ -23,3 +23,7 @@
 ## Stage EU — 2026-12-29 recheck, still empty
 - Logged at 2026-12-28 14:54 UTC
 - 14:54 UTC. Re-ran eu_universe.py into europe/universe-recheck-2026-12-28.json: 0 scheduled/eligible/hunted in all ten. Yahoo firm dates failed again in every market (2 of 2 tries this fire). bankier (pl) HTTP 403. No handoff. Corrected the note's vendor count to 4,572 primary rows. Published to main.
+
+## Edge hunt (panel) — 2026-12-28 — STARTED
+- Logged at 2026-12-28 18:07 UTC
+- 18:07Z fired. Plan: universe --window, seal baselines, sweep, <=20 unpriced-searchers, step 3s flatten live then paper, score, four-judge panel, note, step 6b buy live then paper. Writes only to edge-panel/.
