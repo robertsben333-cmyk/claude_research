@@ -27,3 +27,7 @@
 ## Edge hunt (panel) — 2026-12-28 — STARTED
 - Logged at 2026-12-28 18:07 UTC
 - 18:07Z fired. Plan: universe --window, seal baselines, sweep, <=20 unpriced-searchers, step 3s flatten live then paper, score, four-judge panel, note, step 6b buy live then paper. Writes only to edge-panel/.
+
+## Edge hunt (panel v3b) — 2026-12-28 — STARTED
+- Logged at 2026-12-28 18:13 UTC
+- 18:13Z fired (13:10 ET). Plan: universe --window, seal own baselines, own edge-sweep, <=20 unpriced-searcher-v3b (<=6 per turn), score, four v3b judges, panel_score twice (E-P scale dry-run, then panel-history-v3b), note. No orders. Writes only to edge-panel-v3b/.
