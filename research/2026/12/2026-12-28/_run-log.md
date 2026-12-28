@@ -63,3 +63,7 @@
 ## Holistic research — 2026-12-28 — STARTED
 - Logged at 2026-12-28 19:16 UTC
 - 19:16Z (14:16 ET) fire. E-P sweep confirmed 0 of 10; running pick, then learning step.
+
+## Holistic research — learning step
+- Logged at 2026-12-28 19:17 UTC
+- Empty day (0 names). Resolved 0 new, 8 pending. Gate OPEN: hp.v5 89 names/12 days (needs 30/3); no drift alarm (60 pairs, diff -0.01, t -1.6). Reflector: keep (no new resolutions since 12-24 review). Tomorrow: hp.v5.
