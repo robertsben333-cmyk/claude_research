@@ -35,3 +35,7 @@
 ## Edge hunt (panel) — 6b buy
 - Logged at 2026-12-29 18:30 UTC
 - 18:30Z Live: AVXL long 2295 sh filled @ 0.71 ($1,630, 50% of $3,260 equity). Paper: AVXL long 16522 sh filled @ 0.7101 ($11,732, 50% of $23,465). YRD (100 short) dropped on both: not shortable at Alpaca. Top-up enabled, 1 strong tradable name, no 70-79 candidates, so the other 50% stays cash on both accounts. No unfilled entries. Shadow ledger not run (by design).
+
+## Holistic ensemble — 2026-12-29 — STARTED
+- Logged at 2026-12-29 18:41 UTC
+- 13:41 ET fire; pick from E-P sweep, 5 members per name, collect by 15:45 ET, then score.
