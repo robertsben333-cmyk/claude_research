@@ -31,3 +31,7 @@
 ## Edge hunt (panel) — panel and note
 - Logged at 2026-12-29 18:29 UTC
 - 18:29Z 4/4 judges ran on pinned agents (opus5, opus55, sonnet55, fable51), full coverage. Selected: YRD 100 short (k=4), AVXL 90 long (k=4). YRD not lendable at Alpaca on the assets snapshot and thin ($0.32m/day). Stage E edge/ absent, so no comparison. Note: edge-panel/edge-note.md.
+
+## Edge hunt (panel) — 6b buy
+- Logged at 2026-12-29 18:30 UTC
+- 18:30Z Live: AVXL long 2295 sh filled @ 0.71 ($1,630, 50% of $3,260 equity). Paper: AVXL long 16522 sh filled @ 0.7101 ($11,732, 50% of $23,465). YRD (100 short) dropped on both: not shortable at Alpaca. Top-up enabled, 1 strong tradable name, no 70-79 candidates, so the other 50% stays cash on both accounts. No unfilled entries. Shadow ledger not run (by design).
