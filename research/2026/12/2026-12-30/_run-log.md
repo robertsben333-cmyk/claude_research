@@ -11,3 +11,7 @@
 ## Stage EU — universe and baselines
 - Logged at 2026-12-29 14:42 UTC
 - eu_universe.py --date 2026-12-30: 4 scheduled, 2 eligible, 2 hunted (uk 1 ENET via rns; de 1 GXI via eqs_events). selection.method 'all 2 eligible names (at or under the cap)'. Both session_unresolved (bmo default). Yahoo firm dates unavailable in all ten markets; bankier (pl) HTTP 403. Baselines sealed 14:42Z on intraday spot.
+
+## Stage EU — wave 1 STARTED
+- Logged at 2026-12-29 14:43 UTC
+- 2 hunters launched 14:43Z: GXI (unpriced-hunter-de), ENET (unpriced-hunter-uk). provenance.json stamped without --orchestrator-model (get_session not callable here).
