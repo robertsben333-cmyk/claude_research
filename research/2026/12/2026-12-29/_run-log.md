@@ -27,3 +27,7 @@
 ## Edge hunt (panel) — panel STARTED
 - Logged at 2026-12-29 18:26 UTC
 - 18:26Z 2 packs (AVXL, YRD), four judges. edge_score: YRD -6.50 clears the 2.8 floor, AVXL +1.00 does not. V2 written (before the first print).
+
+## Edge hunt (panel) — panel and note
+- Logged at 2026-12-29 18:29 UTC
+- 18:29Z 4/4 judges ran on pinned agents (opus5, opus55, sonnet55, fable51), full coverage. Selected: YRD 100 short (k=4), AVXL 90 long (k=4). YRD not lendable at Alpaca on the assets snapshot and thin ($0.32m/day). Stage E edge/ absent, so no comparison. Note: edge-panel/edge-note.md.
