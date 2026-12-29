@@ -1,6 +1,6 @@
 # Stage H-ENS evaluation
 
-Generated 2026-12-28T18:42:51+00:00; aggregation ens.v1; 2 resolved names over 1 run days.
+Generated 2026-12-29T18:50:44+00:00; aggregation ens.v1; 2 resolved names over 1 run days.
 
 Below about 30 names per group these numbers are noise; strong calls need about 20 before a hit rate says anything.
 

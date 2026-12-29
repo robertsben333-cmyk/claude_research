@@ -10,3 +10,15 @@ Window: entry at today's close; amc out at the next open, bmo out at 13:00 ET on
 | AVXL | amc | 35.0 | up | 5/5 | 54 | 54 | 56 | 57 | 53 |  |
 
 This is a forecasting exercise over public information, not investment advice.
+
+## Comparison with stage H and stage E-P (written after the views were published, 18:52 UTC)
+
+| ticker | ens pct | side | agree | stage H evolving p_up | stage H control p_up | E-P panel_pct_signed | E-P selected |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| YRD | 94.5 | down | 5/5 | not yet published | not yet published | -99.9 | yes |
+| AVXL | 35.0 | up | 5/5 | not yet published | not yet published | +90.1 | yes |
+
+- Ensemble and E-P agree in sign on both names; no disagreement line needed.
+- Stage H fires at 14:15 ET and had not published `edge-holistic/` when this table was written, so the hp.v5/hp.v1 reproducibility check against stage H's two arms is not possible today.
+
+This is a forecasting exercise over public information, not investment advice.
