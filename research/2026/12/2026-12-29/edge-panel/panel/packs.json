@@ -1,0 +1,565 @@
+[
+ {
+  "id": "us/2026-12-29/AVXL",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "AVXL",
+   "event_date": "2026-12-29",
+   "session": "amc",
+   "as_of_utc": "2026-12-29T18:11:26+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-12-29",
+    "spot": 0.7195,
+    "run_up_5d_pct": 26.23,
+    "run_up_20d_pct": -32.12,
+    "pct_from_52w_high": -86.42,
+    "pct_from_52w_low": 35.5,
+    "realised_vol_20d_annualised_pct": 146.2,
+    "avg_volume_20d": 2153002
+   },
+   "cik": "0001314052",
+   "history": {
+    "moves": [
+     {
+      "event_date": "2026-08-25",
+      "session": "bmo",
+      "move_pct": 14.47
+     },
+     {
+      "event_date": "2026-07-30",
+      "session": "bmo",
+      "move_pct": 8.43
+     },
+     {
+      "event_date": "2026-02-09",
+      "session": "bmo",
+      "move_pct": 6.1
+     },
+     {
+      "event_date": "2025-11-25",
+      "session": "bmo",
+      "move_pct": 12.34
+     }
+    ],
+    "n": 4,
+    "basis": "8-K item 2.02 acceptance times (exact)",
+    "median_abs_move_pct": 10.38,
+    "max_abs_move_pct": 14.47,
+    "up_count": 4,
+    "session_conflicts": 0
+   },
+   "event_plausibility": {
+    "days_since_last_print": 126,
+    "median_gap_days": 76,
+    "ratio": 1.66,
+    "last_print": "2026-08-25",
+    "verdict": "fits_cadence",
+    "reason": "126 days since the last print against a 76-day cadence"
+   },
+   "options": {
+    "status": "ok",
+    "expiry": "2027-01-15",
+    "days_to_expiry": 17,
+    "atm_strike": 1.0,
+    "atm_iv_pct": 217.2,
+    "straddle_implied_move_pct": 55.59,
+    "event_implied_move_pct": 49.34,
+    "event_implied_move_basis": "55.59% straddle over 17 calendar days less 32.09% of ordinary 20d-realised movement, subtracted in variance",
+    "skew_25d_vol_points": null,
+    "skew_note": "IV(25d put) - IV(25d call). Positive = the market is paying more for downside protection than for upside.",
+    "put_call_open_interest_ratio": 0.02,
+    "total_open_interest": 21809,
+    "atm_spread_frac_of_mid": 0.667,
+    "warnings": [
+     "ATM bid-ask spread 67% of mid; implied move is indicative only"
+    ]
+   },
+   "deadband_pct": 5.19,
+   "deadband_basis": "half the median of 4 prior reactions, floored at 1.5%",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": 49.34,
+   "expected_move_basis": "option straddle net of ordinary vol, front expiry",
+   "baseline_quality": {
+    "options_usable": true,
+    "history_events": 4,
+    "history_usable": 4,
+    "event_plausibility": "fits_cadence",
+    "priced_direction_available": false,
+    "tier": "full",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "Q4 FY26 EPS consensus -$0.11 (Benzinga https://kr.benzinga.com/quote/AVXL/earnings-forecasts and Unusual Whales https://unusualwhales.com/news/anavex-earnings-preview-implied-move-2026-12-29; two sources agree). There is no revenue and no company guide beyond cash runway 'into mid-to-late fiscal 2028' (https://finviz.com/news/385201/anavex-life-sciences-reports-third-fiscal-quarter-2026-financial-results-and-business-update). The stock does not trade on EPS; the effective bar is the cash balance, the runway reiteration and the clinical and regulatory content.",
+   "positioning_check": "FINRA short interest was 11,653,002 shares with 4.94 days to cover at the 2026-12-15 settlement (https://www.merlintrader.com/anavex-avxl-stock-hub/), down from 13.56M and 7.0 days at 2026-11-30 (https://massive.com/quote/avxl.md). That is about 12.6% of the 92.7M shares outstanding (10-Q, 2026-08-28), a moderately crowded short that is covering. The baseline has no skew (skew_25d null). Put/call OI ratio is 0.02, so open interest is almost entirely calls (retail upside speculation). The ATM spread is 67% of mid, so the 49-55% implied move is indicative only; Unusual Whales quotes 42.8%. Run-up is +26% over 5 days on the +29% day of 12-23 (date notice), then -7.5% on 12-28 and about -3% on 12-29. The stock is -32% over 20 days and -86% from its 52-week high. It left the Russell 3000E in mid-December.",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "AVXL.json",
+    "text": "Cash was $118.3M at 2026-06-30, with nine-month operating cash burn of only $20.7M (about $6.9M a quarter). Even with proxy-contest and legal costs in the September quarter (estimate $9-13M), cash at 2026-09-30 should be roughly $105-110M, or $1.13-1.19 a share. That compares with a $0.72 spot and a market cap of about $67M, so cash is about 1.6x the equity value. The release will print the audited 9-30 figure.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-30",
+    "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001167/e7886_10-q.htm",
+    "source_date": "2026-08-28",
+    "reaction_history_on_this_line": "Cash and runway were reiterated on 07-30 (+8.43%) and 08-25 (+14.47%), but those releases bundled clinical news, so cash alone has never been isolated.",
+    "why_not_priced": "Mostly priced: the June cash figure is public and the stock already trades at about 0.6x cash, which is a discount for the burn, governance and litigation. If the market fully trusted the cash, the stock would not sit at 0.6x it. A clean audited 9-30 number plus a reiterated runway narrows that discount only slightly.",
+    "independence": "Preliminary Q2 release: cash $127.4M at 3-31, Q2 opex $6.5M (https://finviz.com/news/374934/anavex-life-sciences-reports-preliminary-second-quarter-2026-financial-results-and-provides-business-update). Different document, same company series.",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "AVXL.json",
+    "text": "The FDA granted a formal meeting in November 2026 on adding pediatric patients to the FDA-aligned adult Phase 3 Rett protocol (ANAVEX2-73-RS-005, about 170 participants). As of 2026-12-28 no outcome had been disclosed. The FDA's official minutes typically arrive within about 30 days, so this release or call is the first likely place for the outcome. A yes (expanded label population) is upside; 'run a separate pediatric study' is mildly negative. The sign is unknown, with a slight lean to a favourable framing.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-30",
+    "source": "https://finviz.com/news/404794/anavex-provides-corporate-update-announces-completion-of-clinical-conduct-of-adme-and-ddi-clinical-studies",
+    "source_date": "2026-10-20",
+    "reaction_history_on_this_line": "Regulatory content has been the move driver: +14.47% on 2026-08-25 (release carried the Rett meeting request), +8.43% on 2026-07-30. The 2026-03-25 EU withdrawal fell about 35%. Rett-specific surprises have not been isolated in a print.",
+    "why_not_priced": "The outcome is not public, so it cannot be priced. Only anticipation is in the price (the +29% on 12-23). If a positive outcome were priced the stock would hold the 12-23 spike, but it has given back about 10%.",
+    "independence": "Merlintrader timeline confirms the meeting was held in November and the outcome was unreported as of 12-28 (https://www.merlintrader.com/anavex-avxl-stock-hub/).",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "AVXL.json",
+    "text": "All four prints in the baseline were up days: +12.34% (2025-11-25), +6.10% (2026-02-09), +8.43% (2026-07-30) and +14.47% (2026-08-25). Both prints under the current CEO Kellmeyer (interim from May, permanent from November) were up 8-14%. Unusual Whales gives an average first-session move of 8.3% over the last 12 reports, with a largest gain of +29.5% and largest drop of -10.0%. Call-dominated open interest (put/call 0.02) and covering shorts (13.56M to 11.65M) point the same way.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-30",
+    "source": "https://unusualwhales.com/news/anavex-earnings-preview-implied-move-2026-12-29",
+    "source_date": "2026-12-29",
+    "reaction_history_on_this_line": "This finding is the reaction history: 4 of 4 up in the baseline, and over 12 prints the largest move up (+29.5%) is about 3x the largest move down (-10.0%).",
+    "why_not_priced": "Partly priced: the +29% on the 12-22 date notice is retail front-running the pattern. The 12-28/12-29 give-back (-7.5%, -3%) shows the anticipation has faded somewhat into the print.",
+    "independence": "The baseline's own 8-K-timed history (4 of 4 up) and the StockTitan price record of the 12-23 spike (https://www.stocktitan.net/news/AVXL/anavex-life-sciences-to-report-fiscal-fourth-quarter-and-full-year-u2m0vex13yyb.html).",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "AVXL.json",
+    "text": "The FY2026 10-K is due today (90-day deadline for a non-accelerated filer with a 9-30 year end, and no NT 10-K is on EDGAR). Under the 10-Q, once the 10-K is filed the company 'will be unable to make sales under the 2025 Sales Agreement', which leaves $103.2M of TD ATM capacity unusable, and it cannot use any S-3 for 12 months. Asked what the money buys: nothing is being raised now. The ATM overhang on a $0.72 stock disappears, but access to capital for an Alzheimer's Phase 3 that the company says needs 'substantial additional capital' is constrained. With cash at about 1.6x market cap, the overhang removal outweighs the constraint inside the window.",
+    "lands_on": "financing",
+    "leg": null,
+    "resolves_by": "2026-12-30",
+    "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001167/e7886_10-q.htm",
+    "source_date": "2026-08-28",
+    "reaction_history_on_this_line": "No isolated history. The loss of S-3 eligibility was disclosed 2026-08-28, and the stock fell on 08-31 (cited in the class action), but the 10-K/A with the adverse ICFR opinion came the same day.",
+    "why_not_priced": "Known since August, but its effective date is this filing. A market fully pricing the end of the overhang would not have needed shorts at 12.6% of shares; that short interest partly rests on dilution risk that ends with the filing.",
+    "independence": "Same fact on the Merlintrader timeline (https://www.merlintrader.com/anavex-avxl-stock-hub/). That is a secondary reading of the same 10-Q, so not independent.",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "AVXL.json",
+    "text": "The 09-24 contested election counted as a change in control under the 2015, 2019 and 2022 plans and accelerated all unvested awards. The 10-Q shows only about $1.2M of unrecognized stock comp left, so the Q4 charge is about $1.2M. Add proxy-contest and litigation G&A, and the Q4 GAAP loss is likely around or slightly worse than the -$0.11 consensus (estimate -$0.11 to -$0.14).",
+    "lands_on": "one_off",
+    "leg": null,
+    "resolves_by": "2026-12-30",
+    "source": "https://www.panabee.com/news/anavex-defeats-pvg-proxy-challenge-board-change-triggers-equity-vesting",
+    "source_date": "2026-09-28",
+    "reaction_history_on_this_line": "EPS has not driven the reaction: Q3 FY26 'beat' $0.08 against -$0.08 purely on stock-comp reversals, and the +14.47% move was attributed to pipeline content.",
+    "why_not_priced": "Non-cash and small, and the market does not trade AVXL on EPS. If it mattered, a GAAP miss would already show in estimate revisions, and none is visible.",
+    "independence": "The $1.2M unrecognized comp figure is from the 10-Q (https://www.sec.gov/Archives/edgar/data/1314052/000173112226001167/e7886_10-q.htm). The change-in-control trigger is in the 2026-09-28 8-K.",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "AVXL.json",
+    "text": "The material weakness (control environment, regulatory information concentrated with the former CEO) existed at every quarter-end through 2026-06-30. The 10-Q says remediation must operate 'for a sufficient period' and be tested. A second consecutive adverse ICFR opinion in the FY2026 10-K is therefore likely, and it feeds the pending S.D.N.Y. class action (Kurey v. Anavex, 1:26-cv-08567), which rests on control misstatements.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-30",
+    "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001167/e7886_10-q.htm",
+    "source_date": "2026-08-28",
+    "reaction_history_on_this_line": "The 08-31 decline after the 10-K/A with the adverse opinion was cited in the class action. The size is not sourced.",
+    "why_not_priced": "Largely priced as known governance discount. Only a surprise (a new restatement, or a qualification beyond ICFR) would move it, and nothing points to one.",
+    "independence": "Class action allegations (https://openclassactions.com/lawsuits/anavex-life-sciences-securities-class-action.php). Shares the underlying 10-K/A fact.",
+    "i": 5
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "AVXL.json",
+    "text": "The print lands in tax-loss-selling season (window 12-29/12-30, before 12-31) on a stock down 79% year to date and removed from the Russell 3000E in mid-December. That is persistent supply into year-end that can cap a positive reaction. This is a proxy, not company-confirmed.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-30",
+    "source": "https://unusualwhales.com/news/anavex-earnings-preview-implied-move-2026-12-29",
+    "source_date": "2026-12-29",
+    "reaction_history_on_this_line": "No prior December print under these conditions. The 2025-11-25 print (+12.34%) came before tax-loss season.",
+    "why_not_priced": "Seasonal supply is a flow, not information. The 12-28/12-29 give-back after the spike is consistent with it.",
+    "independence": "Russell 3000E removal per the sweep and the search summary of the GlobeNewswire coverage (https://www.globenewswire.com/news-release/2026/12/22/3426430/29248/en/anavex-life-sciences-to-report-fiscal-fourth-quarter-and-full-year-2026-results-and-host-conference-call-on-tuesday-december-29-2026.html). This is a proxy.",
+    "i": 6
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "AVXL.json",
+    "text": "Litigation keeps growing: a second S.D.N.Y. derivative suit (1:26-cv-11378) was filed 2026-12-24, after an earlier one on 10-21. The former CEO's AAA arbitration seeks severance, equity acceleration and defamation damages, and his NY suit names four directors. The 10-K contingencies note is the first place an accrual or a range could appear (the 10-Q said the loss could not be estimated).",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-30",
+    "source": "https://www.merlintrader.com/anavex-avxl-stock-hub/",
+    "source_date": "2026-12-28",
+    "reaction_history_on_this_line": "No isolated history.",
+    "why_not_priced": "The filings are public, but the size of any accrual is not. If a large accrual were expected, the discount to cash would be wider than about 40%.",
+    "independence": "The 10-Q contingencies note (https://www.sec.gov/Archives/edgar/data/1314052/000173112226001167/e7886_10-q.htm).",
+    "i": 7
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "AVXL.json",
+    "text": "On 2026-10-28 three directors resigned citing strategic differences, among them chair Jiong Ma ('views about the Company's strategic direction are not fully aligned with those of the Board and management'). The board is now 4 of 5 seats, with an independent search under way. The call is the first full post-reconstitution strategy statement. It could re-prioritise (Rett/Fragile X over the capital-heavy Alzheimer's Phase 3) and change runway guidance. Sign uncertain, and the governance overhang leans slightly negative.",
+    "lands_on": "guidance",
+    "leg": null,
+    "resolves_by": "2026-12-30",
+    "source": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001392/e8035_8k.htm",
+    "source_date": "2026-11-02",
+    "reaction_history_on_this_line": "No price reaction to the 11-02 8-K is sourced.",
+    "why_not_priced": "The content of the 'strategic direction' disagreement was never disclosed. The market cannot price a strategy it has not been told.",
+    "independence": "Merlintrader timeline notes heavy votes against Ma and van der Velden on 09-24 (https://www.merlintrader.com/anavex-avxl-stock-hub/).",
+    "i": 8
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "AVXL.json",
+    "text": "Nasdaq $1 minimum bid: 18+ consecutive closes below $1 through 12-24, with the 30th business day around 2027-01-13. A deficiency notice, or a reverse split to cure it, would come after the window.",
+    "resolves_by": "2027-01-13",
+    "source": "https://www.merlintrader.com/anavex-avxl-stock-hub/",
+    "i": 9
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "AVXL.json",
+    "text": "FDA 'collaborative approach' Type C feedback on Alzheimer's (2026-01-06 release)",
+    "source": "https://www.biospace.com/press-releases/anavex-life-sciences-receives-fda-feedback-on-alzheimers-disease-program",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 10
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "AVXL.json",
+    "text": "PVG activist campaign and a possible renewed challenge",
+    "source": "https://briefglance.com/articles/anavex-under-siege-an-activists-bid-to-overhaul-the-biotechs-future",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 11
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "AVXL.json",
+    "text": "Any public disclosure of the outcome of the November 2026 FDA pediatric Rett meeting (company news page, search): none through 12-28",
+    "i": 12
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "AVXL.json",
+    "text": "EDGAR after 2026-11-06: no 8-K, no NT 10-K and no 10-K yet as of the fetch on 12-29",
+    "i": 13
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "AVXL.json",
+    "text": "Company news page after 11-03: only the 12-22 date notice",
+    "i": 14
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "AVXL.json",
+    "text": "Alzheimer's Phase 3 FDA meeting date: none disclosed after the October update",
+    "i": 15
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "AVXL.json",
+    "text": "Rett Phase 3 first-patient or Fragile X Phase 2a start dates: 'start-up activities underway' only",
+    "i": 16
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "AVXL.json",
+    "text": "December 2026 Stocktwits or retail sentiment coverage: none found",
+    "i": 17
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "AVXL.json",
+    "text": "Lead-plaintiff appointment in Kurey v. Anavex: not found",
+    "i": 18
+   }
+  ]
+ },
+ {
+  "id": "us/2026-12-29/YRD",
+  "hunter_definition": ".claude/agents/unpriced-hunter.md",
+  "lessons_file": "researcher_us/LESSONS.md",
+  "baseline": {
+   "ticker": "YRD",
+   "event_date": "2026-12-30",
+   "session": "bmo",
+   "as_of_utc": "2026-12-29T18:10:43+00:00",
+   "options_as_of_valid": true,
+   "sources": [
+    "yahoo chart v8 daily bars",
+    "yahoo options v7 front expiry (cookie+crumb)",
+    "sec edgar submissions api, 8-K item 2.02 acceptance times"
+   ],
+   "tape": {
+    "last_close_date": "2026-12-29",
+    "spot": 0.4426,
+    "run_up_5d_pct": 42.77,
+    "run_up_20d_pct": 48.03,
+    "pct_from_52w_high": -89.66,
+    "pct_from_52w_low": 80.65,
+    "realised_vol_20d_annualised_pct": 191.3,
+    "avg_volume_20d": 720208
+   },
+   "cik": "0001631761",
+   "history": {
+    "moves": [],
+    "n": 0,
+    "basis": "foreign private issuer: its 6-K exhibits are on www.sec.gov and SEC_USER_AGENT is not set to a User-Agent with a contact address, and www.sec.gov refuses requests without one (403), so its earnings dates were not looked for",
+    "median_abs_move_pct": null,
+    "max_abs_move_pct": null,
+    "up_count": 0,
+    "session_conflicts": 0
+   },
+   "event_plausibility": {
+    "verdict": "unknown",
+    "reason": "fewer than 3 prior prints to infer a cadence from"
+   },
+   "options": {
+    "status": "unusable_chain",
+    "expiry": "2027-01-15",
+    "days_to_expiry": 17,
+    "atm_strike": 0.5,
+    "atm_iv_pct": 684.4,
+    "straddle_implied_move_pct": null,
+    "event_implied_move_pct": null,
+    "event_implied_move_basis": "straddle taken as-is (no vol anchor to net off)",
+    "skew_25d_vol_points": null,
+    "skew_note": "IV(25d put) - IV(25d call). Positive = the market is paying more for downside protection than for upside.",
+    "put_call_open_interest_ratio": 1.0,
+    "total_open_interest": 2,
+    "atm_spread_frac_of_mid": 1.75,
+    "warnings": [
+     "ATM bid-ask spread 175% of mid; too wide to mean anything"
+    ]
+   },
+   "deadband_pct": 12.05,
+   "deadband_basis": "one day at 20d realised vol (no earnings history on EDGAR)",
+   "deadband_note": "A realised move inside this band is scored as no-direction rather than as a miss.",
+   "expected_move_pct": null,
+   "expected_move_basis": "median historical reaction (no usable option chain)",
+   "baseline_quality": {
+    "options_usable": false,
+    "history_events": 0,
+    "history_usable": 0,
+    "event_plausibility": "unknown",
+    "priced_direction_available": false,
+    "tier": "thin",
+    "note": "thin means there is no reliable statement of what the market priced, so a confident call on this name cannot be justified by the baseline."
+   },
+   "status": "ok"
+  },
+  "first_hunter_context": {
+   "bar": "No sell-side bar. TipRanks shows a Q3 2026 EPS 'consensus' based on 0 analysts (https://www.tipranks.com/stocks/MX:YRDN/earnings), and the company gave no Q3 guidance on the Q2 call (https://www.webull.com/news/15667717801772032). The working bar is the prior quarter, which is the line the stock traded on in Q2: Q2 2026 revenue RMB890.0M, net loss RMB449.6M, loans facilitated RMB6.3B, cash RMB1,696.7M (https://www.sec.gov/Archives/edgar/data/0001631761/000121390026104849/ea030683601ex99-1.htm, 2026-09-30). print_vs_bar_pct is my estimate of Q3 revenue against the Q2 RMB890.0M level, not against a consensus. Every finding is capped small because the bar is unsourced.",
+   "positioning_check": "Short interest about 583.4K ADS, 5.1 days to cover, FINRA settlement 2026-11-13, per curvedtrading via the sweep (https://curvedtrading.com/stocks/yrd/short-interest/; the page returned 403 to me, so this is unverified). Earlier 2026 Equibles snapshot: about 0.1% of float, 2.1 days (https://equibles.com/stocks/yrd/shortinterest). Holdings: about 87.5M ADS outstanding, derived from 174,976,922 weighted shares at 2 shares per ADS in the Q2 release. Tang's CreditEase controls about 82%, so the float is roughly 16M ADS and 583K short is roughly 3-4% of float. Not a crowded short. No usable options: the chain is unusable (175% ATM spread, total OI 2), so there is no skew and no implied move. Tape: spot $0.4426, +42.8% over 5 days and +48% over 20 days into the print, 89.7% below the 52-week high, 20-day realised vol 191%.",
+   "already_public": null,
+   "new_in_release": null,
+   "session_check": null
+  },
+  "evidence": [
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "YRD.json",
+    "text": "At 2026-06-30 Yiren carried RMB2,005.4M (US$295.6M) of amounts due from related parties, about 7.6x its roughly US$39M market cap, after booking a provision on 'certain related-party loan receivables' that lifted the allowance line from RMB176.4M (Q1) to RMB502.8M (Q2). Afterwards the controlling shareholder's group CreditEase said (2026-10-11 apology letter) that it 'may be insolvent', and founder/CEO Ning Tang was placed under criminal compulsory measures (2026-10-12). On 2026-10-14 the company said it 'is still assessing any further financial impact' on related-party loans. Q3 (to 2026-09-30, reported three months late) is the first release after those events, so a further related-party credit-loss provision, possibly large relative to Q2's RMB449.6M net loss, is likely to land in the reported quarter.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-30",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001631761/000121390026104849/ea030683601ex99-1.htm",
+    "source_date": "2026-09-30",
+    "reaction_history_on_this_line": "Large provisions drove the Q4 2025 print (2026-03-19). The net loss of RMB882.2M came on 'large upfront provisions', and the stock fell about 17% premarket (https://tickeron.com/blogs/why-is-yiren-digital-yrd-stock-down-17-today-11943/), with Benzinga showing -44.8% on the day (https://www.benzinga.com/quote/YRD/charts). Q2 2026, which carried the first related-party provision but a narrower QoQ loss, rose about 6.1% premarket (https://finviz.com/news/397086/yiren-digital-shares-rise-61-as-second-quarter-loss-narrows). The CEO-detention news itself fell 44% on 2026-10-12 and rebounded about 39-50% on 2026-10-14 after the 'no guarantees, RMB1.7B cash' update.",
+    "why_not_priced": "The size of any Q3 provision is not quantified anywhere. The company has only said it is 'still assessing'. Partly priced: the ADS trades near 4% of Q2 book equity (RMB6,851.5M) and well below Q2 cash, which is consistent with the market already writing off most related-party assets. Had the market fully priced a multi-billion-RMB provision, the stock would not have run +43% in the five days into the print on nothing but a date notice. The size is held down because the cheapness implies much of this is in.",
+    "independence": "This finding and the 2026-10-14 'Further Update on Operations' release (https://finviz.com/news/402196/yiren-digital-provides-further-update-on-operations) are both company documents. Independent: CreditEase's 2026-10-11 'may be insolvent' letter and the police notice, reported by Southern Metropolis (https://m.mp.oeeee.com/a/BAAFRD0000202610121680943.html) and Eastmoney (https://finance.eastmoney.com/a/202610123892527881.html). The release is also late: Dec 30 versus Nov 25 for Q3 2025 (https://www.barchart.com/story/news/36174902/yiren-digital-to-report-third-quarter-2025-financial-results-on-november-25-2025), though Q1 and Q2 2026 were also about a month late.",
+    "i": 0
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "YRD.json",
+    "text": "Peers that reported Q3 2026 after Yiren last spoke show a sector-wide collapse in Q3 volume and worsening credit. X Financial (2026-11-27): originations RMB4.35B, down 62.6% QoQ, revenue down 22.4% QoQ, 31-60 day delinquency 2.40% versus 1.73%, swing to a RMB160M loss. LexinFintech (2026-12-03/04): originations down about 78% QoQ, 90+ day delinquency 4.9% versus 3.6%, RMB596M loss, early delinquencies worse again in Oct-Nov. Yiren's Q2 volume already fell 29% QoQ while revenue held at -3% QoQ, so Q3 revenue (against Q2's RMB890.0M) and the improving-delinquency story it traded up on in Q2 are both at risk. Q3 revenue estimated about 10-25% lower QoQ.",
+    "lands_on": "reported_quarter",
+    "leg": null,
+    "resolves_by": "2026-12-30",
+    "source": "https://www.panabee.com/news/x-financial-earnings-q3-2026",
+    "source_date": "2026-11-27",
+    "reaction_history_on_this_line": "Q2 2026: about +6.1% premarket on a 9% narrower QoQ net loss and lower 31-90 day delinquencies, despite revenue -46% YoY (https://finviz.com/news/397086/yiren-digital-shares-rise-61-as-second-quarter-loss-narrows). Q1 2026: about +0.45% premarket on a narrower loss versus Q4 (https://www.rttnews.com/3662687/yiren-digital-posts-loss-in-q1.aspx). Q4 2025: -17% to -45% on a revenue miss against its own guide and a 40% QoQ volume drop.",
+    "why_not_priced": "YRD has no analyst coverage to carry peer read-across into an estimate. If the peer data had been priced, the stock would not have rallied 43% in five days into a print where the Q2 template (narrowing loss, better delinquency) is the bull case. Offsets reduce the size: contingent-liability provisions fell from RMB1,110M (Q4) to 632M (Q1) to 233M (Q2) as the book shrank 30% QoQ, so the credit-cost line could keep falling even with lower revenue. Sized as a proxy.",
+    "independence": "Lexin Q3 2026 is a second peer from a separate document: https://www.panabee.com/news/lexinfintech-earnings-q3-2026 (2026-12-04). Both panabee pages are AI-generated summaries of the peers' releases, so these are proxies, not Yiren numbers.",
+    "i": 1
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "YRD.json",
+    "text": "Q3 should carry a fair-value gain on Yiren's Ethereum holding. On the Q2 call (2026-09-30) the CFO said that if ETH held 'at this level' through quarter end 'we would expect to recognize substantial fair value gains in the third quarter', against a Q2 fair-value loss of RMB97.8M. ETH rose about 70-71% in Q3 2026 to close near $2,685-2,690 on 2026-09-30. This is a below-operating-income one-off with no path to guidance, but it offsets part of the headline loss.",
+    "lands_on": "one_off",
+    "leg": null,
+    "resolves_by": "2026-12-30",
+    "source": "https://www.webull.com/news/15667717801772032",
+    "source_date": "2026-09-30",
+    "reaction_history_on_this_line": "No prior print turned on the ETH line. The Q2 RMB97.8M fair-value loss came in a print that rose about 6% premarket.",
+    "why_not_priced": "Management flagged it on the call, so the direction is public. The size is not, because the holding size is undisclosed. A headline-loss reader may not net it out, so it partly cushions the reported net loss line.",
+    "independence": "The ETH Q3 move is from a separate source: https://cryptoticker.io/en/ethereum-quarterly-result-record-level/ and https://coincentral.com/ethereum-eth-price-best-quarter-in-five-years-ends-with-a-71-gain-whats-next/.",
+    "i": 2
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "YRD.json",
+    "text": "The US$20M buyback authorized 2026-07-02 (up to 10% of shares, 12 months) was reaffirmed on 2026-10-14 with 'sufficient resources'. US$20M is about half the current roughly US$39M market cap, and more than the value of the roughly 16M-ADS free float at $0.44. No repurchases were made through 2026-06-30 (treasury stock unchanged at RMB170.7M). The Q3 release is the first document that would show any Q3 execution, and it may update execution through December.",
+    "lands_on": "capital_return",
+    "leg": null,
+    "resolves_by": "2026-12-30",
+    "source": "https://finviz.com/news/402196/yiren-digital-provides-further-update-on-operations",
+    "source_date": "2026-10-14",
+    "reaction_history_on_this_line": "The buyback announcement on 2026-07-02 drove a premarket surge (https://stocktwits.com/news-articles/Markets/Equity/why-is-yrd-stock-surging-today-july-2-2026/cZme1iHR7SB). The 2026-10-14 reaffirmation, together with the cash and no-guarantee statement, coincided with a 39-50% rebound (https://tickeron.com/blogs/why-is-yiren-digital-yrd-stock-up-39-13-today-19070/).",
+    "why_not_priced": "Execution is undisclosed. Had the market believed US$20M of buying was coming against a US$39M cap, the ADS would not trade at about 16% of Q2 cash per ADS. Cuts the other way: Q2 operating cash burn of RMB1,029M could leave Q3 cash much lower, and the release may show no buying at all.",
+    "independence": "The Q2 release and the call (https://www.sec.gov/Archives/edgar/data/0001631761/000121390026104849/ea030683601ex99-1.htm) confirm the authorization and that nothing was bought through June. It is the same company, so not independent on execution.",
+    "i": 3
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "YRD.json",
+    "text": "The RMB1,450M (US$213.7M) prepayment to 'a related party under common control' for a proposed acquisition was taken out of related-party receivables and deducted from equity at 2026-06-30. The company said it 'targets to close the acquisition during 2026, subject to regulatory approval'. The Q2 call separately described a warrant exercise for a controlling stake in an AI role-play platform (about 3.8M users). With 2026 ending two days after the print and the counterparty group possibly insolvent, the Q3 release must say whether the deal closed, was extended or was terminated, and whether any refund is collectible.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-30",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001631761/000121390026104849/ea030683601ex99-1.htm",
+    "source_date": "2026-09-30",
+    "reaction_history_on_this_line": "No prior print turned on this line. The plaintiffs' class action (class period 2026-04-29 to 2026-10-13) centres on undisclosed credit risk in amounts owed by CreditEase affiliates.",
+    "why_not_priced": "No update has been published since September. Because the item already sits as a deduction from equity, a write-off may not hit the P&L. A refund (US$214M, about 5x market cap) would be strongly positive, and a disclosure that the money is gone would confirm tunnelling fears. The skew is mildly negative given the counterparty's stated likely insolvency.",
+    "independence": "The CEO's description of the warrant exercise is in the call transcript (https://www.webull.com/news/15667717801772032). That shares the event with the release, so it is not independent.",
+    "i": 4
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "YRD.json",
+    "text": "Securities class actions (class period 2026-04-29 to 2026-10-13) allege undisclosed credit risk in amounts owed by distressed CreditEase affiliates. The lead-plaintiff deadline was 2026-12-28, two days before the print, so the Q3 release or call may carry a first contingency disclosure.",
+    "lands_on": "other",
+    "leg": null,
+    "resolves_by": "2026-12-30",
+    "source": "https://www.prnewswire.com/news-releases/what-should-yiren-digital-ltd-investors-know-after-44-05-stock-drop-the-law-offices-of-frank-r-cruz-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302970472.html",
+    "source_date": "2026-12",
+    "reaction_history_on_this_line": "None on a print. Law-firm releases have followed the stock since October without a visible separate move.",
+    "why_not_priced": "Largely priced: the suits are widely advertised. Filed small because a quantified accrual or an indemnification disclosure in the release would be new.",
+    "independence": "Second law-firm notice: https://stockhouse.com/news/press-releases/2026/12/22/deadline-alert-yiren-digital-ltd-investors-have-until-december-28-2026-to-seek. It covers the same suit, so it is not independent.",
+    "i": 5
+   },
+   {
+    "kind": "filed_by_first_hunter",
+    "hunt": "YRD.json",
+    "text": "The ADS ran +42.8% over 5 days and +48% over 20 days into the print (baseline tape, spot $0.4426, 2026-12-29). The only identified catalyst is the 2026-12-28 date notice (about +13% on 12-29 per the sweep's Tickeron reference). Short interest is low (about 583K ADS, 5.1 days), so this is long speculative positioning into a print, not a squeeze setup.",
+    "lands_on": "positioning",
+    "leg": null,
+    "resolves_by": "2026-12-30",
+    "source": "https://www.stocktitan.net/news/YRD/yiren-digital-to-report-third-quarter-2026-financial-results-on-ewllopj0cynz.html",
+    "source_date": "2026-12-28",
+    "reaction_history_on_this_line": "After the 2026-10-14 rebound to about $0.64-0.68, the stock drifted to a $0.34 low by 2026-11-11 (https://www.benzinga.com/quote/YRD/charts), so earlier spikes have faded.",
+    "why_not_priced": "The run-up is the price itself. This records that the bar the stock now has to clear moved up 43% in a week with no fundamental news found. Sized near zero because an unexplained move in a microcap is not itself evidence.",
+    "independence": "none",
+    "i": 6
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "YRD.json",
+    "text": "NYSE $1.00 price-standard deficiency notified 2026-10-20 (announced 2026-11-13). The six-month cure period runs to about 2027-04-20, after which suspension and delisting begin unless the ADS cures, likely by an ADS-ratio change or reverse split.",
+    "resolves_by": "2027-04-20",
+    "source": "https://www.sec.gov/Archives/edgar/data/0001631761/000121390026119868/ea031202201ex99-1.htm",
+    "i": 7
+   },
+   {
+    "kind": "put_outside_window_by_first_hunter",
+    "hunt": "YRD.json",
+    "text": "CreditEase/Heritvest fixed-income-product clearance (about RMB30B, frozen 2026-05-22): no repayment plan or police timetable has been published. Recovery of Yiren's related-party balances depends on it.",
+    "resolves_by": "2027-12-31",
+    "source": "https://www.caixinglobal.com/2026-05-27/chinas-creditease-freezes-44-billion-wealth-products-as-shadow-banking-risks-reemerge-102448234.html",
+    "i": 8
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "YRD.json",
+    "text": "Sweep's 'where_to_look' framing that the FY2025 20-F slipped to 2026-11-18, months past the 04-30 deadline, implying an auditor or late-filing problem",
+    "source": "https://finviz.com/news/424441/yiren-digital-announces-availability-of-annual-report-on-form-20-f",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 9
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "YRD.json",
+    "text": "Gelonghui report that Q1 2026 net income was RMB247M (down 49%), which would imply a later restatement to a RMB494.7M loss",
+    "source": "https://m.gelonghui.com/p/5669958",
+    "first_hunter_reason": "contradicted_by_document",
+    "i": 10
+   },
+   {
+    "kind": "rejected_by_first_hunter",
+    "hunt": "YRD.json",
+    "text": "AAII headlines 'YRD down 40.01%' and 'down 21.36%' as evidence of fresh late-December selling",
+    "source": "https://www.aaii.com/investingideas/article/551501-why-yiren-digital-ltd8217s-yrd-stock-is-down-4001",
+    "first_hunter_reason": "no_source",
+    "i": 11
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "YRD.json",
+    "text": "Analyst consensus for Q3 2026: none (TipRanks 0 analysts; Seeking Alpha and Benzinga blank)",
+    "i": 12
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "YRD.json",
+    "text": "Any Yiren 6-K or press release between 2026-11-18 and 2026-12-28 (IR page lists only the 20-F availability notice and the date notice): no board, auditor or CEO change after Na Mei was named acting CEO on 2026-10-13",
+    "i": 13
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "YRD.json",
+    "text": "Auditor resignation or restatement in 2026: none found",
+    "i": 14
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "YRD.json",
+    "text": "CreditEase repayment-plan or police-case updates in Nov-Dec 2026 (Chinese and English searches): latest found is July 2026 (plan circulating) and the 2026-10-12 police notice",
+    "i": 15
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "YRD.json",
+    "text": "Cause of the late-December run-up beyond the 12-28 date notice: AAII and Tickeron pages are undated or boilerplate",
+    "i": 16
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "YRD.json",
+    "text": "Live short-interest page (curvedtrading 403): relied on the sweep's figure",
+    "i": 17
+   },
+   {
+    "kind": "listed_as_searched_and_found_nothing",
+    "hunt": "YRD.json",
+    "text": "SCMP and Bamboo Works articles on the detention (403)",
+    "i": 18
+   }
+  ]
+ }
+]

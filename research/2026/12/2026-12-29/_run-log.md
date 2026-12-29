@@ -19,3 +19,11 @@
 ## Edge hunt (panel) — sweep and wave
 - Logged at 2026-12-29 18:17 UTC
 - 18:17Z Sweep: 2 confirmed (AVXL amc 12-29, YRD bmo 12-30), 0 phantom, 4 unconfirmed (ENGN TAYD DRUG ZENA, vendor rows only), not hunted. One wave: 2 unpriced-searchers, none shed for budget. Provenance stamped US-P (us-searcher.v4, claude-opus-5-5). Sweep could not fetch morningstar.com or businesswire.com (403).
+
+## Edge hunt (panel) — 3s sell
+- Logged at 2026-12-29 18:26 UTC
+- 18:26Z Both searchers returned with search_complete true (hunt_status: 0 unfinished of 2). flatten: live held 0 positions and closed none; paper held 0 positions and closed none. No amc leg was still held.
+
+## Edge hunt (panel) — panel STARTED
+- Logged at 2026-12-29 18:26 UTC
+- 18:26Z 2 packs (AVXL, YRD), four judges. edge_score: YRD -6.50 clears the 2.8 floor, AVXL +1.00 does not. V2 written (before the first print).
