@@ -23,3 +23,7 @@
 ## Stage EU — panel STARTED
 - Logged at 2026-12-29 14:52 UTC
 - 1 pack (GXI), four judges
+
+## Stage EU — IBKR handoff
+- Logged at 2026-12-29 14:55 UTC
+- ibkr-handoff.json written: 0 names at or above panel_pct >= 70 with all four judges (GXI 39). The server buys nothing.
