@@ -47,3 +47,7 @@
 ## Holistic research — 2026-12-29 — STARTED
 - Logged at 2026-12-29 19:16 UTC
 - 19:17Z (14:17 ET) fire; pick from E-P sweep (2 confirmed names), evolving hp.v5 + control hp.v1 per name in one wave, collect by 15:45 ET, then learning step (gate open).
+
+## Holistic research — learning step
+- Logged at 2026-12-29 19:24 UTC
+- Recs published 19:23Z (YRD short 67; AVXL none). resolve: 0 new (12 pending). Gate open: hp.v5 89/30 names, 12/3 days; drift alarm off (60 pairs, -0.01, t -1.6). Reflector: keep (no new resolved data since 12-22). Tomorrow uses hp.v5.
