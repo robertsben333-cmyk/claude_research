@@ -43,3 +43,7 @@
 ## Holistic ensemble — scoring
 - Logged at 2026-12-29 18:50 UTC
 - 10/10 hunts ok; YRD strong short (ens 94.5, 5/5), AVXL 35.0 up 5/5; views published 18:50 UTC. Resolved 2 names/1 day (0 new, AVXL/YRD pending); strong calls so far 1, 0 right; v3=v5 sign 2/2; weights equal. Stage H not yet published at compare time. Researchers note SEC_USER_AGENT unset (sec.gov 403 for curl).
+
+## Holistic research — 2026-12-29 — STARTED
+- Logged at 2026-12-29 19:16 UTC
+- 19:17Z (14:17 ET) fire; pick from E-P sweep (2 confirmed names), evolving hp.v5 + control hp.v1 per name in one wave, collect by 15:45 ET, then learning step (gate open).
