@@ -3,3 +3,11 @@
 ## Stage EU — Europe researcher — STARTED
 - Logged at 2026-12-29 14:32 UTC
 - Fired 14:32Z on 2026-12-29 while the European markets are open (intraday spot). Sealing for event date 2026-12-30 (next session). Plan: universe, then baselines, then hunters in waves of 5, then score, then the four-judge panel, note and IBKR handoff. Publishing to main.
+
+## Stage EU — IBKR
+- Logged at 2026-12-29 14:33 UTC
+- mode: IBKR_ENVIRONMENT=None IBKR_ACCOUNT_ID=missing; broker = IB Gateway on the executor's server (auth tws). 'would refuse' line: IBKR_ENVIRONMENT None vs execution_eu.environment live, as expected in this session. No broker call made.
+
+## Stage EU — universe and baselines
+- Logged at 2026-12-29 14:42 UTC
+- eu_universe.py --date 2026-12-30: 4 scheduled, 2 eligible, 2 hunted (uk 1 ENET via rns; de 1 GXI via eqs_events). selection.method 'all 2 eligible names (at or under the cap)'. Both session_unresolved (bmo default). Yahoo firm dates unavailable in all ten markets; bankier (pl) HTTP 403. Baselines sealed 14:42Z on intraday spot.
