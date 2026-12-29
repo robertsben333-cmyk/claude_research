@@ -15,3 +15,7 @@
 ## Stage EU — wave 1 STARTED
 - Logged at 2026-12-29 14:43 UTC
 - 2 hunters launched 14:43Z: GXI (unpriced-hunter-de), ENET (unpriced-hunter-uk). provenance.json stamped without --orchestrator-model (get_session not callable here).
+
+## Stage EU — wave 1 done
+- Logged at 2026-12-29 14:52 UTC
+- GXI hunt complete (search_complete true). ENET hunt complete, event_confirmed false: no results notice on Investegate for 2026-12-30.
