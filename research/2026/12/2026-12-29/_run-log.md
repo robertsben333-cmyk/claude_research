@@ -15,3 +15,7 @@
 ## Edge hunt (panel) — universe and baselines
 - Logged at 2026-12-29 18:11 UTC
 - 18:11Z edge_universe.py --window failed x2 (nasdaq ReadTimeout; finnhub/fmp no key), curl HTTP2 INTERNAL_ERROR. Substitute universe from earningswhispers.com/calendar/20261229 + 20261230 and the Stocktwits headline lists for 12-29/12-30: amc 12-29 AVXL ZENA DRUG; bmo 12-30 TAYD YRD UXIN ENGN (IH bmo 12-29 and NRT amc 12-30 out of window; 5+1 Stocktwits names unnamed). All session_unresolved. Baselines sealed by priced_in.py (AVXL bars failed twice, ok on the third try; options chain only on AVXL, impl 55.6%). UXIN $0.13m/day below the $200k floor -> _below_floor. 6 eligible.
+
+## Edge hunt (panel) — sweep and wave
+- Logged at 2026-12-29 18:17 UTC
+- 18:17Z Sweep: 2 confirmed (AVXL amc 12-29, YRD bmo 12-30), 0 phantom, 4 unconfirmed (ENGN TAYD DRUG ZENA, vendor rows only), not hunted. One wave: 2 unpriced-searchers, none shed for budget. Provenance stamped US-P (us-searcher.v4, claude-opus-5-5). Sweep could not fetch morningstar.com or businesswire.com (403).
