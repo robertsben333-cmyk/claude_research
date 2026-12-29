@@ -20,3 +20,13 @@ Window: entry at today's close; amc out at the next open, bmo out at 13:00 ET on
 | YRD | control | ok | 40.0 | none | 60.0 |
 
 This is a forecasting exercise over public information, not investment advice.
+
+## Comparison with stage E-P (read after the recommendations were published)
+
+| ticker | H evolving p_up / action | H control p_up / action | E-P panel_pct_signed | E-P selected |
+| --- | --- | --- | --- | --- |
+| AVXL | 52 / none | 55 / none | +90.1 | yes (long) |
+| YRD | 33 / short (67) | 40 / none | -99.9 | yes (short) |
+
+- YRD: H and E-P agree in sign (both lean down; H evolving recommends short).
+- AVXL: no sign disagreement (H leans marginally up at 52/55, E-P long), but H sees no edge where E-P selected it.
