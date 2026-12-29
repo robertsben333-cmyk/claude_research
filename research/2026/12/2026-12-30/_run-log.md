@@ -19,3 +19,7 @@
 ## Stage EU — wave 1 done
 - Logged at 2026-12-29 14:52 UTC
 - GXI hunt complete (search_complete true). ENET hunt complete, event_confirmed false: no results notice on Investegate for 2026-12-30.
+
+## Stage EU — panel STARTED
+- Logged at 2026-12-29 14:52 UTC
+- 1 pack (GXI), four judges
