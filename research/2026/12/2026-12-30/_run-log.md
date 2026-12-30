@@ -59,3 +59,11 @@
 ## Stage EU — wave 1 done
 - Logged at 2026-12-30 14:40 UTC
 - 14:40Z SMWH, ENOG, FRAS, SBRE: event_confirmed false (phantom: 31 Dec is a period end / no RNS notice; next real events Jan-Mar 2027). MCG see hunts/MCG.json.
+
+## Stage EU — wave 2 STARTED
+- Logged at 2026-12-30 14:40 UTC
+- 14:40Z 2 hunters: 1947 (unpriced-hunter-uk), KREATE (unpriced-hunter-nordic, fi).
+
+## Stage EU — wave 2 done
+- Logged at 2026-12-30 14:42 UTC
+- 14:42Z 1947 and KREATE: event_confirmed false (period-end phantoms). KREATE hunter: Nasdaq Helsinki appears CLOSED on 2026-12-31 (snippet only) while eu_market.exchange_holidays('fi') lists it open -- possible wrong hand-entered entry, for the operator to check.
