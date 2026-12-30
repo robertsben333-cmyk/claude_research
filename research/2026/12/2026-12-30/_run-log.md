@@ -87,3 +87,7 @@
 ## Edge hunt (panel) — universe and baselines
 - Logged at 2026-12-30 18:10 UTC
 - 18:10Z edge_universe.py --window failed x2 (nasdaq ReadTimeout; finnhub/fmp no key); curl HTTP2 INTERNAL_ERROR, http1.1 empty reply. Substitute universe from earningswhispers.com/calendar/20261230 + 20261231 (none on 12-31) and stocktwits.com/markets/calendar/2026-12-30: NRT amc 12-30 (EW expected), LNAI and UXIN 12-30 no time (stocktwits). TAYD/YRD bmo 12-30 out of window. All session_unresolved. Baselines sealed by priced_in.py (NRT bars HTTPError first try, ok on second; LNAI only 1 usable bar; no options chain on any). 3 candidates.
+
+## Edge hunt (panel) — sweep and wave
+- Logged at 2026-12-30 18:14 UTC
+- 18:14Z Sweep: 0 confirmed, 3 phantom (NRT: 10-K due ~2027-01-15, next 2.02 ~Feb; LNAI: delisted/deregistered Form 25 2026-11-02 + 15-12G 2026-11-12; UXIN: no company date notice, history bmo, vendor dates disagree). 0 searchers launched, none shed. Provenance stamped US-P.
