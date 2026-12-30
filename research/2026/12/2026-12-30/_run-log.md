@@ -99,3 +99,7 @@
 ## Edge hunt (panel) — score and panel
 - Logged at 2026-12-30 18:15 UTC
 - 18:15Z edge_score: 0 of 3 rankable (no hunts). V2 written (0 grounded). panel_packs: 0 packs -> no judges run (all four members not run, not refused). Stage E edge/ absent. Note written.
+
+## Edge hunt (panel) — step 6b buy
+- Logged at 2026-12-30 18:15 UTC
+- 18:15Z live then paper: plan and open both exit 'no edge-scores-panel.json: the panel has not been scored for this run' (0 packs day), nothing sent on either account. status: live all cash, 0 positions; paper all cash, 0 positions. Stage E edge/ absent at end of run, no comparison line.
