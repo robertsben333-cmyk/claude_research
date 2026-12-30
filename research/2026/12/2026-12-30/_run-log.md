@@ -95,3 +95,7 @@
 ## Edge hunt (panel) — step 3s sell
 - Logged at 2026-12-30 18:14 UTC
 - 18:14Z live: mode ok (live enabled, kill switch off); flatten: 0 positions held, nothing closed. paper: flatten: 0 positions held, nothing closed. No amc leg was still held.
+
+## Edge hunt (panel) — score and panel
+- Logged at 2026-12-30 18:15 UTC
+- 18:15Z edge_score: 0 of 3 rankable (no hunts). V2 written (0 grounded). panel_packs: 0 packs -> no judges run (all four members not run, not refused). Stage E edge/ absent. Note written.
