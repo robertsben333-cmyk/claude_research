@@ -31,3 +31,7 @@
 ## Stage EU — done
 - Logged at 2026-12-29 14:55 UTC
 - Sealed for event date 2026-12-30. 2 hunted, 1 rankable (GXI -0.25), panel 4/4 members, none selected. Published to main (EARNINGS_DATA_BRANCH=main pinned).
+
+## Stage E-P amc exit — STARTED
+- Logged at 2026-12-30 14:06 UTC
+- 2026-12-30T14:06:38Z guard, verify, close --today-only on live then paper
