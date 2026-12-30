@@ -67,3 +67,15 @@
 ## Stage EU — wave 2 done
 - Logged at 2026-12-30 14:42 UTC
 - 14:42Z 1947 and KREATE: event_confirmed false (period-end phantoms). KREATE hunter: Nasdaq Helsinki appears CLOSED on 2026-12-31 (snippet only) while eu_market.exchange_holidays('fi') lists it open -- possible wrong hand-entered entry, for the operator to check.
+
+## Stage EU — panel
+- Logged at 2026-12-30 14:45 UTC
+- market_panel.py packs: 0 packs (no rankable name); no judges run; 'score' reports no panel verdicts, so no edge-scores-panel.json.
+
+## Stage EU — IBKR handoff
+- Logged at 2026-12-30 14:45 UTC
+- NOT WRITTEN: ibkr_trade.py handoff exits 'no edge-scores-panel.json: the panel has not been scored for this run' on a 0-pack day. The skill asks for a handoff even with no name; the code cannot produce one when there are no packs. No file was hand-crafted. Effect: the server finds no handoff for today and buys nothing, which is the same book an empty handoff would give. Code gap for the operator: handoff should accept a missing panel when packs.json is empty.
+
+## Stage EU — done
+- Logged at 2026-12-30 14:45 UTC
+- Sealed for event date 2026-12-31. 7 hunted (uk 6, fi 1), 0 rankable: all 7 phantoms (31 Dec period/year-end read as event date by rns/nasdaq_fincal). Panel 0 packs. No handoff (see above). Possible holiday error: Nasdaq Helsinki likely closed 2026-12-31 but eu_market lists fi open. Published to main (EARNINGS_DATA_BRANCH=main pinned).
