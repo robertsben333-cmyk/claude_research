@@ -107,3 +107,11 @@
 ## Holistic ensemble — 2026-12-30 — STARTED
 - Logged at 2026-12-30 18:41 UTC
 - 18:41Z fired 13:41 ET; E-P sweep on main (0 confirmed of 3); pick, then score past days.
+
+## Holistic ensemble — 2026-12-30 — empty day
+- Logged at 2026-12-30 18:41 UTC
+- 18:41Z E-P sweep 0 of 3 confirmed (NRT, LNAI, UXIN phantom); pick 0 names, 0 researchers; collect wrote empty note. Steps 2-4 skipped.
+
+## Holistic ensemble — scoring
+- Logged at 2026-12-30 18:41 UTC
+- resolved 2 new (YRD 12-29 strong short, +9.44% wrong; AVXL 12-29 up lean, -17.95% wrong); 4 resolved names/2 days; strong calls 2, 0 right, mean -5.12% (t -1.19, p 0.45); v3=v5 sign 4/4, mean |diff| 4.0; weights equal for next run (gate 30 names/5 days, progress 4/2).
