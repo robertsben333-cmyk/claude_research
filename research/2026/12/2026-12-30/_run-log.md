@@ -115,3 +115,7 @@
 ## Holistic ensemble — scoring
 - Logged at 2026-12-30 18:41 UTC
 - resolved 2 new (YRD 12-29 strong short, +9.44% wrong; AVXL 12-29 up lean, -17.95% wrong); 4 resolved names/2 days; strong calls 2, 0 right, mean -5.12% (t -1.19, p 0.45); v3=v5 sign 4/4, mean |diff| 4.0; weights equal for next run (gate 30 names/5 days, progress 4/2).
+
+## Holistic research — 2026-12-30 — STARTED
+- Logged at 2026-12-30 19:16 UTC
+- 19:16Z fired 14:16 ET; hp.v5 vs control hp.v1; pick from E-P sweep (E-P reports 0 confirmed of 3), then learning step.
