@@ -39,3 +39,7 @@
 ## Stage E-P amc exit — 2026-12-30
 - Logged at 2026-12-30 14:07 UTC
 - 2026-12-30T14:07:37Z guard ok on live and paper (amc open as day, matched on placement). verify: live 28 legs ok, paper 30 legs ok, no UNFILLED, no rescues. close --today-only: LIVE AVXL amc market DAY SENT c995a13c-4597-42b6-8e75-deec7ed9926f; PAPER AVXL amc market DAY SENT a9ddd18a-f60b-4b3c-a4e7-e06f7a1c4da0. No refusals, no bmo legs due.
+
+## Stage EU — Europe researcher — STARTED
+- Logged at 2026-12-30 14:32 UTC
+- 2026-12-30T14:32:52Z fired; sealing for event date 2026-12-31 (next session; eu_market holidays: uk/fr/fi/pl open, de/se/dk/no/it/es closed). Plan: universe, seal, hunt in waves of 5, score, panel, note, handoff.
