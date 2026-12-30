@@ -83,3 +83,7 @@
 ## Edge hunt (panel) — 2026-12-30 — STARTED
 - Logged at 2026-12-30 18:07 UTC
 - 18:07Z stage E-P fired; plan: universe --window, seal baselines, sweep, <=20 searchers, 3s flatten live+paper, panel, note, 6b buy live+paper.
+
+## Edge hunt (panel) — universe and baselines
+- Logged at 2026-12-30 18:10 UTC
+- 18:10Z edge_universe.py --window failed x2 (nasdaq ReadTimeout; finnhub/fmp no key); curl HTTP2 INTERNAL_ERROR, http1.1 empty reply. Substitute universe from earningswhispers.com/calendar/20261230 + 20261231 (none on 12-31) and stocktwits.com/markets/calendar/2026-12-30: NRT amc 12-30 (EW expected), LNAI and UXIN 12-30 no time (stocktwits). TAYD/YRD bmo 12-30 out of window. All session_unresolved. Baselines sealed by priced_in.py (NRT bars HTTPError first try, ok on second; LNAI only 1 usable bar; no options chain on any). 3 candidates.
