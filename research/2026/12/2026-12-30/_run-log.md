@@ -119,3 +119,7 @@
 ## Holistic research — 2026-12-30 — STARTED
 - Logged at 2026-12-30 19:16 UTC
 - 19:16Z fired 14:16 ET; hp.v5 vs control hp.v1; pick from E-P sweep (E-P reports 0 confirmed of 3), then learning step.
+
+## Holistic research — 2026-12-30 — empty day
+- Logged at 2026-12-30 19:16 UTC
+- 19:18Z pick 0 names (E-P sweep 0 of 3 confirmed), 0 researchers launched; collect wrote empty note; no E-P panel to compare.
