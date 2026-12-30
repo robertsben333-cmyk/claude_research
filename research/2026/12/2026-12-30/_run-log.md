@@ -43,3 +43,11 @@
 ## Stage EU — Europe researcher — STARTED
 - Logged at 2026-12-30 14:32 UTC
 - 2026-12-30T14:32:52Z fired; sealing for event date 2026-12-31 (next session; eu_market holidays: uk/fr/fi/pl open, de/se/dk/no/it/es closed). Plan: universe, seal, hunt in waves of 5, score, panel, note, handoff.
+
+## Stage EU — IBKR
+- Logged at 2026-12-30 14:33 UTC
+- mode: would refuse: IBKR_ENVIRONMENT is None but execution_eu.environment is 'live' (expected here: no gateway in this session; the server trades).
+
+## Stage EU — universe + seal
+- Logged at 2026-12-30 14:37 UTC
+- eu_universe.py --date 2026-12-31: 24 scheduled, 7 eligible, 7 hunted (uk 6 via rns, fi 1 KREATE via nasdaq_fincal). All session_unresolved (bmo default). Yahoo firm dates unavailable all markets; bankier (pl) 403. Baselines sealed 14:37Z on intraday spot. provenance stamped.
