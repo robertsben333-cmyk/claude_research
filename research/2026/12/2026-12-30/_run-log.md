@@ -51,3 +51,7 @@
 ## Stage EU — universe + seal
 - Logged at 2026-12-30 14:37 UTC
 - eu_universe.py --date 2026-12-31: 24 scheduled, 7 eligible, 7 hunted (uk 6 via rns, fi 1 KREATE via nasdaq_fincal). All session_unresolved (bmo default). Yahoo firm dates unavailable all markets; bankier (pl) 403. Baselines sealed 14:37Z on intraday spot. provenance stamped.
+
+## Stage EU — wave 1 STARTED
+- Logged at 2026-12-30 14:38 UTC
+- 14:38Z 5 hunters: SMWH, ENOG, FRAS, MCG, SBRE (all unpriced-hunter-uk).
