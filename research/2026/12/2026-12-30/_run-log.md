@@ -91,3 +91,7 @@
 ## Edge hunt (panel) — sweep and wave
 - Logged at 2026-12-30 18:14 UTC
 - 18:14Z Sweep: 0 confirmed, 3 phantom (NRT: 10-K due ~2027-01-15, next 2.02 ~Feb; LNAI: delisted/deregistered Form 25 2026-11-02 + 15-12G 2026-11-12; UXIN: no company date notice, history bmo, vendor dates disagree). 0 searchers launched, none shed. Provenance stamped US-P.
+
+## Edge hunt (panel) — step 3s sell
+- Logged at 2026-12-30 18:14 UTC
+- 18:14Z live: mode ok (live enabled, kill switch off); flatten: 0 positions held, nothing closed. paper: flatten: 0 positions held, nothing closed. No amc leg was still held.
