@@ -79,3 +79,7 @@
 ## Stage EU — done
 - Logged at 2026-12-30 14:45 UTC
 - Sealed for event date 2026-12-31. 7 hunted (uk 6, fi 1), 0 rankable: all 7 phantoms (31 Dec period/year-end read as event date by rns/nasdaq_fincal). Panel 0 packs. No handoff (see above). Possible holiday error: Nasdaq Helsinki likely closed 2026-12-31 but eu_market lists fi open. Published to main (EARNINGS_DATA_BRANCH=main pinned).
+
+## Edge hunt (panel) — 2026-12-30 — STARTED
+- Logged at 2026-12-30 18:07 UTC
+- 18:07Z stage E-P fired; plan: universe --window, seal baselines, sweep, <=20 searchers, 3s flatten live+paper, panel, note, 6b buy live+paper.
