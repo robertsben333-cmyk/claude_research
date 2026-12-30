@@ -55,3 +55,7 @@
 ## Stage EU — wave 1 STARTED
 - Logged at 2026-12-30 14:38 UTC
 - 14:38Z 5 hunters: SMWH, ENOG, FRAS, MCG, SBRE (all unpriced-hunter-uk).
+
+## Stage EU — wave 1 done
+- Logged at 2026-12-30 14:40 UTC
+- 14:40Z SMWH, ENOG, FRAS, SBRE: event_confirmed false (phantom: 31 Dec is a period end / no RNS notice; next real events Jan-Mar 2027). MCG see hunts/MCG.json.
