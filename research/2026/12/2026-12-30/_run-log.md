@@ -123,3 +123,7 @@
 ## Holistic research — 2026-12-30 — empty day
 - Logged at 2026-12-30 19:16 UTC
 - 19:18Z pick 0 names (E-P sweep 0 of 3 confirmed), 0 researchers launched; collect wrote empty note; no E-P panel to compare.
+
+## Holistic research — learning step
+- Logged at 2026-12-30 19:22 UTC
+- resolve 4 new name-arms (529 rows, 8 pending); gate OPEN 91/30 names, 13/3 days on hp.v5, no drift alarm (60 pairs, diff -0.01, t -1.55); reflector proposed no change (P4 big-lean shorts on fallen names flagged, triggers unmet); revise kept hp.v5; tomorrow uses hp.v5.
