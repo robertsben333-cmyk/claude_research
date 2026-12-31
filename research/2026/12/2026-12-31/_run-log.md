@@ -21,3 +21,7 @@
 - Logged at 2026-12-31 14:42 UTC
 - 14:42Z: sealed for event date 2027-01-04 (Mon; 01-01 holiday, 01-02/03 weekend). 0 eligible of 1 scheduled (KRPZ, AIM suspension 07:30 on 01-04, $0 turnover < $100k floor). All ten vendor calendars read. Yahoo calendar unavailable in all ten markets ('quote endpoint failed on every batch'). bankier.pl HTTP 403. No baselines, hunters, scores or panel.
 - IBKR handoff not written: ibkr_trade.py handoff refuses without edge-scores-panel.json, and no panel can exist with 0 names. The executor buys nothing. Publishing to main (EARNINGS_DATA_BRANCH=main pinned) from a local branch cut from the force-rewritten origin/main.
+
+## Edge hunt (panel) — 2026-12-31 — STARTED
+- Logged at 2026-12-31 18:09 UTC
+- 18:10Z (13:10 ET). Plan: universe --window (amc 12-31 + bmo 2027-01-04? next trading day), seal baselines in edge-panel/, sweep, <=20 unpriced-searcher, 3s flatten live+paper, score, grounded V2, panel 4 judges, note, 6b buy live+paper before 16:00 ET.
