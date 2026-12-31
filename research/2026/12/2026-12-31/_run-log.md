@@ -61,3 +61,7 @@
 ## Holistic research — 2026-12-31 — STARTED
 - Logged at 2026-12-31 19:16 UTC
 - 19:17Z (14:17 ET): stage H fire; pick from E-P sweep, research up to 12 names on hp.v5 + control hp.v1, then learning step. No orders.
+
+## Holistic research — 2026-12-31 — empty day
+- Logged at 2026-12-31 19:17 UTC
+- pick: 0 names (E-P sweep confirmed 0 of 6). collect: 0 recommendations. No researchers launched.
