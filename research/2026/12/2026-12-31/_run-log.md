@@ -12,3 +12,12 @@
 - Logged at 2026-12-31 14:32 UTC
 - 14:32Z: fired 13:30 cron, markets still open. Sealing for the next European session. 2027-01-01 is New Year's Day (all ten closed) and 01-02/03 is a weekend, so the planned event date is 2027-01-04 (Mon), RUN research/2027/01/2027-01-04/europe/. Plan: ibkr mode, universe, seal, provenance, hunters in waves of 5, score, panel, note, handoff, publish.
 - Note: origin/main was force-rewritten since the container's clone (local main diverged 50/50 on a shallow clone). Working on a local branch cut from origin/main; publish.sh pushes HEAD:main. Local stale main untouched.
+
+## Stage EU — IBKR
+- Logged at 2026-12-31 14:33 UTC
+- mode: IBKR_ENVIRONMENT=None, IBKR_ACCOUNT_ID=missing; broker=IB Gateway on the executor's server (auth tws). 'would refuse: IBKR_ENVIRONMENT is None but execution_eu.environment is live' — expected here, this session makes no broker call.
+
+## Stage EU — done
+- Logged at 2026-12-31 14:42 UTC
+- 14:42Z: sealed for event date 2027-01-04 (Mon; 01-01 holiday, 01-02/03 weekend). 0 eligible of 1 scheduled (KRPZ, AIM suspension 07:30 on 01-04, $0 turnover < $100k floor). All ten vendor calendars read. Yahoo calendar unavailable in all ten markets ('quote endpoint failed on every batch'). bankier.pl HTTP 403. No baselines, hunters, scores or panel.
+- IBKR handoff not written: ibkr_trade.py handoff refuses without edge-scores-panel.json, and no panel can exist with 0 names. The executor buys nothing. Publishing to main (EARNINGS_DATA_BRANCH=main pinned) from a local branch cut from the force-rewritten origin/main.
