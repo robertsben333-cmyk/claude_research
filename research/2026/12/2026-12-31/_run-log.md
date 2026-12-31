@@ -57,3 +57,7 @@
 ## Holistic ensemble — scoring
 - Logged at 2026-12-31 18:41 UTC
 - resolve: 0 new, 0 pending, 4 in outcomes (2 days). Strong calls 0/2 right. v3=v5 sign 4/4, mean |diff| 4.0. Weights equal (gate 30 names/5 days per group, progress 4/2).
+
+## Holistic research — 2026-12-31 — STARTED
+- Logged at 2026-12-31 19:16 UTC
+- 19:17Z (14:17 ET): stage H fire; pick from E-P sweep, research up to 12 names on hp.v5 + control hp.v1, then learning step. No orders.
