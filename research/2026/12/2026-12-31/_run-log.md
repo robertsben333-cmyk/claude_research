@@ -25,3 +25,7 @@
 ## Edge hunt (panel) — 2026-12-31 — STARTED
 - Logged at 2026-12-31 18:09 UTC
 - 18:10Z (13:10 ET). Plan: universe --window (amc 12-31 + bmo 2027-01-04? next trading day), seal baselines in edge-panel/, sweep, <=20 unpriced-searcher, 3s flatten live+paper, score, grounded V2, panel 4 judges, note, 6b buy live+paper before 16:00 ET.
+
+## Edge hunt (panel) — universe and baselines
+- Logged at 2026-12-31 18:12 UTC
+- 18:20Z edge_universe.py --window failed x2 (nasdaq ReadTimeout; finnhub/fmp no key); curl HTTP2 INTERNAL_ERROR. Substitute universe: earningswhispers 20261231 and 20270104 show no releases; stocktwits 2026-12-31 names SIDU, UXIN, LNAI (7 listed, 4 unnamed), 2027-01-04 names ZENA, CURR, DRVN (4 listed, 1 unnamed). Next trading day 2027-01-04. All session_unresolved. Baselines sealed by priced_in.py (LNAI only 1 usable bar; option chain only SIDU). 6 candidates.
