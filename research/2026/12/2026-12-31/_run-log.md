@@ -29,3 +29,15 @@
 ## Edge hunt (panel) — universe and baselines
 - Logged at 2026-12-31 18:12 UTC
 - 18:20Z edge_universe.py --window failed x2 (nasdaq ReadTimeout; finnhub/fmp no key); curl HTTP2 INTERNAL_ERROR. Substitute universe: earningswhispers 20261231 and 20270104 show no releases; stocktwits 2026-12-31 names SIDU, UXIN, LNAI (7 listed, 4 unnamed), 2027-01-04 names ZENA, CURR, DRVN (4 listed, 1 unnamed). Next trading day 2027-01-04. All session_unresolved. Baselines sealed by priced_in.py (LNAI only 1 usable bar; option chain only SIDU). 6 candidates.
+
+## Edge hunt (panel) — sweep and wave
+- Logged at 2026-12-31 18:16 UTC
+- 18:15Z Sweep: 0 confirmed of 6, all unconfirmed/phantom (LNAI deregistered Form 25/15-12G; ZENA no period due, FY results after audit; UXIN no pre-announcement, always pre-announces; SIDU restating, late 10-Q, no date; DRVN restating, late 10-Q, no rescheduled call; CURR H1 due by 12-31 under Nasdaq rule but no date announced). 0 searchers launched, none shed, none unfinished. Provenance stamped US-P.
+
+## Edge hunt (panel) — step 3s sell
+- Logged at 2026-12-31 18:16 UTC
+- 18:16Z live: mode ok; flatten: 0 positions held, nothing closed. paper: flatten: 0 positions held, nothing closed. No amc leg was still held.
+
+## Edge hunt (panel) — score and panel
+- Logged at 2026-12-31 18:17 UTC
+- 18:20Z edge_score: 0 of 6 rankable (no hunts). V2 written (0 grounded). panel_packs: 0 packs -> no judges run (all four members not run, not refused). edge_context ran. Stage E edge/ absent. Note written.
