@@ -1,6 +1,6 @@
 # Stage H evaluation
 
-Generated 2026-12-30T19:22:13+00:00. Window: entry run-day close; amc exit next open; bmo exit 13:00 ET report day.
+Generated 2026-12-31T19:18:20+00:00. Window: entry run-day close; amc exit next open; bmo exit 13:00 ET report day.
 
 Below about 30 names a version's numbers are noise; below 20 recommendations a hit rate tells almost nothing.
 
