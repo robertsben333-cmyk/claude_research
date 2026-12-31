@@ -45,3 +45,7 @@
 ## Edge hunt (panel) — step 6b buy
 - Logged at 2026-12-31 18:17 UTC
 - 18:17Z (13:17 ET, market open) live then paper: plan and open both exit 'no edge-scores-panel.json: the panel has not been scored for this run' (0 packs day), nothing sent on either account. status: live all cash $2,962.06, 0 positions; paper all cash $20,819.14, 0 positions. Stage E edge/ absent at end of run, no comparison line. (Earlier lines stamped 18:15Z/18:20Z in text were written 18:16-18:17Z.)
+
+## Holistic ensemble — 2026-12-31 — STARTED
+- Logged at 2026-12-31 18:41 UTC
+- 18:42 UTC (13:42 ET): pick from E-P sweep, 5 members per name, then score.
