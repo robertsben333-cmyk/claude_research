@@ -49,3 +49,11 @@
 ## Holistic ensemble — 2026-12-31 — STARTED
 - Logged at 2026-12-31 18:41 UTC
 - 18:42 UTC (13:42 ET): pick from E-P sweep, 5 members per name, then score.
+
+## Holistic ensemble — 2026-12-31 — empty day
+- Logged at 2026-12-31 18:41 UTC
+- E-P sweep on main confirmed 0 of 6 names (New Year's Eve window); pick wrote 0 names, no researchers launched.
+
+## Holistic ensemble — scoring
+- Logged at 2026-12-31 18:41 UTC
+- resolve: 0 new, 0 pending, 4 in outcomes (2 days). Strong calls 0/2 right. v3=v5 sign 4/4, mean |diff| 4.0. Weights equal (gate 30 names/5 days per group, progress 4/2).
