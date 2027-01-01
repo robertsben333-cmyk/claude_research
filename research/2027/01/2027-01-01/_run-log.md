@@ -11,3 +11,11 @@
 ## Stage EU — Europe researcher — STARTED
 - Logged at 2027-01-01 14:32 UTC
 - 2027-01-01 14:32 UTC: fired on New Year's Day (Fri, European markets closed). Sealing for next open European session, event date 2027-01-04 (Mon). Plan: mode, universe, seal, provenance, hunters in waves of 5, score, panel, note, handoff. Publishing to main (EARNINGS_DATA_BRANCH pinned).
+
+## Stage EU — IBKR
+- Logged at 2027-01-01 14:32 UTC
+- mode: broker=IB Gateway on the executor's server (auth tws); session only hands over. Last line: would refuse: IBKR_ENVIRONMENT is None but execution_eu.environment is 'live' (expected here; no broker call made).
+
+## Stage EU — done (empty, recheck)
+- Logged at 2027-01-01 14:34 UTC
+- Event date 2027-01-04 (Mon; all ten markets open) was already sealed empty by the 2026-12-31 fire; resumed rather than restarted. Recheck into europe/universe-recheck-2027-01-01.json: 0 scheduled/eligible/hunted in all ten markets; Yahoo read in all ten (gap from first run closed); EQS 404, bankier 403, Investegate 01-01 day page empty (UK holiday). No baselines/hunters/panel. handoff refused (no edge-scores-panel.json); no ibkr-handoff.json, executor buys nothing. Pushed to main (EARNINGS_DATA_BRANCH=main).

@@ -13,3 +13,19 @@
 The first session of the year falls between the December year-ends and the January trading updates, so a thin calendar is expected.
 
 *This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone.*
+
+## Recheck on Fri 2027-01-01, ~14:32 UTC: still empty
+
+- The Routine fired again on New Year's Day. European markets are closed today. `eu_universe.py --date 2027-01-04` was re-run into `universe-recheck-2027-01-01.json`. The original `universe.json` from 2026-12-31 was left unchanged.
+- The result is 0 scheduled, 0 eligible and 0 hunted in every market. `market_closed` is null in all ten, so all ten are open on Monday 2027-01-04. The vendor calendars read 4,666 primary-listing rows, after filtering out 100 off-primary rows.
+- **The Yahoo gap from the first run is closed.** Yahoo firm dates read in all ten markets this time: uk 192, se 245, de 176, fr 129, no 121, fi 83, it 71, dk 52, es 45 and pl 35 dated symbols. None of them fall on 2027-01-04.
+- Inderes, the Nasdaq Nordic fincal (se/dk/fi) and Euronext Oslo all read, with 0 rows for the date.
+- Three sources were **unavailable** this time:
+  - EQS events (de) returned HTTP 404.
+  - bankier (pl) returned HTTP 403.
+  - Investegate's 2027-01-01 day page returned no rows. That is a UK bank holiday, so no rows is expected.
+- KRPZ, which is suspended and below the turnover floor, does not reappear.
+- No baselines, hunters or panel were run. `ibkr_trade.py handoff` refused again because there is no `edge-scores-panel.json`. No handoff was written, so the executor buys nothing for this session.
+- Europe runs in the anchor-less regime (`options` null in all ten markets). That is moot on an empty day. One day is not a result, and an empty one is not a day at all.
+
+*This is research, not financial advice. Earnings reactions are highly uncertain and can be driven by market positioning, guidance, macro conditions, and management commentary rather than reported results alone.*
