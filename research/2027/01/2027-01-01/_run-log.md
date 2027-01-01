@@ -27,3 +27,7 @@
 ## Edge hunt (panel) — 2027-01-01 — STARTED
 - Logged at 2027-01-01 18:07 UTC
 - 18:07 UTC fire (13:06 NY, EST). New Year's Day, US market closed. Plan: universe (--window), sweep/searchers if any confirmed names, 3s flatten (expect market-closed/flat), panel, note; 6b buy cannot run on a closed market.
+
+## Edge hunt (panel) — universe, 3s sell, score
+- Logged at 2027-01-01 18:12 UTC
+- 18:12Z edge_universe.py --window and --date 2027-01-04 bmo failed (nasdaq ReadTimeout x4; finnhub/fmp no_api_key; curl to api.nasdaq.com 000). No amc on a holiday; 01-04 bmo already swept empty by the 12-31 E-P run (ZENA/CURR/DRVN unconfirmed) and a WebSearch check found no release. Universe 0, sweep not run, 0 searchers, none shed or unfinished. 3s: live mode ok, flatten 0 held/0 closed; paper flatten 0 held/0 closed; no amc leg still held. edge_score 0 names; V2 not written (no datable print); panel_packs 0 packs, no judges run. Provenance US-P stamped. Note written.
