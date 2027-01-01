@@ -19,3 +19,7 @@
 ## Stage EU — done (empty, recheck)
 - Logged at 2027-01-01 14:34 UTC
 - Event date 2027-01-04 (Mon; all ten markets open) was already sealed empty by the 2026-12-31 fire; resumed rather than restarted. Recheck into europe/universe-recheck-2027-01-01.json: 0 scheduled/eligible/hunted in all ten markets; Yahoo read in all ten (gap from first run closed); EQS 404, bankier 403, Investegate 01-01 day page empty (UK holiday). No baselines/hunters/panel. handoff refused (no edge-scores-panel.json); no ibkr-handoff.json, executor buys nothing. Pushed to main (EARNINGS_DATA_BRANCH=main).
+
+## Stage EU — publish confirmed
+- Logged at 2027-01-01 14:34 UTC
+- origin/main at 48c812723 (stage EU: Europe ranking for 2027-01-04 (empty, recheck)).
