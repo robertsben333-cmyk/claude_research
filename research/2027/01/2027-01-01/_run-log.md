@@ -31,3 +31,7 @@
 ## Edge hunt (panel) — universe, 3s sell, score
 - Logged at 2027-01-01 18:12 UTC
 - 18:12Z edge_universe.py --window and --date 2027-01-04 bmo failed (nasdaq ReadTimeout x4; finnhub/fmp no_api_key; curl to api.nasdaq.com 000). No amc on a holiday; 01-04 bmo already swept empty by the 12-31 E-P run (ZENA/CURR/DRVN unconfirmed) and a WebSearch check found no release. Universe 0, sweep not run, 0 searchers, none shed or unfinished. 3s: live mode ok, flatten 0 held/0 closed; paper flatten 0 held/0 closed; no amc leg still held. edge_score 0 names; V2 not written (no datable print); panel_packs 0 packs, no judges run. Provenance US-P stamped. Note written.
+
+## Edge hunt (panel) — step 6b buy
+- Logged at 2027-01-01 18:13 UTC
+- 18:13Z (market closed, New Year's Day) live then paper: plan and open both exit 'no edge-scores-panel.json: the panel has not been scored for this run' (0-pack day); nothing sent on either account. status: live all cash $2,971.24, paper all cash $20,819.14, 0 positions. Stage E edge/ absent at end of run: no comparison line.
