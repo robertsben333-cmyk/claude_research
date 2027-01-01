@@ -51,3 +51,11 @@
 ## Holistic research — 2027-01-01 — STARTED
 - Logged at 2027-01-01 19:16 UTC
 - 19:17 UTC (14:17 ET) fire on New Year's Day (NYSE closed). Plan: pick from E-P sweep (E-P published an empty day), else empty day; then learning step (resolve, evaluate, reflector if gate open).
+
+## Holistic research — names
+- Logged at 2027-01-01 19:17 UTC
+- Empty day: NYSE closed (New Year's Day). pick exit 3 (no E-P sweep.json; E-P universe 0). Step-1 fallback tried: edge_universe.py --window -> no calendar (nasdaq ReadTimeout; finnhub/fmp no_api_key). 0 names, 0 researchers, no recommendations.
+
+## Holistic research — learning step
+- Logged at 2027-01-01 19:18 UTC
+- resolved 0 new (8 pending). Gate open: hp.v5 91/30 names, 13/3 days; drift alarm off (60 pairs, -0.01, t -1.55). Reflector: keep (nothing resolved since 12-29; P4 fallen-stock lean watched against the pre-set 15-name trigger, bucket at 10). Tomorrow's run uses hp.v5.
