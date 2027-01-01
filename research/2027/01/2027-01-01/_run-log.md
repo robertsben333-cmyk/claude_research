@@ -47,3 +47,7 @@
 ## Holistic ensemble — scoring
 - Logged at 2027-01-01 18:42 UTC
 - resolved 0 new (4 names/2 days total), strong 0/2 right, v3=v5 sign 4/4, weights equal for next run
+
+## Holistic research — 2027-01-01 — STARTED
+- Logged at 2027-01-01 19:16 UTC
+- 19:17 UTC (14:17 ET) fire on New Year's Day (NYSE closed). Plan: pick from E-P sweep (E-P published an empty day), else empty day; then learning step (resolve, evaluate, reflector if gate open).
