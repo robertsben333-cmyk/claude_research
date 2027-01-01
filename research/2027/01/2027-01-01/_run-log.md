@@ -23,3 +23,7 @@
 ## Stage EU — publish confirmed
 - Logged at 2027-01-01 14:34 UTC
 - origin/main at 48c812723 (stage EU: Europe ranking for 2027-01-04 (empty, recheck)).
+
+## Edge hunt (panel) — 2027-01-01 — STARTED
+- Logged at 2027-01-01 18:07 UTC
+- 18:07 UTC fire (13:06 NY, EST). New Year's Day, US market closed. Plan: universe (--window), sweep/searchers if any confirmed names, 3s flatten (expect market-closed/flat), panel, note; 6b buy cannot run on a closed market.
