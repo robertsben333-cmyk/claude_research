@@ -39,3 +39,11 @@
 ## Holistic ensemble — 2027-01-01 — STARTED
 - Logged at 2027-01-01 18:41 UTC
 - 13:41 ET fire on New Year's Day (NYSE closed); pick from E-P sweep if any, else empty day and scoring only
+
+## Holistic ensemble — names
+- Logged at 2027-01-01 18:41 UTC
+- Empty day: New Year's Day, NYSE closed. E-P published an empty note (universe 0, no sweep.json; edge_universe.py nasdaq ReadTimeout, no Finnhub/FMP keys; 01-04 bmo swept empty on 12-31). pick exit 3; step-1 fallback skipped because it calls the same failing edge_universe.py. 0 researchers launched.
+
+## Holistic ensemble — scoring
+- Logged at 2027-01-01 18:42 UTC
+- resolved 0 new (4 names/2 days total), strong 0/2 right, v3=v5 sign 4/4, weights equal for next run
